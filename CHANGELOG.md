@@ -2,6 +2,11 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-07 — First preview deploy
+- Owner asked to publish the prototype on GitHub Pages. Pages enabled (source: GitHub Actions); `deploy.yml` run 47858974263 succeeded from `phase1/astro-skeleton` (f402cee).
+- Live: https://markalex012.github.io/ai-for-designers/ — root redirects to `/en/`; HE module RTL, fonts, RU/EN pages and Pagefind files return 200. Pages are public to anyone with the link.
+- Owner decision: keep the prototype out of search engines. `src/config.ts` `PREVIEW = true` adds `noindex, nofollow` to every page (robots.txt cannot work under a project subpath). Turn off only for the public launch, with owner approval.
+
 ## 2026-12-07 — Phase 2 started: prototype module 2.1
 ### Decisions (owner)
 - Phase 2 approved to start with module 2.1 "Prompt by formula".

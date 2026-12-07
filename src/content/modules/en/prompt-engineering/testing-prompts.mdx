@@ -1,0 +1,111 @@
+---
+id: "2.12"
+section: prompt-engineering
+title: "Testing and correcting a prompt"
+description: "A six-step loop (write, check, find the problem, correct, retest and approve) with examples for a kitchen, a garden and lighting."
+sourceLines: L1397-L1443
+origin: book
+hero: fig-033
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+<Block origin="book" lines="L1398">
+
+In the work of an AI specialist, especially in interior and landscape design, writing the ideal prompt is only part of success. To get the most precise and relevant results, you need to test the prompt thoroughly and correct it if necessary. In this chapter we look at how to test and correct prompts to get the best results from ChatGPT.
+
+</Block>
+
+## Why test a prompt?
+
+<Block origin="book" lines="L1400-L1405">
+
+Testing a prompt means checking how well the request is phrased and how precisely the AI understands the task. Often the first prompt does not give the result you want: the answers may be too general, may not meet your expectations or may miss important aspects of the task.
+
+Testing helps you:
+
+- **Make sure the answer is precise:** Check whether the AI gives a precise and relevant answer to the request.
+- **Assess how complete the information is:** Make sure the AI covers all the key points of the task.
+- **Understand how the AI interprets the prompt:** Find out how precisely the AI understands your instructions and the context.
+- **Make the necessary changes:** If needed, change the wording of the prompt to improve the result.
+
+</Block>
+
+## The prompt testing process
+
+<Block origin="book" lines="L1407-L1419">
+
+Testing a prompt involves several steps that help you get the result you need:
+
+- **Writing the initial prompt:** Write a prompt based on the goal of the task and the project requirements. Make sure it contains all the data needed to complete the task.
+
+<Prompt label="Example prompt">Create a design project for a contemporary living room using neutral colours and minimalist furniture.</Prompt>
+
+- **Checking the first result:** Run the prompt and analyse the AI's answer. Assess how well it meets your expectations.
+- **Assessment of the result:** "The AI suggested a design with minimalist furniture, but the colour palette is too bright rather than neutral."
+- **Identifying the problems:** Determine which aspects of the answer need more work or clarification. Perhaps the prompt is not specific enough or leaves out some details.
+- **Problem identified:** "We need to specify that the colour palette must be neutral, without bright accents."
+- **Correcting the prompt:** Change the wording of the prompt to add instructions or make it more specific.
+
+<Prompt label="Corrected prompt">Create a design project for a contemporary living room using only neutral colours (white, grey, beige) and minimalist furniture.</Prompt>
+
+- **Testing again:** Run the corrected prompt and assess the new result. Compare it with the previous one and assess the improvements.
+- **Assessment of the new result:** "The AI suggested a more suitable colour palette with only neutral shades and chose furniture that fits the contemporary style."
+- **Final check and approval:** If the result meets all the requirements, the prompt is ready to use. If not, repeat the correction and testing.
+- **Final assessment:** "The result fully meets expectations; the prompt is ready to use."
+
+</Block>
+
+## Examples of testing and correcting prompts
+
+<Block origin="book" lines="L1421-L1435">
+
+**Interior design**
+
+<Prompt label="Initial prompt">Suggest a Scandinavian-style kitchen design.</Prompt>
+
+- **Problem:** "The AI suggested a design, but it has too many bright accents, which are not typical of the Scandinavian style."
+
+<Prompt label="Correction">Suggest a Scandinavian-style kitchen design using light, neutral colours, minimalist forms and natural materials.</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The AI suggested a design that matches the Scandinavian style, with light, neutral shades and minimalist furniture.</p>
+
+**Landscape design**
+
+<Prompt label="Initial prompt">Create a garden project with an emphasis on flowering plants.</Prompt>
+
+- **Problem:** "The AI suggested plants that need a lot of care, which does not suit the client."
+
+<Prompt label="Correction">Create a garden project with an emphasis on flowering plants that are also drought-tolerant and undemanding.</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The AI suggested plants that flower beautifully and need no complicated care, which suits the client perfectly.</p>
+
+**Interior lighting**
+
+<Prompt label="Initial prompt">Suggest lighting ideas for a living room.</Prompt>
+
+- **Problem:** "The AI suggested lighting that is too bright, which does not match the cosy atmosphere the client is looking for."
+
+<Prompt label="Correction">Suggest ideas for soft, cosy living room lighting using dimmable light sources and table lamps.</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The AI suggested a combination of soft general light and additional light sources that create a cosy atmosphere.</p>
+
+</Block>
+
+## Tips for correcting prompts
+
+<Block origin="book" lines="L1437-L1442">
+
+- **Be specific:** The more precisely you phrase the request, the more likely you are to get the answer you need. Avoid general wording.
+- **Consider the context:** Always state all the important details and conditions so that the AI can take them into account.
+- **Use a step-by-step approach:** If the task is complex, split it into stages and test each stage separately.
+- **Feedback:** Pay attention to how the AI interprets your request. If the result does not match your expectations, think about which words or phrases may have caused the misunderstanding.
+- **Don't be afraid to experiment:** Sometimes several rounds of testing and correction are needed to find the best solution. Try different approaches until you reach the result you need.
+
+Testing and correcting prompts are critical stages in the work of an AI specialist. They not only make the answers precise and relevant but also greatly improve the quality of the results. With a methodical approach to testing and correcting prompts, you will work with ChatGPT more effectively and get the best solutions for your interior and landscape design projects.
+
+</Block>

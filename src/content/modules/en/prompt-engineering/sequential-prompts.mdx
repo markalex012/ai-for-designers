@@ -1,0 +1,180 @@
+---
+id: "2.6"
+section: prompt-engineering
+title: "Sequential prompts"
+description: "How to split a complex task into a chain of linked requests: a flat, a 500 m² garden, a bedroom and an advertising campaign."
+sourceLines: L909-L989
+origin: book
+hero: fig-028
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+<Block origin="book" lines="L910">
+
+Sequential prompts are a way of working with AI in which a complex task is split into several stages, each handled by separate, linked requests. This approach lets you work through tasks in more detail, makes the answers more precise and gives you control over how the information is obtained. In this chapter we look at how to use sequential prompts effectively to get the best results.
+
+</Block>
+
+## What are sequential prompts?
+
+<Block origin="book" lines="L912-L915">
+
+Sequential prompts are a chain of linked requests in which each next request builds on the answer to the previous one. This approach lets you:
+
+- **Work through tasks more deeply:** Splitting a task into several stages helps the AI understand the context more precisely and suggest better solutions.
+- **Control how information is obtained:** You can steer the dialogue and make changes at each stage to reach the most relevant result.
+- **Avoid information overload:** By splitting the task into parts, you avoid overly long and complex requests, which makes the answers clearer and more focused.
+
+</Block>
+
+## Examples of sequential prompts
+
+<Block origin="book" lines="L917-L937">
+
+**Designing an interior step by step**
+
+<Prompt label="First request">Which style is best for a small one-bedroom flat?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> A small flat suits minimalism or the Scandinavian style, as both help make the space feel larger.</p>
+
+<Prompt label="Second request">Which colour palette is best in the Scandinavian style?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> The Scandinavian style is characterised by light and neutral tones such as white, light grey and pastel shades of blue and green.</p>
+
+<Prompt label="Third request">Which materials are best for the walls and floor in this style?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Use natural materials, such as light-coloured wood for the floor, and paint or wallpaper in light tones for the walls.</p>
+
+**Planning a landscape design step by step**
+
+<Prompt label="First request">What is the best way to plan a garden on a 500 m² plot?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Divide the plot into zones: a seating area, a garden with flowers and ornamental plants, and a place for growing vegetables or fruit.</p>
+
+<Prompt label="Second request">Which plants are best for the seating area so that they need little care?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Drought-tolerant plants suit the seating area, such as lavender, rosemary, ornamental grasses and shrubs.</p>
+
+<Prompt label="Third request">How can I organise the garden lighting so that it is both functional and decorative?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Use solar lights along the paths, pendant lights on the pergolas and uplighting for large trees and decorative features.</p>
+
+**Developing a content strategy step by step**
+
+<Prompt label="First request">Which content strategy is best for a blog about a healthy lifestyle?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Focus on useful content such as nutrition tips, fitness guides and success stories. Update the blog regularly and engage with your audience through comments and social media.</p>
+
+<Prompt label="Second request">Which topics are best for the first month of the blog?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Start with basic topics such as 'The basics of healthy eating', 'Simple exercises for beginners', 'How to start running' and 'The benefits of drinking water'.</p>
+
+<Prompt label="Third request">What publishing frequency is best?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> To begin with, publish two or three articles a week to keep the audience interested and the content regularly updated.</p>
+
+</Block>
+
+## Advantages of sequential prompts
+
+<Block origin="book" lines="L939-L942">
+
+- **Working through tasks step by step:** Sequential prompts let you work through tasks more deeply by splitting them into separate stages, which helps the AI understand and solve the problem better.
+- **Managing the context:** You can control how the dialogue develops and adjust the requests at each stage to get the best results.
+- **Higher precision:** By splitting complex tasks into simple steps, you help the AI answer each request more precisely, which improves the final result.
+- **Flexibility and adaptability:** Sequential prompts let you respond flexibly to the answers and change the course of your work with the AI.
+
+</Block>
+
+## A real-life example: Designing a room step by step
+
+<Block origin="book" lines="L944-L956">
+
+Suppose you want to design a bedroom interior using sequential prompts.
+
+<Prompt label="First request">Which style is best for a small bedroom?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> A minimalist style suits a small bedroom, as it keeps the space free and makes it easier to organise.</p>
+
+<Prompt label="Second request">Which main decor elements should I use in the minimalist style?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Use simple furniture with clean lines, a minimum of decor and neutral colours. For accents, use one or two bright details such as cushions or pictures.</p>
+
+<Prompt label="Third request">Which materials are best for the furniture and textiles?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Use natural materials such as wood, linen and cotton. The furniture should be functional and simple.</p>
+
+<Prompt label="Final request">How should I organise the lighting in this bedroom?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Use several light sources, including a ceiling light, wall sconces and bedside lamps. This creates soft, even lighting that suits a bedroom.</p>
+
+</Block>
+
+## A practical example: Developing an advertising campaign step by step
+
+<Block origin="book" lines="L958-L970">
+
+Suppose you are developing an advertising campaign for a new product.
+
+<Prompt label="First request">Which advertising format is best for promoting a new smartphone?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Use a combination of video ads on social media, banner ads on popular websites and targeted email campaigns.</p>
+
+<Prompt label="Second request">Which key messages should the advertising materials include?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> The main messages should mention the smartphone's unique features, such as long battery life, an improved camera and an affordable price. Also stress its ease of use and stylish design.</p>
+
+<Prompt label="Third request">What is the best way to choose the target audience for this campaign?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> The target audience should include young people aged 18 to 35 who are active on social media, interested in new technology and value style and functionality.</p>
+
+<Prompt label="Final request">Which promotion channels are best for this target audience?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Use Instagram and YouTube for video ads and TikTok to reach a younger audience. Complement the campaign with banner ads on technology websites and targeted email.</p>
+
+</Block>
+
+## Examples of sequential prompts for different tasks
+
+<Block origin="book" lines="L972-L988">
+
+**For product development**
+
+<Prompt label="First request">Which features are best to include in a new personal finance app?</Prompt>
+
+<Prompt label="Second request">Which interface design will be most convenient for users?</Prompt>
+
+<Prompt label="Third request">What is the best way to test this app before launch?</Prompt>
+
+**For educational content**
+
+<Prompt label="First request">Which topics are best for a beginners' programming course?</Prompt>
+
+<Prompt label="Second request">Which lesson structure is best for such a course?</Prompt>
+
+<Prompt label="Third request">Which homework format will be most effective for students?</Prompt>
+
+**For event planning**
+
+<Prompt label="First request">What is the best way to organise a corporate event for 100 people?</Prompt>
+
+<Prompt label="Second request">Which activities can be included in the event programme?</Prompt>
+
+<Prompt label="Third request">Which souvenirs are best to prepare for the guests?</Prompt>
+
+**For social media content**
+
+<Prompt label="First request">Which types of posts are best for promoting a clothing brand on Instagram?</Prompt>
+
+<Prompt label="Second request">Which posting schedule will be most effective for attracting an audience?</Prompt>
+
+<Prompt label="Third request">Which strategy for engaging with followers is best?</Prompt>
+
+Sequential prompts are a powerful tool for splitting complex tasks into manageable stages, which improves your work with AI and makes the answers more precise. This method is especially useful for projects that need detailed work and many iterations. Use sequential prompts to work through tasks more deeply and get the best results in your work with ChatGPT.
+
+</Block>

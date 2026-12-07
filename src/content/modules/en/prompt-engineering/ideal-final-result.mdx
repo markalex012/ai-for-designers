@@ -1,0 +1,159 @@
+---
+id: "2.7"
+section: prompt-engineering
+title: "The Ideal Final Result"
+description: "How to describe exactly what you want from AI: the goal, success criteria and constraints, with ready wording for an interior, a garden and a website."
+sourceLines: L990-L1064
+origin: book
+hero: fig-029
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+<Block origin="book" lines="L991">
+
+When you work with AI, especially with complex, multi-step requests, one of the key steps is formulating the Ideal Final Result (IFR). This concept helps you define clearly what exactly you want to get at the end of your work with the AI. In this chapter we look at how to formulate the IFR to get the most precise results that meet your expectations.
+
+</Block>
+
+## What is the Ideal Final Result (IFR)?
+
+<Block origin="book" lines="L993-L996">
+
+The Ideal Final Result (IFR) is the clearest and most detailed possible description of what you want to get at the end of your work with the AI. Formulating the IFR helps you:
+
+- **Clarify the goals:** Define the specific result you want and the criteria it must meet.
+- **Focus the interaction:** A clear IFR lets you and the AI focus on specific goals and avoid drifting from the main task.
+- **Assess the quality of the result:** The IFR is the benchmark for the answers you get: how well they meet your expectations and requirements.
+
+</Block>
+
+<Block origin="new" lines="after L996">
+
+**Where the IFR comes from.** The idea of the Ideal Final Result comes from TRIZ, the theory of inventive problem solving created by the Soviet engineer, inventor and writer Genrich Altshuller. In TRIZ, the IFR is an imagined solution in which the required function is performed by itself, with no extra cost and no harmful side effects. In work with AI we use a simpler version of this idea: a precise description of the result your request should lead to.
+
+</Block>
+
+<Block origin="book" lines="L997-L1000">
+
+An IFR usually includes:
+
+- **A specific description of the result:** What exactly do you want to get? It could be a report, a design project, a list of recommendations, an action plan and so on.
+- **Success criteria:** Which parameters must be met for the result to count as a success? They may include accuracy, completeness, relevance, the style of presentation and so on.
+- **Constraints and conditions:** Which constraints or conditions must be taken into account? For example, budget, deadlines, materials, style and so on.
+
+</Block>
+
+## Examples of Ideal Final Results
+
+<Block origin="book" lines="L1002-L1021">
+
+**IFR for creating content**
+
+- **Description:** Writing a blog article.
+- **Criteria:** The article should be 1,500–2,000 words long, include at least 3 keywords, be divided into logical sections with subheadings and be written in an accessible style for a wide audience.
+- **Constraints:** The topic is current trends in interior design; the target audience is young professionals.
+
+**IFR for an interior design project**
+
+- **Description:** Creating a design project for a living room.
+- **Criteria:** The project should include a furniture layout, a colour scheme and recommendations on materials and lighting, in a contemporary style and on a small budget.
+- **Constraints:** Room area 20 m², main colour light grey, budget up to 5,000 dollars.
+
+**IFR for landscape design**
+
+- **Description:** Developing a garden plan for a country house.
+- **Criteria:** The plan should include zoning of the plot, a choice of plants suited to the climate, and recommendations on lighting and the seating area.
+- **Constraints:** Plot of 1,000 m², a region with a dry climate, low garden maintenance.
+
+**IFR for software development**
+
+- **Description:** Creating a prototype of a mobile app for tracking expenses.
+- **Criteria:** The prototype should include the main screens (login, expense tracking, analytics), be intuitive and adapted for iOS and Android devices.
+- **Constraints:** The app should be easy to use and support several currencies.
+
+**IFR for a marketing strategy**
+
+- **Description:** Developing a strategy to promote a new product.
+- **Criteria:** The strategy should include an analysis of the target audience, key messages, a 6-month advertising campaign plan and projected results.
+- **Constraints:** Promotion budget 20,000 dollars; target audience women aged 25–40.
+
+</Block>
+
+## How to formulate the IFR
+
+<Block origin="book" lines="L1023-L1031">
+
+To formulate the IFR correctly, follow these steps:
+
+- **Define the final goal:** Start by defining clearly what you want to get as a result. Think about the final product or solution you need.
+
+<Prompt label="Example">I want a design project for a living room that is contemporary and functional.</Prompt>
+
+- **Define the success criteria:** Think about what makes the result successful. Which characteristics must it have?
+
+<Prompt label="Example">The project should include a furniture layout and recommendations on colour and lighting, and stay within a budget of 5,000 dollars.</Prompt>
+
+- **Take constraints and conditions into account:** Include any constraints that may affect the result, such as deadlines, budget, style, available materials and so on.
+
+<Prompt label="Example">The room is 20 m²; the main colour is light grey.</Prompt>
+
+- **Formulate the IFR:** Combine all the elements into one clear description.
+
+<Prompt label="Example">I want a design project for a 20 m² living room in a contemporary style using light grey shades. The project should include a furniture layout and recommendations on colour and lighting, and stay within a budget of 5,000 dollars.</Prompt>
+
+</Block>
+
+## A real-life example: Formulating an IFR for web design
+
+<Block origin="book" lines="L1033-L1041">
+
+Suppose you want to commission a website design for your business.
+
+<Prompt label="Final goal">I need a modern, user-friendly and visually attractive website to promote my business.</Prompt>
+
+<Prompt label="Success criteria">The site should have a responsive design, include the main pages (home, services, contacts, blog), be optimised for SEO and meet current UX/UI standards.</Prompt>
+
+<Prompt label="Constraints and conditions">The target audience is young professionals aged 25–35, the main colour accent is dark blue, the development time is 2 months.</Prompt>
+
+<Prompt label="Ideal Final Result">I want a website design that is modern, responsive and meets UX/UI standards. The site should include a home page, services and contacts pages and a blog, be optimised for SEO and match the preferences of the target audience (aged 25–35). The main colour is dark blue. The development time is 2 months.</Prompt>
+
+</Block>
+
+## A practical example: An IFR for creating content
+
+<Block origin="book" lines="L1043-L1051">
+
+Imagine you want to commission a blog article.
+
+<Prompt label="Final goal">I need an informative and engaging blog article about healthy eating.</Prompt>
+
+<Prompt label="Success criteria">The article should be 1,500–2,000 words long, include 3 keywords, be divided into logical sections with subheadings, be written in an accessible style and be aimed at a wide audience.</Prompt>
+
+<Prompt label="Constraints and conditions">The topic is the benefits of a plant-based diet; the style is friendly and informative.</Prompt>
+
+<Prompt label="Ideal Final Result">I want a blog article about the benefits of a plant-based diet, 1,500–2,000 words long, with 3 keywords, divided into logical sections with subheadings. The article should be written in a friendly, informative style aimed at a wide audience.</Prompt>
+
+</Block>
+
+## Examples of IFR wording for different tasks
+
+<Block origin="book" lines="L1054-L1063">
+
+<Prompt label="For product development">I want a concept for a new product that includes a description of its features, the target audience and projected results. The concept should be ready to present to investors in 3 weeks.</Prompt>
+
+<Prompt label="For an advertising campaign">I want an advertising campaign plan for a new product that includes the target audience, key messages, a media plan and a budget. The campaign should start in 1 month.</Prompt>
+
+<Prompt label="For an educational course">I want a plan for an introductory programming course that includes 10 lessons, homework and self-study materials. The course should last 8 weeks and be aimed at beginners.</Prompt>
+
+<Prompt label="For writing a book">I want an outline for a personal growth book that includes the main sections, key topics and approximate length. The book should be aimed at young professionals and run to 200–250 pages.</Prompt>
+
+<Prompt label="For a research project">I want a market study that includes an analysis of current trends, a competitor analysis and recommendations for entering the market. The study should be completed within 2 months.</Prompt>
+
+Formulating the Ideal Final Result (IFR) is a key step in working with AI: it helps you define clearly what exactly you want to get. A well-formulated IFR not only gives more precise and satisfying results but also improves the whole process, making it more structured and focused. Use the IFR in your work to get the most out of ChatGPT and receive exactly the results you need.
+
+</Block>

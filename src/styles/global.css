@@ -289,3 +289,18 @@ ol > li > .prompt { margin-block: var(--space-3); }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+
+/* Short AI reply inside a worked dialogue (book examples) */
+.ai-reply { margin-block: calc(-1 * var(--space-2)) var(--space-5); padding: var(--space-3) var(--space-4); border-inline-start: 3px solid var(--sea-t); border-radius: 0 var(--radius) var(--radius) 0; background: var(--sea-tint); color: var(--ink); }
+:dir(rtl) .ai-reply { border-radius: var(--radius) 0 0 var(--radius); }
+.ai-reply strong { color: var(--sea-t); }
+
+/* Previous / next module */
+.module-pager { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); max-width: var(--measure); margin-block: var(--space-7) var(--space-8); }
+.module-pager__link { display: flex; flex-direction: column; gap: var(--space-1); padding: var(--space-4); border: 1px solid var(--rule); border-radius: var(--radius-lg); background: var(--surface); color: var(--ink); text-decoration: none; transition: box-shadow var(--duration), border-color var(--duration); }
+.module-pager__link:hover { border-color: var(--t); box-shadow: var(--shadow); }
+.module-pager__link--next { text-align: end; align-items: flex-end; }
+.module-pager__dir { display: inline-flex; align-items: center; gap: var(--space-1); color: var(--t); font-size: var(--text-sm); font-weight: 600; }
+.module-pager__title { font-family: var(--font-serif); font-size: var(--text-lg); }
+:dir(rtl) .flip-rtl { transform: scaleX(-1); }
+@media (max-width: 480px) { .module-pager { grid-template-columns: 1fr; } .module-pager > span:empty { display: none; } }

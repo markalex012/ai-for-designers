@@ -1,0 +1,143 @@
+---
+id: "2.3"
+section: prompt-engineering
+title: "Dialogue prompts"
+description: "How to hold a multi-step conversation with AI while keeping the context, with two complete sample dialogues: a flat interior and a Mediterranean garden."
+sourceLines: L710-L778
+origin: book
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+<Block origin="book" lines="L711">
+
+Dialogue prompts are a key part of working with ChatGPT: they let you hold multi-step conversations, keep the context and develop the topic step by step. Unlike one-off requests, dialogue prompts are an exchange in which each new request builds on the previous answers. This allows deeper discussions and more detailed answers.
+
+</Block>
+
+## What are dialogue prompts?
+
+<Block origin="book" lines="L713-L716">
+
+Dialogue prompts are requests built as a dialogue in which the topic develops step by step. They keep and develop the context, which makes working with AI more natural and productive. With dialogue prompts you can:
+
+- **Clarify details:** As the dialogue goes on, you can clarify, change or add information, which helps the AI understand your needs better.
+- **Hold multi-step discussions:** Dialogue prompts let you have a conversation in several stages, for example first discussing general ideas and then going into detail.
+- **Keep the context:** Unlike one-off requests, dialogue prompts keep and develop the context of the conversation, which is especially useful for complex projects and tasks.
+
+</Block>
+
+## Advantages of dialogue prompts
+
+<Block origin="book" lines="L718-L721">
+
+- **Deep understanding of the task:** Over the course of a dialogue the AI understands your goals and tasks better and can give more precise and useful answers.
+- **Consistency:** Dialogue prompts let you discuss a topic step by step, moving from general ideas to specific details.
+- **Clarification and adaptation:** During the dialogue you can adapt your requests, clarify details and change the direction of the conversation depending on the answers.
+- **Support for complex scenarios:** Dialogue prompts are especially useful for complex projects that need repeated clarification and refinement.
+
+</Block>
+
+## How to create dialogue prompts?
+
+<Block origin="book" lines="L723-L732">
+
+- **Start with a general question:** Open the dialogue with a general question or a description of the task. This helps the AI understand the context and give a first answer.
+
+<Prompt label="Example">I am working on a new interior design project for a small flat. Which styles help create a sense of space?</Prompt>
+
+- **Clarify details as the dialogue develops:** As answers come in, clarify and add details so that the AI can go deeper into the topic.
+
+<Prompt label="Example">I like the idea of the Scandinavian style. What is the best way to organise the space of a small living room in this style?</Prompt>
+
+- **Ask for more recommendations or alternatives:** If you want to consider several options, ask the AI for alternative solutions or to expand on its ideas.
+
+<Prompt label="Example">What alternative colour schemes can I use if I don't want too much white?</Prompt>
+
+- **Keep the context throughout the dialogue:** With each new request, try to keep the context so that the AI can keep developing the topic.
+
+<Prompt label="Example">And what about lighting? Which types of light fittings suit this interior best?</Prompt>
+
+- **End the dialogue with conclusions or recommendations:** At the end, ask the AI to sum up or give final recommendations based on the whole discussion.
+
+<Prompt label="Example">So, what would you advise me to choose for the final design of the living room?</Prompt>
+
+</Block>
+
+## A real-life example: A dialogue about an interior design
+
+<Block origin="book" lines="L734-L749">
+
+Imagine you are an interior designer and want to discuss several aspects of a flat project with the AI:
+
+<Prompt label="Starting the dialogue">I am working on an interior project for a small flat. Which styles help create a sense of space and cosiness?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> To create a sense of space and cosiness, consider minimalism, the Scandinavian style or a contemporary style with an emphasis on light colours and functional solutions.</p>
+
+<Prompt label="Choosing the style">I like the idea of the Scandinavian style. What are the key elements of this style?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> The Scandinavian style includes a light colour palette, natural materials, minimalist decor and functional furniture. Lighting also plays an important role; soft, diffused light sources are usually used.</p>
+
+<Prompt label="Discussing details">Which materials and textures are best for a Scandinavian-style living room?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Use natural wood, cotton, linen and wool. Textures should be soft and warm, for example throws and rugs made of natural materials.</p>
+
+<Prompt label="Alternative solutions">If I want to add some colour, which accents would be appropriate?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> You can add accents with pastel shades or bright details such as cushions, pictures or rugs. Blue and green tones are also popular and go well with the main colours of the Scandinavian style.</p>
+
+<Prompt label="Summing up">What would you advise me to use as the main accent in this interior?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Consider a bright painting on the wall or an unusual light fitting as the main accent. It will add personality to your interior while keeping the overall style.</p>
+
+</Block>
+
+## A practical example: A dialogue about landscape design
+
+<Block origin="book" lines="L751-L766">
+
+Suppose you are a landscape designer and want to discuss a garden project for a country house:
+
+<Prompt label="Starting the dialogue">I need to design a Mediterranean-style garden for a country house. Which plants are best to use?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Olive trees, lavender, rosemary, thyme and other drought-tolerant plants suit a Mediterranean garden. You can also use flowering shrubs such as bougainvillea.</p>
+
+<Prompt label="Clarifying the requirements">How should I organise the seating areas and paths in this garden?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Place the seating areas in shady spots and use terracotta tiles or natural stone. Paths are best laid with gravel or slabs to keep them natural and simple.</p>
+
+<Prompt label="Discussing additional elements">Which decorative elements would suit the garden?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Consider terracotta planters, mosaic tables and fountains. Stone benches and pergolas with climbing plants will also add charm to your garden.</p>
+
+<Prompt label="Alternative ideas">What if I add a small pond? How should I design it?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> A small pond with water lilies and reeds will look great in a Mediterranean garden. Surround it with stones and plant low-growing plants around it to create a sense of seclusion.</p>
+
+<Prompt label="Conclusion">Sum up. Which main elements should this garden include to match the Mediterranean style?</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> The main elements are drought-tolerant plants, terracotta and stone materials, decorative features such as a fountain or a pond, and cosy shaded seating areas. Together they create the atmosphere of a Mediterranean garden.</p>
+
+</Block>
+
+## Examples of prompts for dialogue scenarios
+
+<Block origin="book" lines="L769-L778">
+
+<Prompt label="For interior design">Which furniture is best for a small minimalist office?</Prompt>
+
+<Prompt label="For landscape design">How do I plan a tropical-style garden for a house so that it needs minimal care?</Prompt>
+
+<Prompt label="For product development">Which features will be key for a new mobile app aimed at a young audience?</Prompt>
+
+<Prompt label="For content creation">Which topics are best for a blog about a healthy lifestyle?</Prompt>
+
+<Prompt label="For a marketing strategy">What is the best way to position a new product on the market so that it stands out from competitors?</Prompt>
+
+Dialogue prompts are a powerful tool for more meaningful and productive conversations with ChatGPT. With them you can develop a topic step by step, clarify details and get more precise and useful answers. This approach is especially useful for complex projects that need repeated clarification and adaptation. Experiment with dialogue prompts to get the best results in your work.
+
+</Block>

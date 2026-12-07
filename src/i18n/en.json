@@ -38,5 +38,8 @@
   "home.eyebrow": "Practical course",
   "module.answerHint": "Show the full answer",
   "section.modules": "Modules in this section",
-  "section.soon": "Modules are being prepared."
+  "section.soon": "Modules are being prepared.",
+  "module.prev": "Previous",
+  "module.next": "Next",
+  "module.pager": "Module navigation"
 }

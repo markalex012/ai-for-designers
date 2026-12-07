@@ -1,0 +1,128 @@
+---
+id: "2.4"
+section: prompt-engineering
+title: "Meta-prompts"
+description: "Prompts that analyse, improve and create other prompts, with examples for interiors, offices and content."
+sourceLines: L779-L841
+origin: book
+hero: fig-026
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+<Block origin="book" lines="L780">
+
+Meta-prompts are a more advanced way of working with AI: they let you manage the process of creating and handling prompts itself. They act as "assistants" that help you create, analyse and improve your requests to ChatGPT. Meta-prompts are especially useful when you need to tune or modify a prompt to get more precise and relevant answers.
+
+</Block>
+
+## What are meta-prompts?
+
+<Block origin="book" lines="L782-L785">
+
+Meta-prompts are requests aimed at managing the process of generating prompts. They let you:
+
+- **Analyse and improve existing prompts:** Meta-prompts help you understand how best to structure a request to get the result you need.
+- **Create new prompts:** With meta-prompts you can automatically generate new requests adapted to specific tasks.
+- **Modify prompts in real time:** You can correct and improve a prompt so that the AI gives more precise answers based on your requirements.
+
+</Block>
+
+## Examples of using meta-prompts
+
+<Block origin="book" lines="L788-L801">
+
+<Prompt label="Analysing an existing prompt">Analyse this prompt: 'What lighting is best for a small minimalist kitchen?' Point out which details could be added or changed to improve the answer.</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> The prompt is well phrased, but you could add information about preferred light sources or the kitchen's colour scheme for a more precise answer. For example: 'What lighting, including recessed lights and pendant lamps, is best for a small minimalist kitchen with white walls and wooden elements?'</p>
+
+<Prompt label="Creating a new prompt with a meta-prompt">Generate a prompt for discussing colour schemes in the landscape design of a Mediterranean-style garden.</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Prompt: 'Which colour schemes are best for a harmonious landscape design of a Mediterranean-style garden using lavender, olive and terracotta tones?'</p>
+
+<Prompt label="Modifying a prompt in real time">Change this prompt: 'Suggest ideas for decorating a Scandinavian-style living room' so that it includes recommendations on using eco-friendly materials.</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Modified prompt: 'Suggest ideas for decorating a Scandinavian-style living room with an emphasis on eco-friendly and recycled materials.'</p>
+
+<Prompt label="Creating a meta-prompt for generating ideas">Generate a prompt that will help create new content ideas for a blog about interior design.</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Prompt: 'Suggest new ideas for interior design blog posts focused on current trends, including smart technology and sustainable materials.'</p>
+
+<Prompt label="Modifying for a specific task">Adapt this prompt: 'How do I plan the lighting in an office?' for a task about lighting a home study.</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Adapted prompt: 'How do I plan the lighting in a home study to create comfortable conditions for work and study?'</p>
+
+</Block>
+
+## Advantages of meta-prompts
+
+<Block origin="book" lines="L803-L806">
+
+- **Better requests:** Meta-prompts help optimise the wording of requests, so you get more precise and useful answers.
+- **Time savings:** With meta-prompts you can create and modify requests quickly, without spending time on manual editing.
+- **More flexibility:** Meta-prompts let you adapt prompts to specific tasks and conditions, which makes working with AI more productive.
+- **Analysis and learning:** Meta-prompts help you understand how to phrase requests and which elements to include for better results.
+
+</Block>
+
+## A real-life example: Using meta-prompts to improve a project
+
+<Block origin="book" lines="L808-L818">
+
+Suppose you are working on an office interior project and want recommendations from the AI. With a meta-prompt you can improve your request:
+
+<Prompt label="The original request">What is the best way to design an office in a contemporary style?</Prompt>
+
+<Prompt label="Using a meta-prompt for analysis">Analyse this request and suggest improvements to get a more precise answer.</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> The request can be improved by adding information about the size of the office and the preferred materials. For example: 'What is the best way to design a 50 m² office in a contemporary style using glass and metal?'</p>
+
+<Prompt label="Using a meta-prompt for modification">Change the request so that it includes recommendations on lighting and ergonomics.</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Modified request: 'What is the best way to design a 50 m² office in a contemporary style, including recommendations on lighting and workplace ergonomics?'</p>
+
+**Getting the final answer**
+
+<p class="ai-reply"><strong>Answer to the modified request:</strong> For a 50 m² contemporary office, use recessed lights with adjustable brightness, glass partitions to separate the zones and ergonomic office chairs with lumbar support.</p>
+
+</Block>
+
+## A practical example: A meta-prompt for creating content
+
+<Block origin="book" lines="L820-L828">
+
+If you create content, meta-prompts can help you generate ideas for new articles quickly or improve existing prompts.
+
+<Prompt label="The original request">Which articles could I write for a blog about interior design?</Prompt>
+
+<Prompt label="Using a meta-prompt to generate ideas">Create a prompt that will help generate ideas for articles focused on the trends of 2024.</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Prompt: 'Which new interior design trends of 2024 could be discussed in the blog, including smart technology and eco-friendly materials?'</p>
+
+<Prompt label="Using a meta-prompt for modification">Modify this prompt to include ideas for visual content.</Prompt>
+
+<p class="ai-reply"><strong>AI answer:</strong> Modified prompt: 'Which new interior design trends of 2024 could be discussed in the blog, including smart technology and eco-friendly materials? Suggest ideas for visual content to accompany the articles.'</p>
+
+</Block>
+
+## Examples of meta-prompts for different tasks
+
+<Block origin="book" lines="L831-L840">
+
+<Prompt label="Analysing and improving prompts">Analyse this request and suggest how it can be improved to get a more precise answer: 'How do I choose materials for renovating a flat?'</Prompt>
+
+<Prompt label="Creating new prompts">Generate a prompt for discussing new trends in office design focused on remote work.</Prompt>
+
+<Prompt label="Modifying prompts for specific tasks">Adapt this prompt for a task about designing a child's room: 'How do I choose safe and eco-friendly materials for a renovation?'</Prompt>
+
+<Prompt label="Adding detail to prompts">Add details to this request so that the AI can give more specific recommendations: 'How do I choose furniture for a small study?'</Prompt>
+
+<Prompt label="Creating prompt templates">Create a prompt template for writing an article about current trends in interior design that can be reused for different topics.</Prompt>
+
+Meta-prompts are a tool for optimising your work with AI: they improve the quality of your requests and make generating prompts more flexible and adaptable. With meta-prompts you can easily analyse, improve and create prompts for different tasks, which makes your work with AI more effective and productive. Experiment with meta-prompts to find the right solutions for your projects and improve your work with ChatGPT.
+
+</Block>

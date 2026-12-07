@@ -38,5 +38,8 @@
   "home.eyebrow": "קורס מעשי",
   "module.answerHint": "הצגת התשובה המלאה",
   "section.modules": "המודולים בפרק",
-  "section.soon": "המודולים בהכנה."
+  "section.soon": "המודולים בהכנה.",
+  "module.prev": "הקודם",
+  "module.next": "הבא",
+  "module.pager": "ניווט בין מודולים"
 }

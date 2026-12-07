@@ -2,6 +2,15 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-07 — Part 2 complete (modules 2.2–2.12)
+### Added
+- Modules 2.2 Role prompts, 2.3 Dialogue prompts, 2.4 Meta-prompts, 2.5 Correction prompts, 2.6 Sequential prompts, 2.7 Ideal Final Result, 2.8 Turning a task into an algorithm, 2.9 Stating constraints, 2.10 Tone of Voice, 2.11 Copywriting frameworks, 2.12 Testing and correcting a prompt, in EN/HE/RU (draft; EN/HE translated from RU). Heroes fig-025–fig-033 (book order).
+- New block in 2.7: origin of the IFR in TRIZ (Genrich Altshuller).
+- Previous/next module navigation; `.ai-reply` style for short AI answers in worked dialogues.
+- `tools/content/build_module.py` + `modules.json`: generator used for the book-based modules (reads the private extract; not part of the build).
+### Tested
+- `npm run build`: locale parity (12 modules × 3 locales, 43 UI keys), publication guard, 103 pages, Pagefind 99 pages. Browser: section list order 2.1…2.12 (2.10 after 2.9), HE dialogue page RTL with prompts and AI replies, pager links, RU copywriting page at 375 px without horizontal overflow. Book mentioned only in the footer (other hits are generic: "a character from a book", "writing a book").
+
 ## 2026-12-07 — Design v2 (icons, colour, figures)
 ### Added
 - Lucide icons (`@lucide/astro`, ISC) via `Icon.astro`; an icon and a colour tone (clay, sage, ochre, sea, plum, olive; all AA) per section in `sections.json`.

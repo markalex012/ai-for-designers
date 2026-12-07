@@ -38,5 +38,8 @@
   "home.eyebrow": "Практический курс",
   "module.answerHint": "Показать ответ целиком",
   "section.modules": "Модули раздела",
-  "section.soon": "Модули готовятся."
+  "section.soon": "Модули готовятся.",
+  "module.prev": "Назад",
+  "module.next": "Далее",
+  "module.pager": "Навигация по модулям"
 }

@@ -22,6 +22,16 @@ const { Content } = await render(entry);
 const section = sections.find((s) => s.slug === entry.data.section);
 const tone = section?.tone ?? 'clay';
 const draft = entry.data.status === 'draft';
+// Previous / next module in the same section and locale, in course order (2.2 < 2.10).
+const num = (id: string) => id.split('.').map(Number);
+const byId = (a: string, b: string) => { const x = num(a), y = num(b); return x[0] - y[0] || (x[1] ?? 0) - (y[1] ?? 0); };
+const siblings = (await getCollection('modules'))
+  .filter((m) => m.id.startsWith(`${locale}/`) && m.data.section === entry.data.section)
+  .sort((a, b) => (a.data.order ?? 0) - (b.data.order ?? 0) || byId(a.data.id, b.data.id));
+const at = siblings.findIndex((m) => m.id === entry.id);
+const prev = siblings[at - 1];
+const next = siblings[at + 1];
+const link = (m: typeof entry) => href(locale, m.id.split('/').slice(1).join('/'));
 ---
 
 <Base locale={locale} title={entry.data.title} description={entry.data.description}>
@@ -46,6 +56,22 @@ const draft = entry.data.status === 'draft';
     <article class="module">
       <Content />
     </article>
+    {(prev || next) && (
+      <nav class="module-pager" aria-label={t(locale, 'module.pager')}>
+        {prev ? (
+          <a class="module-pager__link" href={link(prev)} rel="prev">
+            <span class="module-pager__dir"><Icon name="ArrowLeft" size={16} class="flip-rtl" />{t(locale, 'module.prev')}</span>
+            <span class="module-pager__title">{prev.data.id} · {prev.data.title}</span>
+          </a>
+        ) : <span />}
+        {next && (
+          <a class="module-pager__link module-pager__link--next" href={link(next)} rel="next">
+            <span class="module-pager__dir">{t(locale, 'module.next')}<Icon name="ArrowRight" size={16} class="flip-rtl" /></span>
+            <span class="module-pager__title">{next.data.id} · {next.data.title}</span>
+          </a>
+        )}
+      </nav>
+    )}
   </div>
 </Base>
 

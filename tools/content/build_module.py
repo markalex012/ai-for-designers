@@ -1,0 +1,138 @@
+# One-time generator for book-based modules (Part 2 onward). Reads the PRIVATE extract
+# private/book-extract/book_text.md (never committed) and line-numbered translation files
+# (tr/<locale>/<id>.txt, kept outside the repo). After generation the MDX files are the source
+# of truth: edit them directly; re-running would overwrite manual edits.
+# Build one module MDX for one locale from the private book extract.
+# Structure is classified from the Russian source line; text comes from a
+# translation file (tr/<locale>/<id>.txt, lines "NNNNN<TAB>text") when given.
+# usage: build_module.py <book_text.md> <modules.json> <module id> <locale> <out_root>
+import json, re, sys, os
+sys.stdout.reconfigure(encoding='utf-8')
+book, cfgp, mid, loc, root = sys.argv[1:6]
+HERE = os.environ.get('TR_ROOT', os.path.dirname(os.path.abspath(__file__)))
+B = {}
+for l in open(book, encoding='utf-8'):
+    m = re.match(r'^(\d{5})  (.*)$', l.rstrip('\n'))
+    if m: B[int(m.group(1))] = m.group(2)
+cfg = next(m for m in json.load(open(cfgp, encoding='utf-8')) if m['id'] == mid)
+S, E = cfg['start'], cfg['end']
+TR = {}
+trp = os.path.join(HERE, 'tr', loc, mid + '.txt')
+if os.path.exists(trp):
+    for l in open(trp, encoding='utf-8'):
+        l = l.rstrip('\n')
+        if not l.strip() or l.startswith('#'): continue
+        n, t = l.split('\t', 1)
+        TR[int(n)] = t
+skip = set(cfg.get('skip', []))
+
+def esc(s): return s.replace('{', '&#123;').replace('}', '&#125;').replace('<', '&lt;').replace('>', '&gt;')
+def txt(n):
+    if loc != 'ru' and n not in TR: raise SystemExit(f'{loc} {mid}: missing translation for line {n}: {B[n][:60]}')
+    return TR.get(n, B[n])
+def bul(s): return s[2:] if s.startswith('- ') else s
+PROMPT = re.compile(r'^- (?:([^"]{1,70}?): )?["«](.*)["»]\.?$')
+def is_prompt(n): return n in B and bool(PROMPT.match(B[n]))
+def is_label(n): return B[n].startswith('- ') and B[n].endswith(':') and is_prompt(n + 1)
+def is_heading(n):
+    s = B[n]
+    if n in cfg.get('headings', []): return True
+    if s.startswith('- ') or s.startswith('[IMAGE') or re.match(r'^\d+\. ', s) or s.startswith('#'): return False
+    if len(s) > 90 or '. ' in s.rstrip('.'): return False
+    if s.endswith(':'):
+        return n + 1 <= E and not B[n + 1].startswith('- ') and not re.match(r'^\d+\. ', B[n + 1])
+    return not s.endswith('.') and not s.endswith('!') and not s.endswith(';')
+
+out, block, blines, label, mode = [], [], [], None, None
+def flush():
+    global block, blines
+    if block:
+        a, b = blines[0], blines[-1]
+        rng = f'L{a}' if a == b else f'L{a}-L{b}'
+        out.append(f'<Block origin="book" lines="{rng}">\n\n' + '\n'.join(block).strip('\n') + '\n\n</Block>\n')
+    block, blines = [], []
+def add(line, n, kind):
+    global mode
+    if block and block[-1] != '' and (kind == 'p' or kind != mode): block.append('')
+    block.append(line); blines.append(n); mode = kind if kind in ('ul', 'ol') else None
+
+INS = {i['after']: i for i in cfg.get('inserts', [])}
+def insert(n):
+    i = INS.get(n)
+    if not i: return
+    flush()
+    out.append(f'<Block origin="new" lines="after L{n}">\n\n' + i['text'][loc].strip() + '\n\n</Block>\n')
+for n in range(S + 1, E + 1):
+    insert(n - 1)
+    if n in skip: continue
+    s = B[n]
+    if s.startswith('[IMAGE'):
+        fid = re.search(r'fig-\d+', s).group(0)
+        if fid == cfg.get('hero'): continue
+        add(f'<Figure id="{fid}" caption />', n, 'p'); continue
+    if n in cfg.get('subheads', []):
+        flush(); mode = None
+        out.append('### ' + esc(re.sub(r'^\d+\. ', '', bul(txt(n))).rstrip(':').strip()) + '\n'); continue
+    if is_prompt(n) and PROMPT.match(B[n]).group(1) in cfg.get('bulletKeys', []):
+        k, _, r = bul(txt(n)).partition(': ')
+        add(f'- **{esc(k)}:** {esc(r)}', n, 'ul'); continue
+    if is_heading(n):
+        flush(); mode = None
+        out.append('## ' + esc(txt(n).rstrip(':').strip()) + '\n'); continue
+    if is_label(n):
+        lt = bul(txt(n)).rstrip(':').strip()
+        if PROMPT.match(B[n + 1]).group(1) in ('Промпт', 'Пример', None) and n + 1 not in cfg.get('subheads', []): label = lt
+        else: add(f'**{esc(lt)}**', n, 'p')
+        continue
+    if s.startswith('- Результат: '):
+        k, _, r = bul(txt(n)).partition(': ')
+        if len(r) > 1 and r[0] == '"' and r.rstrip('.')[-1] == '"': r = r.rstrip('.')[1:-1]
+        add(f'<p class="ai-reply"><strong>{esc(k)}:</strong> {esc(r)}</p>', n, 'p'); continue
+    if is_prompt(n):
+        t = bul(txt(n))
+        if PROMPT.match(B[n]).group(1) is None: key, rest = 'Промпт', t
+        else: key, _, rest = t.partition(': ')
+        a, b = rest.find('"'), rest.rfind('"')
+        body = rest[a + 1:b] if 0 <= a < b else rest.strip('«»" ')
+        rukey = PROMPT.match(B[n]).group(1) or 'Промпт'
+        if rukey.startswith('Ответ'):
+            if label: add(f'**{esc(label)}**', n, 'p'); label = None
+            add(f'<p class="ai-reply"><strong>{esc(key)}:</strong> {esc(body)}</p>', n, 'p'); continue
+        lab = label or (None if rukey == 'Промпт' else key)
+        attr = f' label="{lab.replace(chr(34), "&quot;")}"' if lab else ''
+        add(f'<Prompt{attr}>{esc(body)}</Prompt>', n, 'p'); label = None; continue
+    t = txt(n)
+    if s.startswith('- '):
+        t = bul(t)
+        k, sep, r = t.partition(': ')
+        if sep and len(k) <= 70 and ':' not in k: add(f'- **{esc(k)}:** {esc(r)}', n, 'ul')
+        elif t.endswith(':'): add(f'**{esc(t.rstrip(":"))}**', n, 'p')
+        else: add('- ' + esc(t), n, 'ul')
+    elif re.match(r'^\d+\. ', s):
+        num, _, r = t.partition('. ')
+        k, sep, rr = r.partition(': ')
+        body = f'**{esc(k)}:** {esc(rr)}' if sep and len(k) <= 70 else esc(r)
+        add(f'{num}. {body}', n, 'ol')
+    else:
+        add(esc(t), n, 'p')
+insert(E)
+flush()
+
+fm = ['---', f'id: "{mid}"', 'section: prompt-engineering' if not cfg.get('section') else f'section: {cfg["section"]}',
+      f'title: {json.dumps(cfg["title"][loc], ensure_ascii=False)}',
+      f'description: {json.dumps(cfg["description"][loc], ensure_ascii=False)}',
+      f'sourceLines: L{S}-L{E}', 'origin: book']
+if cfg.get('hero'): fm.append(f'hero: {cfg["hero"]}')
+fm.append('status: draft')
+if loc != 'ru': fm += ['translation:', '  from: ru']
+fm += ['figures: []', '---']
+body = '\n'.join(out)
+imports = ["import Block from '../../../../components/Block.astro';"]
+if '<Prompt' in body: imports.append("import Prompt from '../../../../components/Prompt.astro';")
+if '<Figure' in body: imports.append("import Figure from '../../../../components/Figure.astro';")
+note = cfg.get('note', {}).get(loc)
+res = '\n'.join(fm) + '\n' + '\n'.join(imports) + '\n\n' + (f'{{/* {note} */}}\n\n' if note else '') + body
+p = os.path.join(root, loc, cfg.get('section', 'prompt-engineering'), cfg['slug'] + '.mdx')
+os.makedirs(os.path.dirname(p), exist_ok=True)
+open(p, 'w', encoding='utf-8').write(res)
+print('ok', loc, mid, p, len(res))

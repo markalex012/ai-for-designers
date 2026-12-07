@@ -1,0 +1,258 @@
+[
+ {
+  "id": "2.2",
+  "slug": "role-prompts",
+  "start": 633,
+  "end": 709,
+  "hero": "fig-025",
+  "title": {
+   "ru": "Ролевые промпты",
+   "en": "Role prompts",
+   "he": "פרומפטים של תפקיד"
+  },
+  "description": {
+   "ru": "Как задать AI роль эксперта, чтобы получить точные и профессиональные ответы, и готовый список ролей для дизайнера.",
+   "en": "How to give AI an expert role to get precise, professional answers, plus a ready list of roles for designers.",
+   "he": "איך להגדיר לבינה המלאכותית תפקיד של מומחה כדי לקבל תשובות מדויקות ומקצועיות, ורשימת תפקידים מוכנה למעצבים."
+  }
+ },
+ {
+  "id": "2.3",
+  "slug": "dialogue-prompts",
+  "start": 710,
+  "end": 778,
+  "title": {
+   "ru": "Диалоговые промпты",
+   "en": "Dialogue prompts",
+   "he": "פרומפטים של דיאלוג"
+  },
+  "description": {
+   "ru": "Как вести с AI многоэтапный разговор, сохраняя контекст, и два полных примера диалога: интерьер квартиры и средиземноморский сад.",
+   "en": "How to hold a multi-step conversation with AI while keeping the context, with two complete sample dialogues: a flat interior and a Mediterranean garden.",
+   "he": "איך לנהל עם בינה מלאכותית שיחה רב-שלבית תוך שמירה על ההקשר, ושתי שיחות לדוגמה: עיצוב דירה וגינה ים-תיכונית."
+  }
+ },
+ {
+  "id": "2.4",
+  "slug": "meta-prompts",
+  "start": 779,
+  "end": 841,
+  "hero": "fig-026",
+  "title": {
+   "ru": "Метапромты",
+   "en": "Meta-prompts",
+   "he": "מטה-פרומפטים"
+  },
+  "description": {
+   "ru": "Промпты, которые анализируют, улучшают и создают другие промпты: примеры для интерьера, офиса и контента.",
+   "en": "Prompts that analyse, improve and create other prompts, with examples for interiors, offices and content.",
+   "he": "פרומפטים שמנתחים, משפרים ויוצרים פרומפטים אחרים, עם דוגמאות לעיצוב פנים, למשרדים ולתוכן."
+  }
+ },
+ {
+  "id": "2.5",
+  "slug": "correction-prompts",
+  "start": 842,
+  "end": 908,
+  "hero": "fig-027",
+  "title": {
+   "ru": "Коррекционные промпты",
+   "en": "Correction prompts",
+   "he": "פרומפטים של תיקון"
+  },
+  "description": {
+   "ru": "Как уточнять, дополнять и исправлять ответы AI, не начиная заново: примеры для гостиной и сада.",
+   "en": "How to clarify, extend and correct AI answers without starting over, with examples for a living room and a garden.",
+   "he": "איך לחדד, להשלים ולתקן את תשובות הבינה המלאכותית בלי להתחיל מחדש, עם דוגמאות לסלון ולגינה."
+  }
+ },
+ {
+  "id": "2.6",
+  "slug": "sequential-prompts",
+  "start": 909,
+  "end": 989,
+  "hero": "fig-028",
+  "title": {
+   "ru": "Последовательные промпты",
+   "en": "Sequential prompts",
+   "he": "פרומפטים רציפים"
+  },
+  "description": {
+   "ru": "Как разбить сложную задачу на цепочку связанных запросов: квартира, сад на 500 м², спальня и рекламная кампания.",
+   "en": "How to split a complex task into a chain of linked requests: a flat, a 500 m² garden, a bedroom and an advertising campaign.",
+   "he": "איך לחלק משימה מורכבת לשרשרת של בקשות קשורות: דירה, גינה של 500 מ״ר, חדר שינה וקמפיין פרסומי."
+  }
+ },
+ {
+  "id": "2.7",
+  "slug": "ideal-final-result",
+  "start": 990,
+  "end": 1064,
+  "hero": "fig-029",
+  "title": {
+   "ru": "Идеальный конечный результат",
+   "en": "The Ideal Final Result",
+   "he": "התוצאה הסופית האידיאלית"
+  },
+  "description": {
+   "ru": "Как описать, что именно вы хотите получить от AI: цель, критерии успеха и ограничения, с готовыми формулировками для интерьера, сада и сайта.",
+   "en": "How to describe exactly what you want from AI: the goal, success criteria and constraints, with ready wording for an interior, a garden and a website.",
+   "he": "איך לתאר בדיוק מה אתם רוצים לקבל מהבינה המלאכותית: מטרה, קריטריונים להצלחה ומגבלות, עם ניסוחים מוכנים לעיצוב פנים, לגינה ולאתר."
+  },
+  "inserts": [
+   {
+    "after": 996,
+    "text": {
+     "ru": "**Откуда взялся ИКР.** Понятие идеального конечного результата пришло из ТРИЗ — теории решения изобретательских задач, которую создал советский инженер-изобретатель и писатель Генрих Альтшуллер. В ТРИЗ ИКР — это воображаемое решение, при котором нужная функция выполняется сама собой, без лишних затрат и вредных побочных эффектов. В работе с AI мы используем эту идею в упрощённом виде: как точное описание результата, к которому должен привести запрос.",
+     "en": "**Where the IFR comes from.** The idea of the Ideal Final Result comes from TRIZ, the theory of inventive problem solving created by the Soviet engineer, inventor and writer Genrich Altshuller. In TRIZ, the IFR is an imagined solution in which the required function is performed by itself, with no extra cost and no harmful side effects. In work with AI we use a simpler version of this idea: a precise description of the result your request should lead to.",
+     "he": "**מאיפה הגיעה התס״א.** הרעיון של התוצאה הסופית האידיאלית מגיע מ-TRIZ, התאוריה לפתרון בעיות המצאתיות שפיתח המהנדס, הממציא והסופר הסובייטי גנריך אלטשולר. ב-TRIZ, התוצאה הסופית האידיאלית היא פתרון מדומיין שבו הפונקציה הנדרשת מתבצעת מעצמה, בלי עלויות נוספות ובלי תופעות לוואי מזיקות. בעבודה עם בינה מלאכותית אנחנו משתמשים בגרסה פשוטה יותר של הרעיון: תיאור מדויק של התוצאה שהבקשה צריכה להוביל אליה."
+    }
+   }
+  ]
+ },
+ {
+  "id": "2.8",
+  "slug": "task-algorithm",
+  "start": 1065,
+  "end": 1113,
+  "title": {
+   "ru": "Алгоритмизация задачи",
+   "en": "Turning a task into an algorithm",
+   "he": "הפיכת משימה לאלגוריתם"
+  },
+  "description": {
+   "ru": "Как разложить дизайнерскую задачу на шаги и вести AI по ним: пятишаговые алгоритмы для спальни и средиземноморского сада.",
+   "en": "How to break a design task into steps and guide the AI through them: five-step algorithms for a bedroom and a Mediterranean garden.",
+   "he": "איך לפרק משימת עיצוב לצעדים ולהוביל את הבינה המלאכותית דרכם: אלגוריתמים של חמישה צעדים לחדר שינה ולגינה ים-תיכונית."
+  }
+ },
+ {
+  "id": "2.9",
+  "slug": "constraints",
+  "start": 1114,
+  "end": 1173,
+  "hero": "fig-030",
+  "bulletKeys": [
+   "Физические",
+   "Финансовые",
+   "Временные",
+   "Стилистические",
+   "Экологические"
+  ],
+  "title": {
+   "ru": "Формулировка ограничений",
+   "en": "Stating constraints",
+   "he": "ניסוח מגבלות"
+  },
+  "description": {
+   "ru": "Пять видов ограничений — физические, финансовые, временные, стилистические и экологические — и как вписать их в промпт для гостиной, сада и офиса.",
+   "en": "Five kinds of constraints (physical, financial, time, stylistic and ecological) and how to build them into a prompt for a living room, a garden and an office.",
+   "he": "חמישה סוגי מגבלות (פיזיות, כספיות, זמן, סגנון וסביבה) ואיך לשלב אותן בפרומפט לסלון, לגינה ולמשרד."
+  }
+ },
+ {
+  "id": "2.10",
+  "slug": "tone-of-voice",
+  "start": 1174,
+  "end": 1238,
+  "hero": "fig-031",
+  "subheads": [
+   1190,
+   1206
+  ],
+  "title": {
+   "ru": "Подбор Tone of Voice",
+   "en": "Choosing the Tone of Voice",
+   "he": "בחירת טון הדיבור"
+  },
+  "description": {
+   "ru": "Пять тонов общения — дружелюбный, профессиональный, креативный, технический и минималистичный — с примерами для интерьера и ландшафта.",
+   "en": "Five tones of voice (friendly, professional, creative, technical and minimalist) with examples for interiors and landscapes.",
+   "he": "חמישה טוני דיבור (ידידותי, מקצועי, יצירתי, טכני ומינימליסטי) עם דוגמאות לעיצוב פנים ולעיצוב נוף."
+  }
+ },
+ {
+  "id": "2.11",
+  "slug": "copywriting-frameworks",
+  "start": 1239,
+  "end": 1396,
+  "hero": "fig-032",
+  "subheads": [
+   1248,
+   1260,
+   1270,
+   1280,
+   1292,
+   1300,
+   1309,
+   1317,
+   1324,
+   1331,
+   1338,
+   1361,
+   1364,
+   1367,
+   1370,
+   1373,
+   1376,
+   1379,
+   1382,
+   1385,
+   1388,
+   1391
+  ],
+  "bulletKeys": [
+   "Attention",
+   "Interest",
+   "Desire",
+   "Action",
+   "Problem",
+   "Agitation",
+   "Solution",
+   "Features",
+   "Advantages",
+   "Benefits",
+   "Picture",
+   "Promise",
+   "Prove",
+   "Push"
+  ],
+  "title": {
+   "ru": "Копирайтерские фреймворки",
+   "en": "Copywriting frameworks",
+   "he": "מסגרות קופירייטינג"
+  },
+  "description": {
+   "ru": "Одиннадцать формул продающего текста — AIDA, PAS, FAB, 4P, 4C, QUEST, 4U, BAB, PSB, Star-Chain-Hook и ACCA — с примерами для интерьера и сада и готовыми промптами.",
+   "en": "Eleven formulas for persuasive copy (AIDA, PAS, FAB, 4P, 4C, QUEST, 4U, BAB, PSB, Star-Chain-Hook and ACCA) with interior and garden examples and ready prompts.",
+   "he": "אחת-עשרה נוסחאות לטקסט משכנע (AIDA, PAS, FAB, 4P, 4C, QUEST, 4U, BAB, PSB, Star-Chain-Hook ו-ACCA) עם דוגמאות לעיצוב פנים ולגינה ופרומפטים מוכנים."
+  },
+  "headings": [
+   1360
+  ]
+ },
+ {
+  "id": "2.12",
+  "slug": "testing-prompts",
+  "start": 1397,
+  "end": 1443,
+  "hero": "fig-033",
+  "bulletKeys": [
+   "Оценка результата",
+   "Идентификация проблемы",
+   "Оценка повторного результата",
+   "Финальная оценка",
+   "Проблема"
+  ],
+  "title": {
+   "ru": "Тестирование и корректировка промпта",
+   "en": "Testing and correcting a prompt",
+   "he": "בדיקה ותיקון של פרומפט"
+  },
+  "description": {
+   "ru": "Цикл из шести шагов: написать, проверить, найти проблему, исправить, перепроверить и утвердить — на примерах кухни, сада и освещения.",
+   "en": "A six-step loop (write, check, find the problem, correct, retest and approve) with examples for a kitchen, a garden and lighting.",
+   "he": "מחזור של שישה צעדים (כתיבה, בדיקה, זיהוי הבעיה, תיקון, בדיקה חוזרת ואישור) עם דוגמאות למטבח, לגינה ולתאורה."
+  }
+ }
+]

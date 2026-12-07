@@ -1,0 +1,140 @@
+---
+id: "6.3"
+section: gpt-agents
+title: "A virtual design assistant"
+description: "Nine steps: from goals and choosing a platform to scenarios, visuals and new features."
+sourceLines: L3697-L3741
+origin: book
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L3698">
+
+Creating a virtual design assistant is a process with several stages, from choosing a platform and configuring the model to integration and customising features for specific needs. Such an assistant can generate ideas, suggest interior design solutions, select materials and help with client communication. Let's go through how to create such an assistant step by step.
+
+</Block>
+
+## Step 1: Defining tasks and goals
+
+<Block origin="book" lines="L3700-L3704">
+
+Before you start creating a virtual assistant, define the main functions it will perform. For example:
+
+- Generating interior design ideas.
+- Helping choose a style, colour schemes and materials.
+- Answering clients' questions and recommending designs.
+- Creating room plans and selecting furniture.
+
+</Block>
+
+## Step 2: Choosing a platform and model
+
+<Block origin="book" lines="L3706-L3708">
+
+To create a virtual assistant, you can use several platforms that support GPT models, such as OpenAI GPT-4, Google Dialogflow or Microsoft Azure AI. Choose the platform that matches your technical capabilities and goals.
+
+**Example of using GPT-4**
+
+- GPT-4 is well suited to building intelligent assistants that understand context, can handle complex requests and generate creative ideas.
+
+</Block>
+
+<Block origin="new" lines="after L3708">
+
+<UpdateNote checked="2026-12-07" source="https://developers.openai.com/api/docs/models">
+
+GPT-4 is no longer a current model: on OpenAI's models page the flagship at the time of checking was the GPT-6 family. The principle stays the same — a platform that fits your tasks and skills — but check the names of platforms and models in their current documentation.
+
+</UpdateNote>
+
+</Block>
+
+## Step 3: Configuring the base model
+
+<Block origin="book" lines="L3710-L3714">
+
+You can configure the model by training it on interior design data:
+
+- Upload a database with descriptions of different styles, materials, trends and techniques.
+- Train the model on examples of client interactions so that it can suggest the right solutions based on given parameters.
+
+<Prompt label="Example prompt for configuration">Create a virtual design assistant that can suggest interior design ideas and choose colour schemes and materials, taking the client's preferences into account.</Prompt>
+
+</Block>
+
+## Step 4: Creating a conversation scenario
+
+<Block origin="book" lines="L3716-L3720">
+
+Develop conversation scenarios in which the assistant will talk with users. Key elements:
+
+<Prompt label="Greeting and introduction">Hello! How can I help you today? Would you like to discuss a design idea or get recommendations on materials?</Prompt>
+
+<Prompt label="Clarifying preferences">Which interior style do you prefer: minimalism, Scandinavian, loft?</Prompt>
+
+<Prompt label="Offering options">Based on your preferences, I suggest considering these options: a light Scandinavian interior with natural materials or a modern loft with contrasting accents.</Prompt>
+
+<Prompt label="Additional questions">What is your budget? What is the lighting like in the room? Which colours do you like?</Prompt>
+
+</Block>
+
+## Step 5: Integrating visual elements
+
+<Block origin="book" lines="L3722-L3724">
+
+For users' convenience, it is important to add visuals:
+
+- Connect image generation or a selection of inspiring interior examples on request.
+- Include links to idea sources (Pinterest, Houzz, etc.) that match the assistant's suggestions.
+
+</Block>
+
+## Step 6: Integrating with messengers or a website
+
+<Block origin="book" lines="L3726">
+
+Set up the assistant to work through messengers (for example, Telegram, WhatsApp) or through an interface on your website. This lets users interact with it easily in a convenient format.
+
+</Block>
+
+## Step 7: Testing and adjusting
+
+<Block origin="book" lines="L3728-L3733">
+
+Test it on different conversation scenarios. Make sure the assistant:
+
+- Understands requests and interprets them correctly.
+- Answers complex questions sensibly and can hold multi-turn conversations.
+- Suggests creative ideas that match the request.
+
+<Prompt label="Example prompt for creating a virtual design assistant">Create a virtual interior design assistant that helps choose a style, colour palette and furniture for rooms. The assistant should ask clarifying questions, offer several design options and give advice on choosing materials depending on the client's preferences.</Prompt>
+
+</Block>
+
+## Step 8: Learning from real data
+
+<Block origin="book" lines="L3735">
+
+As users interact with the assistant, train the model on real data to improve the quality of answers and adapt the assistant to real tasks and requests.
+
+</Block>
+
+## Step 9: Adding features and expanding capabilities
+
+<Block origin="book" lines="L3737-L3741">
+
+Over time you can add new features, such as:
+
+- Built-in recommendations of furniture and decor shops or suppliers.
+- The ability to create 3D layouts based on the suggested ideas.
+- Calendar integration for scheduling consultations and meetings.
+
+Creating a virtual design assistant is an investment in better client service and automating routine tasks. With the right approach, such an agent can become your indispensable helper in working with clients and developing designs.
+
+</Block>

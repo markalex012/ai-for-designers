@@ -1,0 +1,122 @@
+---
+id: "6.6"
+section: gpt-agents
+title: "How a GPT agent learns from real data"
+description: "Collecting and analysing conversations, examples in prompts, ratings, CRM and continuous improvement."
+sourceLines: L3852-L3888
+origin: book
+hero: fig-058
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L3853">
+
+A GPT agent learns from real data using various methods and approaches that make it more accurate and relevant when interacting with users. Here is how it happens:
+
+</Block>
+
+<Block origin="new" lines="after L3853">
+
+<UpdateNote checked="2026-12-07" source="https://developers.openai.com/api/docs/guides/model-optimization">
+
+An important clarification: a GPT agent does not learn from conversations by itself. The model does not change from talking to users — you make the improvements: edit the instructions and add examples and knowledge files the agent searches for answers. Real model training (fine-tuning) is a separate procedure through the API, and OpenAI is winding it down: existing customers can create new training jobs until 15 December 2026.
+
+</UpdateNote>
+
+</Block>
+
+## 1. Collecting data from real interactions
+
+<Block origin="book" lines="L3855-L3858">
+
+To improve a GPT agent's work, it is important to collect data from its interactions with users. This can be:
+
+- Conversation logs that record questions and answers.
+- Analysis of successful and unsuccessful conversation scenarios.
+- User feedback (for example, ratings of answer quality).
+
+</Block>
+
+## 2. Analysing and categorising the data
+
+<Block origin="book" lines="L3860-L3862">
+
+After collecting the data, it is important to analyse it:
+
+- **Identifying typical questions and scenarios:** Which requests come up most often? For example, for a course sales agent these may be questions about the price, course length or training format.
+- **Categorising objections and difficult situations:** For example, common objections such as "too expensive" or "no time to study" can be put into separate categories so the answers can be improved later.
+
+</Block>
+
+## 3. Using the data to fine-tune the model
+
+<Block origin="book" lines="L3864-L3866">
+
+GPT agents can be fine-tuned on new data:
+
+- **Creating additional training datasets:** You can build special sets of conversations based on real interactions. These sets include example questions and answers improved with the context in mind.
+- **Adding more examples to prompts:** Even if you cannot fully fine-tune the model, you can prepare more specific prompts that include examples. For example: "When a client asks about discounts, answer: 'We can offer instalments or a free personal consultation if you register today.'"
+
+</Block>
+
+## 4. Feedback and correction based on ratings
+
+<Block origin="book" lines="L3868-L3870">
+
+Building in a feedback mechanism lets users rate the quality of the agent's answers:
+
+- **Built-in ratings after each answer:** After each interaction you can invite the user to rate how useful the answer was (for example, on a scale of 1 to 5).
+- **Using ratings to adjust scenarios:** Ratings help you find weak spots in the scenarios and improve them. For example, if answers to price questions often get low ratings, this may show that more detailed and clear explanations are needed.
+
+</Block>
+
+## 5. Using machine learning to improve answers
+
+<Block origin="book" lines="L3872-L3874">
+
+Models can use machine learning methods to analyse large amounts of data:
+
+- **Clustering and topic analysis:** Analysing interaction logs reveals the main topics and subtopics, so that the agent can better understand the context and the essence of a request.
+- **Learning from examples of right and wrong answers:** The model can be fine-tuned on examples of successful and unsuccessful interactions to avoid mistakes in the future.
+
+</Block>
+
+## 6. Configuring and regularly updating scripts
+
+<Block origin="book" lines="L3876-L3878">
+
+Over time, the scripts the agent follows can become outdated or less relevant. So it is important to regularly:
+
+- Update databases to reflect new products, changes in offers and trends.
+- Add new examples and scenarios to prompts, especially when new types of requests or objections appear.
+
+</Block>
+
+## 7. Integrating with CRM and analytics systems
+
+<Block origin="book" lines="L3880-L3882">
+
+Using data from a CRM system lets the agent get more relevant information about the client:
+
+- If the client has already dealt with your company, the agent can take previous requests into account and offer solutions based on the interaction history.
+- Analytics systems can automatically identify the best answers to certain questions, which helps tune the agent based on real data.
+
+</Block>
+
+## 8. Constant monitoring and iterative improvement
+
+<Block origin="book" lines="L3884-L3887">
+
+Even after fine-tuning, the agent should keep learning from new data:
+
+- Analyse interactions regularly to find bottlenecks.
+- Keep improving the answers by adding new examples and adapting them to changes in demand or market conditions.
+
+Training a GPT agent on real data is a continuous process that involves collecting, analysing and using data to improve the quality of answers. The more data and examples pass through the model, the more accurate and better adapted to real tasks the agent becomes. Integrating CRM data, log analysis and user feedback make the agent not only useful but a truly effective tool for your business.
+
+</Block>

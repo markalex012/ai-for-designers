@@ -2,6 +2,16 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-07 — Part 6, batch 1 (GPT agents, modules 6.1–6.10)
+### Added
+- Section S14 "AI Assistants and GPT Agents": intro (Book, L3608–L3616; phrases naming the book replaced by "this section", recorded in a source comment) and modules 6.1 Building a basic GPT agent, 6.2 Types of GPT agents for designers, 6.3 A virtual design assistant, 6.4 Hands-on: a course sales consultant agent, 6.5 Improving the agent's answers, 6.6 How a GPT agent learns from real data, 6.7 Collecting feedback from clients, 6.8 Embedding a conversation interface, 6.9 Making the interface intuitive, 6.10 Testing, adjusting and launching, in EN/HE/RU (draft; EN/HE translated from RU). They sort before A4/A5. Alt text for fig-055–fig-060.
+- Update notes (checked 2026-12-07, with sources): GPT-3/GPT-4 are outdated, choose from the current models list (6.1, 6.3); custom GPTs scheduled to retire on 2026-12-11, move scenarios to Projects or plugin instructions (6.4); an agent does not train itself on conversations, improvements come from instructions, examples and knowledge files; OpenAI fine-tuning accepts new jobs from existing customers only until 2026-12-15 (6.6).
+- New block: conversation logs and feedback are personal data — inform users, keep the minimum, anonymise, no third-party transfer without consent (6.7).
+- Source typos fixed and recorded: "С“здай" → "Создай", "”ример" → "Пример" (6.2).
+- Generator: `fixes` (per-line source corrections), `promptBlocks` (multi-line prompts), `boldLines`, `keyParas`, `keyReplies`; headings drop list markers; a line followed by a forced list item is no longer taken as a prompt label (it had silently dropped L3904).
+### Tested
+- `npm run build`: locale parity (55 modules × 3 locales), publication guard (350 files), Pagefind 228 pages. All earlier modules regenerated: no changes. Coverage script: every source line of 6.1–6.10 present in the RU output. Browser: S14 lists 6.1…6.10 then A4, A5; HE 6.4 multi-line prompt and HE 6.6 update note at 375 px without horizontal overflow. Book mentioned only in the footer (other hit: "book clients").
+
 ## 2026-12-07 — Appendices A9, A4, A5
 ### Added
 - A9 The ideal prompt formula (eight parts and 23 worked examples) in S03 after 1.10 (`order: 101`); A4 Role-play interior designer GPT agent (with the copyable system prompt) and A5 Ten conversation scenarios for a designer agent in S14 "AI Assistants and GPT Agents" (`order: 200/201`, after the Part 6 modules to come). EN/HE/RU, draft. Alt text for fig-124, fig-125, fig-128.

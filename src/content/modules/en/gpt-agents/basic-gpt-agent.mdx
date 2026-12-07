@@ -1,0 +1,123 @@
+---
+id: "6.1"
+section: gpt-agents
+title: "Building a basic GPT agent"
+description: "Six steps: goals, model, scenarios, integration, testing and launch."
+sourceLines: L3617-L3657
+origin: book
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L3618">
+
+Building a basic GPT agent is the first step toward bringing smart technology into your business processes. GPT agents can handle a wide range of tasks, from customer support to content generation. In this chapter we will look in detail at how to develop and configure a simple but effective GPT agent that will become the foundation for later improvements.
+
+</Block>
+
+## 1.1. Defining the agent's goals and tasks
+
+<Block origin="book" lines="L3620-L3626">
+
+Before you start building an agent, it is important to define its tasks and goals clearly. Questions to answer:
+
+- What problems should the agent solve?
+- **What kind of interaction is expected:** answering questions, helping with decisions or collecting information?
+- What results are needed? For example, higher conversion, a better customer experience or automating routine tasks.
+
+Working these points out will help you form a clear vision of what the agent should be.
+
+<Prompt label="Example scenario">Create a GPT agent for an online store that helps users choose suitable products based on their preferences.</Prompt>
+
+</Block>
+
+## 1.2. Choosing and configuring the model
+
+<Block origin="book" lines="L3628">
+
+The basis of any GPT agent is a language model. Various models are available today, such as GPT-3 and GPT-4. The choice of model depends on the complexity of the task and the required quality of answers.
+
+</Block>
+
+<Block origin="new" lines="after L3628">
+
+<UpdateNote checked="2026-12-07" source="https://developers.openai.com/api/docs/models">
+
+Model names date quickly: GPT-3 was retired long ago, and GPT-4 has been replaced by newer generations. On OpenAI's models page the flagship at the time of checking was the GPT-6 family. Choose a model from the current list, not by the name in an example.
+
+</UpdateNote>
+
+</Block>
+
+<Block origin="book" lines="L3629-L3633">
+
+For a basic agent, consider:
+
+- **Model type:** Whether a standard model will do or you need to look at specialised options.
+- **Tone:** Formal or informal, friendly or businesslike.
+- **Context and memory:** How much the agent should remember previous interactions and use them in its answers.
+
+After choosing the model, it is important to configure the parameters so that the agent gives answers in the right format and meets users' expectations.
+
+</Block>
+
+## 1.3. Designing conversation scenarios
+
+<Block origin="book" lines="L3635-L3640">
+
+The next stage is creating the scenarios your agent will follow. This includes working out possible questions and answers, as well as transition scenarios:
+
+- **Standard questions:** For example, "How do I place an order?" or "How do I return an item?"
+- **Clarifying questions:** If the answer depends on details, the agent should be able to ask clarifying questions to give accurate information.
+- **Emotional responses:** The agent can adapt its tone to the user's mood or needs.
+
+**Example**
+
+If a client asks, "Help me choose a gift," the agent can ask clarifying questions: "Who is the gift for? What is your budget? What does the person like?"
+
+</Block>
+
+## 1.4. Integrating with a platform
+
+<Block origin="book" lines="L3642-L3645">
+
+Once the interaction logic is designed, it is important to integrate the agent with the platforms you need: websites, chats, messengers and other systems. Integration may include:
+
+- Setting up a web interface or a module for the website.
+- Integrating with CRM systems to collect data and personalise interactions.
+- Connecting to messengers (for example, Telegram, WhatsApp) to provide round-the-clock support.
+
+</Block>
+
+## 1.5. Testing and debugging
+
+<Block origin="book" lines="L3647-L3651">
+
+Before putting the agent into production, you need to test it:
+
+- Check that all scenarios work correctly.
+- Make sure the agent interprets questions correctly and gives relevant answers.
+- Run stress tests to see how the agent copes with a large number of simultaneous requests.
+
+Based on the tests, it is important to make adjustments and optimise the agent's work.
+
+</Block>
+
+## 1.6. Launch and monitoring
+
+<Block origin="book" lines="L3653-L3657">
+
+After the agent goes live, keep tracking its effectiveness:
+
+- Analyse conversation logs and improve answers based on real requests.
+- Set up automatic reports to track key metrics such as response speed, user satisfaction and the number of successfully resolved questions.
+- Roll out updates and new scenarios as the business develops.
+
+Building a basic GPT agent is the first and important step toward automation and better client interaction. The right approach to designing and configuring such an agent will significantly increase efficiency and simplify routine tasks.
+
+</Block>

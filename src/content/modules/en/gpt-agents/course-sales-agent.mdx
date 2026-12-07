@@ -1,0 +1,140 @@
+---
+id: "6.4"
+section: gpt-agents
+title: "Hands-on: a course sales consultant GPT agent"
+description: "A step-by-step example: goals, setup, scenarios, CRM, testing and improving the agent."
+sourceLines: L3742-L3794
+origin: book
+hero: fig-056
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L3743-L3744">
+
+How to build, configure and improve a GPT agent step by step, in practical and technical terms, using a "Course sales consultant for designers" in ChatGPT as an example
+
+A GPT agent that helps sell courses for designers is a useful tool for automating sales and interacting with potential clients. In this chapter we will go through the step-by-step process of creating such an agent: from the initial setup to optimising its work.
+
+</Block>
+
+## 4.1. Step 1: Defining the agent's tasks and goals
+
+<Block origin="book" lines="L3746-L3752">
+
+The first and most important step is to define clearly the tasks the agent will perform. For a course sales consultant the main functions are:
+
+- Attracting clients' attention and generating interest in the courses.
+- Answering frequently asked questions about the courses (prices, content, formats).
+- Collecting potential clients' contact details and arranging consultations.
+- Support at every stage of the purchase decision.
+
+**Example task**
+
+Create a GPT agent that can describe the content of the courses, adapt to the client's interests and offer discounts or extra bonuses.
+
+</Block>
+
+## 4.2. Step 2: Choosing a platform and initial setup
+
+<Block origin="book" lines="L3754-L3756">
+
+To create such an agent in ChatGPT you need to:
+
+- **Choose a platform:** We use OpenAI ChatGPT with access to GPT-4 for higher-quality handling of client requests.
+- **Configure the base model:** Start by configuring the model to understand the main conversation scenarios, such as greeting, presenting a course and answering questions.
+
+</Block>
+
+<Block origin="new" lines="after L3756">
+
+<UpdateNote checked="2026-12-07" source="https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq">
+
+In ChatGPT such an agent used to be built as a custom GPT. OpenAI is retiring custom GPTs (scheduled date: 11 December 2026) and moving them into its new plugin system. The scenarios and prompts of this chapter remain useful: move them into a project's (Projects) or a plugin's instructions. The GPT-4 model is also outdated — see "Building a basic GPT agent".
+
+</UpdateNote>
+
+</Block>
+
+<Block origin="book" lines="L3758">
+
+<Prompt label="Example prompt for configuration">Create an agent that presents interior design courses. The agent should explain what the course teaches, what the benefits of the training are and what results to expect after completing it.</Prompt>
+
+</Block>
+
+## 4.3. Step 3: Creating conversation scenarios
+
+<Block origin="book" lines="L3760-L3772">
+
+For the agent to work effectively, you need to work out the conversation scenarios:
+
+**Greeting and making contact**
+
+- The agent should greet the client and find out what they are interested in.
+
+<Prompt label="Example phrase">Hello! Interested in design courses? I can tell you more about what we offer and help you find the right course.</Prompt>
+
+**Presenting the courses**
+
+- The agent explains which courses are available, how they are useful and what exactly the client will get.
+
+<Prompt label="Example phrase">We have several courses: for beginners, experienced designers and interior specialists. Tell me what interests you, and I will find a course for you.</Prompt>
+
+**Answering questions and objections**
+
+- The agent should be ready to answer typical questions about prices, the training format and results.
+
+<Prompt label="Example phrase">Our courses include video lessons, practical assignments and access to a private designers' community. The price depends on the package you choose.</Prompt>
+
+**Collecting contact information and arranging consultations**
+
+- The agent offers to book a free consultation or leave contact details.
+
+<Prompt label="Example phrase">If you would like more information or have questions for our consultant, leave your number and we will get in touch.</Prompt>
+
+</Block>
+
+## 4.4. Step 4: Integrating with platforms and CRM
+
+<Block origin="book" lines="L3774-L3776">
+
+For convenient use and management of requests, it is important to integrate the agent with your systems:
+
+- **CRM integration:** Connect a CRM system to collect contact details and record requests automatically.
+- **Messenger integration:** Set up the agent in messengers (for example, Telegram) so that clients find it easier to communicate and leave requests.
+
+</Block>
+
+## 4.5. Step 5: Testing and adjusting
+
+<Block origin="book" lines="L3778-L3781">
+
+After setting up and creating the scenarios, be sure to test the agent:
+
+- **Testing answer accuracy:** Check how correctly the agent answers questions about the courses.
+- **Testing objection handling:** Check how the agent copes with typical client objections, such as price or lack of time.
+
+Use the feedback and adjust the scenarios to improve the quality of the agent's work.
+
+</Block>
+
+## 4.6. Step 6: Improving and upgrading the agent
+
+<Block origin="book" lines="L3783-L3793">
+
+For the agent to be as effective as possible, you need to update its knowledge regularly and adapt it to new needs:
+
+- **Training on new data:** Add new example conversations, taking into account the questions clients ask often.
+- **Optimising scenarios:** Analyse conversation logs and change the scripts to improve conversion and client satisfaction.
+- **Adding personalisation:** Configure the agent so that it can adapt to different types of clients, for example by offering personalised discounts or bonuses.
+
+<Prompt label="Example prompt for configuring the agent">{"Configure a GPT agent that helps sell interior design courses. The agent should:\n- Greet the client and find out their interests.\n- Present the courses, describing their benefits and results.\n- Answer questions about the training format and cost.\n- Offer to book a consultation or leave contact details."}</Prompt>
+
+Creating a GPT agent that helps sell courses for designers is a process that involves both technical aspects and setting up conversation scenarios. The right approach to creating and training the agent will let you automate the sales process and improve interaction with clients, making it more personal and convenient.
+
+</Block>

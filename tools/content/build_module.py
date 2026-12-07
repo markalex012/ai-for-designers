@@ -15,6 +15,7 @@ for l in open(book, encoding='utf-8'):
     m = re.match(r'^(\d{5})  (.*)$', l.rstrip('\n'))
     if m: B[int(m.group(1))] = m.group(2)
 cfg = next(m for m in json.load(open(cfgp, encoding='utf-8')) if m['id'] == mid)
+for k, (a, b) in cfg.get('fixes', {}).items(): B[int(k)] = B[int(k)].replace(a, b)
 S, E = cfg['start'], cfg['end']
 TR = {}
 trp = os.path.join(HERE, 'tr', loc, mid + '.txt')
@@ -35,7 +36,7 @@ def bul(s): return s[2:] if s.startswith('- ') else s
 PROMPT = re.compile(r'^- (?:([^"]{1,70}?): )?["«](.*)["»](?:\s*\([^"]*\))?\.?$')
 BULLET_KEYS = ['Пример использования'] + cfg.get('bulletKeys', [])
 def is_prompt(n): return n in B and bool(PROMPT.match(B[n]))
-def is_label(n): return n in cfg.get('labels', []) or B[n].startswith('- ') and (B[n].endswith(':') or (': ' not in B[n] and len(B[n]) < 90 and not B[n].endswith(('.', '!', '?')))) and is_prompt(n + 1)
+def is_label(n): return n in cfg.get('labels', []) or n + 1 not in cfg.get('listItems', []) and B[n].startswith('- ') and (B[n].endswith(':') or (': ' not in B[n] and len(B[n]) < 90 and not B[n].endswith(('.', '!', '?')))) and is_prompt(n + 1)
 def is_heading(n):
     s = B[n]
     if n in cfg.get('headings', []): return True
@@ -91,6 +92,24 @@ for n in range(S + 1, E + 1):
         r = bul(txt(n)).strip()
         if len(r) > 1 and r[0] in '"«“' and r[-1] in '"»”': r = r[1:-1]
         add(f'<p class="ai-reply">{esc(r)}</p>', n, 'p'); continue
+    pb = next((c for c in cfg.get('promptBlocks', []) if c['start'] <= n <= c['end']), None)
+    if pb:
+        if n == pb['start']:
+            body = '\n'.join(txt(k) for k in range(pb['start'], pb['end'] + 1)).strip()
+            if body[:1] in '"«“' and body[-1:] in '"»”': body = body[1:-1]
+            attr = f' label="{label.replace(chr(34), "&quot;")}"' if label else ''
+            add(f'<Prompt{attr}>{{{json.dumps(body, ensure_ascii=False)}}}</Prompt>', n, 'p'); label = None
+        continue
+    if n in cfg.get('boldLines', []):
+        add(f'**{esc(bul(txt(n)).rstrip(":").strip())}**', n, 'p'); continue
+    if n in cfg.get('keyParas', []):
+        k, _, r = bul(txt(n)).partition(': ')
+        add(f'**{esc(k)}:** {esc(r)}', n, 'p'); continue
+    if n in cfg.get('keyReplies', []):
+        k, _, r = bul(txt(n)).partition(': ')
+        r = r.strip()
+        if r[:1] in '"«“' and r[-1:] in '"»”': r = r[1:-1]
+        add(f'<p class="ai-reply"><strong>{esc(k)}:</strong> {esc(r)}</p>', n, 'p'); continue
     if n in cfg.get('labelLines', []):
         label = bul(txt(n)).rstrip(':').strip(); continue
     if n in cfg.get('listItems', []) and is_prompt(n):
@@ -115,7 +134,7 @@ for n in range(S + 1, E + 1):
         add(f'- **{esc(k)}:** {esc(r)}', n, 'ul'); continue
     if is_heading(n):
         flush(); mode = None
-        out.append('## ' + esc(txt(n).rstrip(':').strip()) + '\n'); continue
+        out.append('## ' + esc(bul(txt(n)).rstrip(':').strip()) + '\n'); continue
     if is_label(n):
         lt = bul(txt(n)).rstrip(':').strip().rstrip('.')
         if PROMPT.match(B[n + 1]).group(1) in ('Промпт', 'Промт', 'Prompt', 'Пример', None) and n + 1 not in cfg.get('subheads', []): label = lt

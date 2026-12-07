@@ -1,0 +1,113 @@
+---
+id: "6.8"
+section: gpt-agents
+title: "Embedding a conversation interface"
+description: "Platform, conversation structure, API and webhooks, design, personalisation, tests and metrics."
+sourceLines: L3962-L4000
+origin: book
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+<Block origin="book" lines="L3963">
+
+Integrating a conversation interface properly is the key to a GPT agent's successful interaction with users. In this section we will look at how to implement a conversation interface for your agent effectively, taking both technical and user aspects into account.
+
+</Block>
+
+## 8.1. Choosing the platform and environment for integration
+
+<Block origin="book" lines="L3965-L3969">
+
+The first step is choosing the platform your GPT agent will run on. Popular options include:
+
+- **Websites:** Chat widgets embedded in the site.
+- **Messengers:** Telegram, WhatsApp, Facebook Messenger are excellent platforms for interacting with clients.
+- **Mobile apps:** Integrating the agent right into your app to improve the user experience.
+
+Example task: "Create a conversation interface on a website for a course sales consultant."
+
+</Block>
+
+## 8.2. Planning the conversation structure
+
+<Block origin="book" lines="L3971-L3977">
+
+For the interface to work well, it is important to plan the structure of the conversation clearly:
+
+- **Starting point of the interaction:** A welcome message that introduces the user to what the conversation is about.
+
+<Prompt label="Example">Hello! I'm your virtual course consultant. How can I help?</Prompt>
+
+- **Questions and answers:** The conversation should be flexible, with the ability to switch to different topics depending on the user's requests.
+
+<Prompt label="Example">Are you interested in beginner courses, or do you already have experience?</Prompt>
+
+- **Conversation management:** Add the ability to return to previous topics if the client changes the request.
+
+<Prompt label="Example">Would you like to go back to the list of available courses or find out about discounts?</Prompt>
+
+</Block>
+
+## 8.3. Technical aspects of integration
+
+<Block origin="book" lines="L3979-L3982">
+
+The technical part includes several key steps:
+
+- **Using the API:** If you use OpenAI, set up the API to integrate the agent with your platform. This lets you pass data between GPT and the interface in real time.
+- **Connecting via an SDK:** Many messengers and platforms (for example, Telegram) offer SDKs for easier integration of conversation interfaces.
+- **Setting up webhooks and notifications:** Set up notifications to track user messages and send answers automatically.
+
+</Block>
+
+## 8.4. User interface design
+
+<Block origin="book" lines="L3984-L3987">
+
+It is just as important that the interface is convenient and pleasant for users:
+
+- **Intuitive design:** The chat window should be easy to reach, with clear buttons and a text input field.
+- **Hints and answer options:** Include quick buttons with preset answer options (for example, "Yes", "No", "More details") to make interacting with the agent easier for the user.
+- **Visual elements:** Add icons, images or short videos that help people take in the information.
+
+</Block>
+
+## 8.5. Personalising and adapting the conversation
+
+<Block origin="book" lines="L3989-L3991">
+
+Your agent should adapt to the user's preferences and behaviour:
+
+- **Data-based personalisation:** If you have information about the user, the agent can take it into account in its answers. For example, addressing them by name or taking previous interactions into account.
+- **Adapting to the communication style:** If the client prefers a formal or informal style, the agent should adjust to it.
+
+</Block>
+
+## 8.6. Testing and debugging the interface
+
+<Block origin="book" lines="L3993-L3995">
+
+Before launch, it is important to test the conversation interface:
+
+- **Usability tests:** Test with real users to understand how convenient the interface is.
+- **Scenario testing:** Check how the agent copes with various scenarios and questions. Find and remove the "bottlenecks" where the conversation can reach a dead end.
+
+</Block>
+
+## 8.7. Monitoring and analysing the interface
+
+<Block origin="book" lines="L3997-L4000">
+
+After the interface goes live, you need to keep watching how it works:
+
+- **Metrics analysis:** Track time spent in the conversation, the number of successful interactions and how often users come back.
+- **Feedback:** Collect feedback on the interface to make improvements.
+
+Integrating a conversation interface requires both a technical approach and attention to the details of the user experience. Creating an intuitive and flexible interface for a GPT agent is the key to successful interaction with clients, which directly affects conversions and audience loyalty.
+
+</Block>

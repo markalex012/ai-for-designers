@@ -1,0 +1,184 @@
+---
+id: "6.7"
+section: gpt-agents
+title: "Collecting feedback from clients"
+description: "Seven methods — from ratings and surveys to logs — with the pros and cons of each."
+sourceLines: L3889-L3961
+origin: book
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+<Block origin="book" lines="L3890">
+
+Collecting feedback from clients is a key element in improving a GPT agent. Feedback helps find weak spots, improve answers and adapt the agent to the audience's needs. Here are the main ways of collecting feedback that you can use to evaluate your agent:
+
+</Block>
+
+## 1. Built-in ratings after a conversation
+
+<Block origin="book" lines="L3892-L3900">
+
+The simplest and most popular way is to invite the user to rate the interaction with the agent right after the conversation ends.
+
+**Example implementation**
+
+- **At the end of the conversation the agent can ask:** "How useful was my answer?" and offer a rating scale (for example, from 1 to 5).
+- You can also add the question "What exactly did you like or dislike?" to collect more detailed feedback.
+
+**Advantages**
+
+- Easy to implement.
+- Simple for the user.
+
+**Disadvantages**
+
+- Not every client will want to leave detailed comments.
+
+</Block>
+
+## 2. Questionnaires and surveys after the interaction
+
+<Block origin="book" lines="L3902-L3912">
+
+After the conversation ends, you can automatically send a short survey or questionnaire.
+
+**Example implementation**
+
+- After the interaction with the agent, the user may receive an automatic message or e-mail inviting them to take a survey. The questions could be:
+- "Did you get the information you needed?"
+- "How can we improve our assistant?"
+- "What did you like/dislike about talking to the agent?"
+
+**Advantages**
+
+- A chance to get more detailed feedback.
+- You can ask specific questions to improve the agent.
+
+**Disadvantages**
+
+- Not every client is willing to spend time filling in questionnaires.
+
+</Block>
+
+## 3. Collecting interaction quality metrics
+
+<Block origin="book" lines="L3914-L3925">
+
+Some platforms automatically collect interaction metrics, such as:
+
+- Time spent in the conversation.
+- The number of questions asked.
+- The share of successfully completed conversations (for example, when the client got an answer to their request).
+
+This data can be analysed to find scenarios where the agent is not effective enough.
+
+**Example of use**
+
+- If users often leave the conversation after the first question, this may point to an answer that is not relevant enough or to a lack of interest.
+
+**Advantages**
+
+- Data is collected automatically and in large volumes.
+- You can spot general trends and problem areas.
+
+**Disadvantages**
+
+- Such data does not always give a full understanding of the causes of problems.
+
+</Block>
+
+## 4. Asking for feedback directly during the conversation
+
+<Block origin="book" lines="L3927-L3934">
+
+During the conversation the agent can ask for feedback at certain moments.
+
+**Example implementation**
+
+- The agent can ask "Is everything clear?" or "Did this answer help you?" after answering an important question.
+
+**Advantages**
+
+- Feedback is collected right away, while the client's impressions are fresh.
+- You can react to negative feedback immediately.
+
+**Disadvantages**
+
+- Asking for feedback too often can annoy users.
+
+</Block>
+
+## 5. Using buttons or emoji for ratings
+
+<Block origin="book" lines="L3936-L3943">
+
+A simpler way is to let the client rate an answer quickly with buttons or emoji.
+
+**Example implementation**
+
+- **After each answer the agent can offer a choice of two or three options:** 👍 or 👎, or use the buttons "Useful", "Not really", "I need help".
+
+**Advantages**
+
+- Very convenient and quick for the client.
+- A high chance of getting feedback, because it takes minimal effort.
+
+**Disadvantages**
+
+- Such ratings give limited information.
+
+</Block>
+
+## 6. Analysing logs and chat histories
+
+<Block origin="book" lines="L3945-L3952">
+
+You can analyse conversation logs to find recurring questions, problem points or user dissatisfaction.
+
+**Example of use**
+
+- Audit the conversation logs regularly and single out scenarios where the answers do not meet users' needs (for example, misunderstood questions or solutions that do not fit).
+
+**Advantages**
+
+- You can find typical problems and improve the scripts.
+- Suitable for in-depth analytics.
+
+**Disadvantages**
+
+- Analysis takes time and resources.
+
+</Block>
+
+## 7. Automatically collecting negative feedback
+
+<Block origin="book" lines="L3954-L3961">
+
+If a user leaves the conversation or ends it before getting the answer they need, you can automatically ask why:
+
+**Example implementation**
+
+<Prompt label="After a conversation ends abruptly, the agent can send a message">We noticed you ended the conversation. Did something go wrong? We'd be glad to know!</Prompt>
+
+**Advantages**
+
+- You can get useful feedback even from unsuccessful interactions.
+
+**Disadvantages**
+
+- Some users may ignore the request.
+
+Collecting feedback is an important stage in improving a GPT agent. Use a combination of different methods to get both quantitative and qualitative data. Regular analysis of feedback will help you make changes in time, improving the quality of answers and client satisfaction.
+
+</Block>
+
+<Block origin="new" lines="after L3961">
+
+Conversation logs and feedback are personal data. Tell users that conversations with the agent are stored and why, keep only what you need, remove names and contact details before analysis, and do not pass conversations to third-party services without the client's consent.
+
+</Block>

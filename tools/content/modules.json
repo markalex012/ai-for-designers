@@ -1341,5 +1341,459 @@
    7856,
    7864
   ]
+ },
+ {
+  "id": "6.1",
+  "slug": "basic-gpt-agent",
+  "section": "gpt-agents",
+  "start": 3617,
+  "end": 3657,
+  "title": {
+   "ru": "Создание базового GPT-агента",
+   "en": "Building a basic GPT agent",
+   "he": "בניית סוכן GPT בסיסי"
+  },
+  "description": {
+   "ru": "Шесть шагов: цели, модель, сценарии, интеграция, тестирование и запуск.",
+   "en": "Six steps: goals, model, scenarios, integration, testing and launch.",
+   "he": "שישה שלבים: מטרות, מודל, תרחישים, שילוב, בדיקות והשקה."
+  },
+  "headings": [
+   3619,
+   3627,
+   3634,
+   3641,
+   3646,
+   3652
+  ],
+  "boldLines": [
+   3639
+  ],
+  "labelLines": [
+   3625
+  ],
+  "promptLines": [
+   3626
+  ],
+  "inserts": [
+   {
+    "after": 3628,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://developers.openai.com/api/docs/models",
+    "text": {
+     "ru": "Названия моделей быстро устаревают: GPT-3 давно выведена из работы, а GPT-4 сменили новые поколения. На странице моделей OpenAI на момент проверки флагманом было семейство GPT-6. Выбирайте модель по актуальному списку, а не по названию из примера.",
+     "en": "Model names date quickly: GPT-3 was retired long ago, and GPT-4 has been replaced by newer generations. On OpenAI's models page the flagship at the time of checking was the GPT-6 family. Choose a model from the current list, not by the name in an example.",
+     "he": "שמות המודלים מתיישנים מהר: GPT-3 הוצא משימוש מזמן, ואת GPT-4 החליפו דורות חדשים. בעמוד המודלים של OpenAI, בזמן הבדיקה, משפחת GPT-6 הייתה המובילה. בחרו מודל מתוך הרשימה העדכנית, ולא לפי השם שבדוגמה."
+    }
+   }
+  ]
+ },
+ {
+  "id": "6.2",
+  "slug": "agent-types",
+  "section": "gpt-agents",
+  "start": 3658,
+  "end": 3696,
+  "title": {
+   "ru": "Виды GPT-агентов для дизайнеров",
+   "en": "Types of GPT agents for designers",
+   "he": "סוגי סוכני GPT למעצבים"
+  },
+  "description": {
+   "ru": "Пять агентов — идеи, тексты, материалы, общение с клиентами, проекты — и промпты для их создания.",
+   "en": "Five agents — ideas, copy, materials, client communication, projects — and the prompts to create them.",
+   "he": "חמישה סוכנים — רעיונות, טקסטים, חומרים, תקשורת עם לקוחות, פרויקטים — והפרומפטים ליצירתם."
+  },
+  "hero": "fig-055",
+  "headings": [
+   3660,
+   3667,
+   3674,
+   3681,
+   3688
+  ],
+  "boldLines": [
+   3663,
+   3670,
+   3677,
+   3684,
+   3691
+  ],
+  "fixes": {
+   "3669": [
+    "С“здай",
+    "Создай"
+   ],
+   "3676": [
+    "С“здай",
+    "Создай"
+   ],
+   "3683": [
+    "С“здай",
+    "Создай"
+   ],
+   "3690": [
+    "С“здай",
+    "Создай"
+   ],
+   "3670": [
+    "”ример",
+    "Пример"
+   ],
+   "3677": [
+    "”ример",
+    "Пример"
+   ],
+   "3684": [
+    "”ример",
+    "Пример"
+   ],
+   "3691": [
+    "”ример",
+    "Пример"
+   ]
+  },
+  "keyParas": [
+   3661,
+   3668,
+   3675,
+   3682,
+   3689
+  ],
+  "note": {
+   "ru": "Source typos fixed: \"С“здай\" → \"Создай\" (L3669, L3676, L3683, L3690) and \"”ример\" → \"Пример\" (L3670, L3677, L3684, L3691); the list markers of L3667–L3668 (a heading and a paragraph in the book) are dropped.",
+   "en": "Translated from the Russian source after fixing the typos \"С“здай\"/\"”ример\" (L3669–L3691).",
+   "he": "Translated from the Russian source after fixing the typos \"С“здай\"/\"”ример\" (L3669–L3691)."
+  }
+ },
+ {
+  "id": "6.3",
+  "slug": "virtual-design-assistant",
+  "section": "gpt-agents",
+  "start": 3697,
+  "end": 3741,
+  "title": {
+   "ru": "Виртуальный помощник-дизайнер",
+   "en": "A virtual design assistant",
+   "he": "עוזר עיצוב וירטואלי"
+  },
+  "description": {
+   "ru": "Девять шагов: от задач и выбора платформы до сценариев, визуализации и новых функций.",
+   "en": "Nine steps: from goals and choosing a platform to scenarios, visuals and new features.",
+   "he": "תשעה שלבים: ממטרות ובחירת פלטפורמה ועד תרחישים, המחשה ופונקציות חדשות."
+  },
+  "headings": [],
+  "boldLines": [
+   3707
+  ],
+  "labelLines": [
+   3713,
+   3732
+  ],
+  "promptLines": [
+   3714,
+   3733
+  ],
+  "inserts": [
+   {
+    "after": 3708,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://developers.openai.com/api/docs/models",
+    "text": {
+     "ru": "GPT-4 больше не актуальная модель: на странице моделей OpenAI на момент проверки флагманом было семейство GPT-6. Принцип выбора прежний — платформа под ваши задачи и навыки, — но названия платформ и моделей проверяйте по их актуальной документации.",
+     "en": "GPT-4 is no longer a current model: on OpenAI's models page the flagship at the time of checking was the GPT-6 family. The principle stays the same — a platform that fits your tasks and skills — but check the names of platforms and models in their current documentation.",
+     "he": "GPT-4 כבר אינו מודל עדכני: בעמוד המודלים של OpenAI, בזמן הבדיקה, משפחת GPT-6 הייתה המובילה. העיקרון נשאר — פלטפורמה שמתאימה למשימות ולכישורים שלכם — אבל את שמות הפלטפורמות והמודלים בדקו בתיעוד העדכני שלהם."
+    }
+   }
+  ]
+ },
+ {
+  "id": "6.4",
+  "slug": "course-sales-agent",
+  "section": "gpt-agents",
+  "start": 3742,
+  "end": 3794,
+  "title": {
+   "ru": "Практика: GPT-агент — консультант по продаже курсов",
+   "en": "Hands-on: a course sales consultant GPT agent",
+   "he": "בפועל: סוכן GPT ליועץ מכירות קורסים"
+  },
+  "description": {
+   "ru": "Пошаговый пример: задачи, настройка, сценарии, CRM, тестирование и прокачка агента.",
+   "en": "A step-by-step example: goals, setup, scenarios, CRM, testing and improving the agent.",
+   "he": "דוגמה צעד אחר צעד: מטרות, הגדרה, תרחישים, CRM, בדיקות ושיפור הסוכן."
+  },
+  "hero": "fig-056",
+  "headings": [
+   3745,
+   3753,
+   3759,
+   3773,
+   3777,
+   3782
+  ],
+  "boldLines": [
+   3751
+  ],
+  "labelLines": [
+   3757,
+   3787
+  ],
+  "promptLines": [
+   3758
+  ],
+  "promptBlocks": [
+   {
+    "start": 3788,
+    "end": 3792
+   }
+  ],
+  "inserts": [
+   {
+    "after": 3756,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+    "text": {
+     "ru": "В ChatGPT такого агента собирали как пользовательский GPT. OpenAI выводит пользовательские GPTs из работы (плановая дата — 11 декабря 2026 года) и переносит их в новую систему плагинов. Сценарии и промпты этой главы пригодятся и дальше: перенесите их в инструкции проекта (Projects) или плагина. Модель GPT-4 тоже устарела — см. главу «Создание базового GPT-агента».",
+     "en": "In ChatGPT such an agent used to be built as a custom GPT. OpenAI is retiring custom GPTs (scheduled date: 11 December 2026) and moving them into its new plugin system. The scenarios and prompts of this chapter remain useful: move them into a project's (Projects) or a plugin's instructions. The GPT-4 model is also outdated — see \"Building a basic GPT agent\".",
+     "he": "ב-ChatGPT בנו סוכן כזה כ-GPT מותאם אישית. OpenAI מוציאה משימוש את ה-GPTs המותאמים אישית (התאריך המתוכנן: 11 בדצמבר 2026) ומעבירה אותם למערכת התוספים החדשה. התרחישים והפרומפטים של הפרק ימשיכו להועיל: העבירו אותם להוראות של פרויקט (Projects) או של תוסף. גם המודל GPT-4 מיושן — ראו „בניית סוכן GPT בסיסי”."
+    }
+   }
+  ]
+ },
+ {
+  "id": "6.5",
+  "slug": "improving-agent-answers",
+  "section": "gpt-agents",
+  "start": 3795,
+  "end": 3851,
+  "title": {
+   "ru": "Как улучшить ответы агента",
+   "en": "Improving the agent's answers",
+   "he": "איך לשפר את התשובות של הסוכן"
+  },
+  "description": {
+   "ru": "Банк вопросов и возражений и шесть приёмов: персонализация, проактивность, эмоции и тон.",
+   "en": "A bank of questions and objections and six techniques: personalisation, proactivity, emotion and tone.",
+   "he": "מאגר שאלות והתנגדויות ושש טכניקות: התאמה אישית, יוזמה, רגש וטון."
+  },
+  "hero": "fig-057",
+  "headings": [
+   3821,
+   3826,
+   3831,
+   3836,
+   3840,
+   3845
+  ],
+  "boldLines": [
+   3797,
+   3808
+  ],
+  "keyReplies": [
+   3825,
+   3830,
+   3835,
+   3844,
+   3849
+  ]
+ },
+ {
+  "id": "6.6",
+  "slug": "learning-from-real-data",
+  "section": "gpt-agents",
+  "start": 3852,
+  "end": 3888,
+  "title": {
+   "ru": "Как GPT-агент обучается на реальных данных",
+   "en": "How a GPT agent learns from real data",
+   "he": "איך סוכן GPT לומד מנתונים אמיתיים"
+  },
+  "description": {
+   "ru": "Сбор и анализ диалогов, примеры в промптах, оценки, CRM и постоянные улучшения.",
+   "en": "Collecting and analysing conversations, examples in prompts, ratings, CRM and continuous improvement.",
+   "he": "איסוף וניתוח שיחות, דוגמאות בפרומפטים, דירוגים, CRM ושיפור מתמיד."
+  },
+  "hero": "fig-058",
+  "headings": [
+   3854,
+   3859,
+   3863,
+   3867,
+   3871,
+   3875,
+   3879,
+   3883
+  ],
+  "boldLines": [],
+  "inserts": [
+   {
+    "after": 3853,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://developers.openai.com/api/docs/guides/model-optimization",
+    "text": {
+     "ru": "Важное уточнение: GPT-агент не учится на диалогах сам. Модель не меняется от разговоров с пользователями — улучшения вносите вы: правите инструкции, добавляете примеры и файлы знаний, по которым агент ищет ответы. Настоящее дообучение модели (fine-tuning) — отдельная процедура через API, и OpenAI её сворачивает: новые задачи обучения действующие клиенты могут создавать до 15 декабря 2026 года.",
+     "en": "An important clarification: a GPT agent does not learn from conversations by itself. The model does not change from talking to users — you make the improvements: edit the instructions and add examples and knowledge files the agent searches for answers. Real model training (fine-tuning) is a separate procedure through the API, and OpenAI is winding it down: existing customers can create new training jobs until 15 December 2026.",
+     "he": "הבהרה חשובה: סוכן GPT לא לומד מהשיחות בעצמו. המודל לא משתנה משיחות עם משתמשים — את השיפורים אתם מכניסים: מעדכנים הוראות ומוסיפים דוגמאות וקבצי ידע שהסוכן מחפש בהם תשובות. אימון אמיתי של המודל (fine-tuning) הוא תהליך נפרד דרך ה-API, ו-OpenAI מצמצמת אותו: לקוחות קיימים יכולים ליצור משימות אימון חדשות עד 15 בדצמבר 2026."
+    }
+   }
+  ]
+ },
+ {
+  "id": "6.7",
+  "slug": "collecting-feedback",
+  "section": "gpt-agents",
+  "start": 3889,
+  "end": 3961,
+  "title": {
+   "ru": "Как собирать обратную связь от клиентов",
+   "en": "Collecting feedback from clients",
+   "he": "איך לאסוף משוב מלקוחות"
+  },
+  "description": {
+   "ru": "Семь способов — от оценок и опросов до логов — с плюсами и минусами каждого.",
+   "en": "Seven methods — from ratings and surveys to logs — with the pros and cons of each.",
+   "he": "שבע שיטות — מדירוגים וסקרים ועד יומנים — עם היתרונות והחסרונות של כל אחת."
+  },
+  "headings": [
+   3891,
+   3901,
+   3913,
+   3926,
+   3935,
+   3944,
+   3953
+  ],
+  "boldLines": [
+   3893,
+   3896,
+   3899,
+   3903,
+   3908,
+   3911,
+   3919,
+   3921,
+   3924,
+   3928,
+   3930,
+   3933,
+   3937,
+   3939,
+   3942,
+   3946,
+   3948,
+   3951,
+   3955,
+   3957,
+   3959
+  ],
+  "listItems": [
+   3904,
+   3905,
+   3906,
+   3907
+  ],
+  "inserts": [
+   {
+    "after": 3961,
+    "text": {
+     "ru": "Логи диалогов и отзывы — это персональные данные. Сообщайте пользователям, что разговор с агентом сохраняется и для чего, храните только нужное, удаляйте имена и контакты перед анализом и не передавайте переписку третьим сервисам без согласия клиента.",
+     "en": "Conversation logs and feedback are personal data. Tell users that conversations with the agent are stored and why, keep only what you need, remove names and contact details before analysis, and do not pass conversations to third-party services without the client's consent.",
+     "he": "יומני שיחות ומשובים הם מידע אישי. הודיעו למשתמשים שהשיחה עם הסוכן נשמרת ולאיזו מטרה, שמרו רק את מה שנחוץ, הסירו שמות ופרטי קשר לפני הניתוח, ואל תעבירו שיחות לשירותים חיצוניים בלי הסכמת הלקוח."
+    }
+   }
+  ]
+ },
+ {
+  "id": "6.8",
+  "slug": "dialogue-interface",
+  "section": "gpt-agents",
+  "start": 3962,
+  "end": 4000,
+  "title": {
+   "ru": "Встраивание диалогового интерфейса",
+   "en": "Embedding a conversation interface",
+   "he": "הטמעת ממשק שיחה"
+  },
+  "description": {
+   "ru": "Платформа, структура диалога, API и вебхуки, дизайн, персонализация, тесты и метрики.",
+   "en": "Platform, conversation structure, API and webhooks, design, personalisation, tests and metrics.",
+   "he": "פלטפורמה, מבנה השיחה, API ו-webhooks, עיצוב, התאמה אישית, בדיקות ומדדים."
+  },
+  "headings": [
+   3964,
+   3970,
+   3978,
+   3983,
+   3988,
+   3992,
+   3996
+  ],
+  "boldLines": []
+ },
+ {
+  "id": "6.9",
+  "slug": "intuitive-interface",
+  "section": "gpt-agents",
+  "start": 4001,
+  "end": 4042,
+  "title": {
+   "ru": "Как сделать интерфейс агента интуитивным",
+   "en": "Making the agent's interface intuitive",
+   "he": "איך להפוך את ממשק הסוכן לאינטואיטיבי"
+  },
+  "description": {
+   "ru": "Девять рекомендаций: меньше действий, ясные сообщения, подсказки, скорость и тесты.",
+   "en": "Nine recommendations: fewer actions, clear messages, hints, speed and testing.",
+   "he": "תשע המלצות: פחות פעולות, הודעות ברורות, רמזים, מהירות ובדיקות."
+  },
+  "hero": "fig-059",
+  "headings": [
+   4003,
+   4007,
+   4011,
+   4016,
+   4021,
+   4025,
+   4029,
+   4033,
+   4037
+  ],
+  "boldLines": []
+ },
+ {
+  "id": "6.10",
+  "slug": "testing-and-launch",
+  "section": "gpt-agents",
+  "start": 4043,
+  "end": 4092,
+  "title": {
+   "ru": "Тестирование, корректировка и запуск агента",
+   "en": "Testing, adjusting and launching the agent",
+   "he": "בדיקה, תיקון והשקה של הסוכן"
+  },
+  "description": {
+   "ru": "План тестов — основные, краевые и негативные сценарии, мягкий запуск и мониторинг.",
+   "en": "A test plan — core, edge and negative scenarios, a soft launch and monitoring.",
+   "he": "תוכנית בדיקות — תרחישים בסיסיים, קיצוניים ושליליים, השקה רכה וניטור."
+  },
+  "hero": "fig-060",
+  "headings": [
+   4045,
+   4052,
+   4061,
+   4066,
+   4071,
+   4076,
+   4081,
+   4086
+  ],
+  "boldLines": [
+   4057
+  ]
  }
 ]

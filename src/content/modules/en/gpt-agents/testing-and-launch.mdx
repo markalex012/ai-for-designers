@@ -1,0 +1,131 @@
+---
+id: "6.10"
+section: gpt-agents
+title: "Testing, adjusting and launching the agent"
+description: "A test plan — core, edge and negative scenarios, a soft launch and monitoring."
+sourceLines: L4043-L4092
+origin: book
+hero: fig-060
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+<Block origin="book" lines="L4044">
+
+After developing a GPT agent, it is important to test, adjust and optimise its work thoroughly before launch. These stages help find errors, improve interaction with users and make the agent as useful and effective as possible. In this chapter we will go through the key steps of testing, adjusting and successfully launching the agent.
+
+</Block>
+
+## 10.1. Planning and preparing for testing
+
+<Block origin="book" lines="L4046-L4051">
+
+Before you start testing, it is important to define the goals and approaches:
+
+- **Testing goals:** Checking the conversation logic and the correctness of answers, finding errors in scenarios and optimising the user experience.
+
+**Types of testing**
+
+- **Functional testing:** Checking the agent's main scenarios, for example how it answers typical questions.
+- **Load testing:** Assessing how the agent works under high load and when handling a large number of requests.
+- **Usability testing:** Assessing how convenient the interface is, with real users taking part.
+
+</Block>
+
+## 10.2. Creating test scenarios
+
+<Block origin="book" lines="L4053-L4060">
+
+For effective testing, it is important to prepare in advance the scenarios the agent must handle:
+
+- **Core scenarios:** Include typical requests the agent must answer quickly and accurately.
+- **Edge scenarios:** Add unusual and complex questions that can cause errors or difficulties.
+- **Negative scenarios:** Check how the agent reacts to incomplete or incorrect requests.
+
+**Example test scenarios**
+
+<Prompt label="The client asks">Which course would you recommend for a beginner?</Prompt>
+
+<Prompt label="The client writes">Help, I don't understand anything.</Prompt>
+
+<Prompt label="The client asks a complex question">What design methods are used in Scandinavian interiors?</Prompt>
+
+</Block>
+
+## 10.3. Running the tests
+
+<Block origin="book" lines="L4062-L4065">
+
+Running the tests includes:
+
+- **Testing in a controlled environment:** Check the agent with a small number of users or in a closed group.
+- **Using test data:** Prepare data that imitates real conversations with users.
+- **Automated tests:** Set up regular automated testing to check functionality after changes are made.
+
+</Block>
+
+## 10.4. Analysing results and finding errors
+
+<Block origin="book" lines="L4067-L4070">
+
+After testing, collect and analyse the results:
+
+- **Finding problem areas:** Identify weak points where the agent gives wrong or irrelevant answers.
+- **Assessing answer quality:** Check how fully and accurately the agent answers requests.
+- **Log analysis:** Study the conversation logs to understand where errors or inconveniences occur.
+
+</Block>
+
+## 10.5. Adjusting scenarios and optimising
+
+<Block origin="book" lines="L4072-L4075">
+
+Based on the data you have collected, make adjustments to the agent's work:
+
+- **Improving conversation scenarios:** Add clarifying questions, improve the transition logic and adapt answers to different requests.
+- **Optimising context:** Adjust how the agent handles context so that it remembers previous requests better and uses them in the conversation.
+- **Updating the knowledge base:** Add new examples and cases that will help the agent answer more accurately.
+
+</Block>
+
+## 10.6. Final testing and preparing for launch
+
+<Block origin="book" lines="L4077-L4080">
+
+After making changes, run a final round of testing:
+
+- **Retesting scenarios:** Check how the updated scenarios work in practice.
+- **Stability analysis:** Assess how stably the agent works when handling different types of requests.
+- **Preparing for launch:** Make sure that all integrations, notifications and analytics systems are set up and ready.
+
+</Block>
+
+## 10.7. Gradual launch and monitoring
+
+<Block origin="book" lines="L4082-L4085">
+
+It is better to launch the agent in stages:
+
+- **Soft launch:** Launch the agent for a small audience or in a limited environment to collect more data before the full launch.
+- **Full launch:** After successful testing, open access to the agent for all users.
+- **Real-time monitoring:** Make sure the agent works correctly, and watch the logs, feedback and key metrics (response speed, scenario success).
+
+</Block>
+
+## 10.8. Continuous adjustment and improvement
+
+<Block origin="book" lines="L4087-L4091">
+
+After launch, it is important to keep monitoring the agent's work and make improvements regularly:
+
+- **Analysing user behaviour:** Study how users interact with the agent and which requests cause difficulties.
+- **Collecting feedback:** Use user feedback to improve scenarios and adjust the answer logic.
+- **Updating and retraining:** Include new data and cases in the agent's training so that it stays current and effective.
+
+Testing, adjusting and launching a GPT agent is a continuous process that requires attention at every stage. Regularly improving scenarios, analysing data and working with feedback let you create an agent that solves users' tasks effectively and becomes an integral part of your business.
+
+</Block>

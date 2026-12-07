@@ -1,0 +1,17 @@
+---
+// Dated correction for outdated book information. The original text stays visible as book content.
+import { t, type Locale } from '../i18n/locales';
+
+interface Props {
+  locale: Locale;
+  checked?: string; // ISO date the correction was verified
+  source?: string; // URL of the verifiable source
+}
+const { locale, checked, source } = Astro.props;
+---
+
+<aside class="update-note" role="note">
+  <strong>{t(locale, 'label.update')}{checked && <> · <time datetime={checked}>{checked}</time></>}</strong>
+  <slot />
+  {source && <a href={source} rel="noopener noreferrer">{source}</a>}
+</aside>

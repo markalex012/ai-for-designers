@@ -1,24 +1,40 @@
-/* Draft design tokens — see DESIGN_SYSTEM.md. Values are placeholders until Phase 1 sign-off.
+/* Design tokens — see DESIGN_SYSTEM.md (contrast ratios verified there).
    Layout uses CSS logical properties only, so RTL needs no separate stylesheet. */
 :root {
-  --paper: #f7f3ee;
-  --ink: #2a2522;
-  --stone: #6f655d;
-  --rule: #ddd4ca;
-  --clay: #a4532f;
-  --sage: #5d6e58;
-  --sand: #efe5d6;
-  --alert: #8a5a12;
+  /* Colour */
+  --paper: #f7f3ee;    /* page background */
+  --surface: #ffffff;  /* cards */
+  --ink: #2a2522;      /* body text */
+  --stone: #625951;    /* secondary text */
+  --rule: #ddd4ca;     /* borders, dividers */
+  --clay: #9a4a28;     /* links, accent, focus */
+  --sage: #4f6150;     /* "Added for this site" label text */
+  --sage-bg: #e6ece3;
+  --sand: #efe5d6;     /* "From the book" label background */
+  --alert: #7a4e0e;    /* outdated / correction note text */
+  --alert-bg: #fbf1de;
 
-  /* Self-hosted open-licence fonts come in Phase 1; system stacks for now. */
-  --font-serif: Georgia, "Times New Roman", "Frank Ruehl CLM", serif;
-  --font-sans: system-ui, "Segoe UI", Arial, "Noto Sans Hebrew", sans-serif;
-  --font-mono: ui-monospace, Consolas, "Courier New", monospace;
+  /* Type — unicode-range in fonts.css picks the right family per script */
+  --font-serif: "Playfair Display", "Frank Ruhl Libre", Georgia, serif;
+  --font-sans: "IBM Plex Sans", "IBM Plex Sans Hebrew", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  --text-sm: 0.875rem; --text-base: 1rem; --text-lg: 1.125rem;
+  --text-xl: 1.375rem; --text-2xl: 1.75rem; --text-3xl: 2.5rem;
 
+  /* Space (4 px scale) */
   --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
-  --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;
+  --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px; --space-9: 96px;
+
+  --radius: 4px;
   --measure: 70ch;
+  --duration: 150ms;
 }
+:lang(he) {
+  /* Hebrew has no true italics; serif headings use Frank Ruhl Libre first */
+  --font-serif: "Frank Ruhl Libre", "Playfair Display", Georgia, serif;
+  --font-sans: "IBM Plex Sans Hebrew", "IBM Plex Sans", system-ui, sans-serif;
+}
+:lang(he) em, :lang(he) i { font-style: normal; font-weight: 600; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { color-scheme: light; }
@@ -58,7 +74,7 @@ main { padding-block: var(--space-7); }
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
 }
 .section-card {
-  background: #fff; border: 1px solid var(--rule); border-radius: 4px; padding: var(--space-5);
+  background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: var(--space-5);
 }
 .section-card h3 { margin-block: 0 var(--space-2); font-size: 1.1rem; }
 .badge {
@@ -68,6 +84,37 @@ main { padding-block: var(--space-7); }
 
 .site-footer { border-block-start: 1px solid var(--rule); color: var(--stone); font-size: 0.9rem; }
 .site-footer .container { padding-block: var(--space-6); }
+
+/* Content labels and notes */
+.source-label {
+  display: inline-block; font-size: var(--text-sm); font-weight: 600;
+  padding: 2px var(--space-2); border-radius: var(--radius);
+}
+.source-label--book { background: var(--sand); color: var(--ink); }
+.source-label--new { background: var(--sage-bg); color: var(--sage); }
+.update-note {
+  border-inline-start: 4px solid var(--alert); background: var(--alert-bg); color: var(--alert);
+  padding: var(--space-4) var(--space-5); margin-block: var(--space-5); max-inline-size: var(--measure);
+}
+.update-note p { margin-block: var(--space-2) 0; }
+
+/* Prompts: always LTR, even inside RTL pages */
+.prompt { margin: var(--space-5) 0; max-inline-size: var(--measure); }
+.prompt figcaption { font-size: var(--text-sm); color: var(--stone); margin-block-end: var(--space-2); }
+.prompt pre {
+  margin: 0; padding: var(--space-4); background: var(--surface); border: 1px solid var(--rule);
+  border-radius: var(--radius); font: 0.95rem/1.5 var(--font-mono); white-space: pre-wrap; text-align: left;
+}
+
+/* Design-system preview */
+.swatches { display: flex; flex-wrap: wrap; gap: var(--space-4); list-style: none; padding: 0; }
+.swatches li { display: grid; gap: var(--space-1); justify-items: start; }
+.swatch { inline-size: 96px; block-size: 56px; border: 1px solid var(--rule); border-radius: var(--radius); }
+.type-3xl, .type-2xl, .type-xl { font-family: var(--font-serif); font-weight: 600; line-height: 1.2; margin-block: var(--space-3); }
+.type-3xl { font-size: var(--text-3xl); }
+.type-2xl { font-size: var(--text-2xl); }
+.type-xl { font-size: var(--text-xl); }
+.type-sm { font-size: var(--text-sm); color: var(--stone); }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }

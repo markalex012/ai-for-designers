@@ -2,6 +2,16 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-07 — Phase 1: fonts and design tokens
+### Added
+- Self-hosted fonts (Fontsource, SIL OFL 1.1): Playfair Display + Frank Ruhl Libre (headings), IBM Plex Sans + IBM Plex Sans Hebrew (body), IBM Plex Mono (prompts); `src/styles/fonts.css`.
+- Final colour, type, spacing, radius and motion tokens in `src/styles/global.css`; Hebrew overrides (font order, no italics).
+- Components `SourceLabel` and `UpdateNote`; LTR prompt style; `noindex` prop in `Base.astro`.
+- Internal preview page `/<lang>/design/` (noindex, `data-pagefind-ignore`); 9 new UI keys per locale.
+### Verified
+- All text/background pairs pass WCAG AA (lowest 5.49:1); table in `DESIGN_SYSTEM.md`.
+- Browser, `/he/design/`: no horizontal overflow at 800 px and desktop; all fonts loaded; Hebrew headings use Frank Ruhl Libre; prompt renders LTR, left-aligned inside the RTL page; labels and update note localised.
+
 ## 2026-12-07 — Phase 1 started (branch `phase1/astro-skeleton`)
 - Owner decision: the public repo holds code and neutral docs only; `CONTENT_MAP.md`, `PROJECT_STATUS.md`, `PHASE0_REPORT.md`, `PROJECT_HANDOVER.md` stay local (added to `.gitignore`).
 ### Decisions (owner)

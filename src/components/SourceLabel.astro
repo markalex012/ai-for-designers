@@ -1,0 +1,12 @@
+---
+// Marks a block as original book content or newly added content (handover §6).
+import { t, type Locale } from '../i18n/locales';
+
+interface Props {
+  locale: Locale;
+  origin: 'book' | 'new';
+}
+const { locale, origin } = Astro.props;
+---
+
+<span class:list={['source-label', `source-label--${origin}`]}>{t(locale, origin === 'book' ? 'label.book' : 'label.new')}</span>

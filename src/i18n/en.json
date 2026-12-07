@@ -13,5 +13,14 @@
   "label.book": "From the book",
   "label.new": "Added for this site",
   "footer.copyright": "© {year} Mark Taslitski. Author and copyright holder. All rights reserved.",
-  "footer.source": "Based on the book “AI for Interior and Landscape Design” by Mark Taslitski."
+  "footer.source": "Based on the book “AI for Interior and Landscape Design” by Mark Taslitski.",
+  "design.title": "Design system",
+  "design.colors": "Colours",
+  "design.type": "Typography",
+  "design.labels": "Content labels",
+  "design.sample": "Sample text for checking typography. It is not part of the course.",
+  "design.heading": "A calm, well-lit room",
+  "label.update": "Update",
+  "design.update": "This statement is from 2024. A dated correction with a source will appear here.",
+  "design.prompt": "Prompt (stays in English)"
 }

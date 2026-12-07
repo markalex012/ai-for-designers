@@ -1,0 +1,17 @@
+{
+  "site.title": "AI for Designers",
+  "site.tagline": "A practical course in artificial intelligence for interior, landscape and visual designers",
+  "site.description": "Learn to use AI in design practice: prompt engineering, image generation, marketing, content and GPT agents. Based on the book by Mark Taslitski.",
+  "nav.skip": "Skip to content",
+  "nav.main": "Main navigation",
+  "nav.home": "Home",
+  "nav.sections": "Sections",
+  "lang.switch": "Language",
+  "home.intro": "This site turns Mark Taslitski's book into a structured learning platform. It is under construction: the sections below are planned.",
+  "home.sections": "Planned sections",
+  "status.planned": "Planned",
+  "label.book": "From the book",
+  "label.new": "Added for this site",
+  "footer.copyright": "© {year} Mark Taslitski. Author and copyright holder. All rights reserved.",
+  "footer.source": "Based on the book “AI for Interior and Landscape Design” by Mark Taslitski."
+}

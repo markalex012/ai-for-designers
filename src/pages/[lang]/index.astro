@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import sections from '../../data/sections.json';
+import { LOCALES, t, type Locale } from '../../i18n/locales';
+
+export function getStaticPaths() {
+  return LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const locale = Astro.params.lang as Locale;
+const planned = sections.filter((s) => s.slug !== '');
+---
+
+<Base locale={locale}>
+  <h1>{t(locale, 'site.title')}</h1>
+  <p class="lead">{t(locale, 'site.tagline')}</p>
+  <p class="lead">{t(locale, 'home.intro')}</p>
+
+  <h2>{t(locale, 'home.sections')}</h2>
+  <ul class="section-grid">
+    {planned.map((s) => (
+      <li class="section-card">
+        <h3>{s.title[locale]}</h3>
+        <span class="badge">{t(locale, 'status.planned')}</span>
+      </li>
+    ))}
+  </ul>
+</Base>

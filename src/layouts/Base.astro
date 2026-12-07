@@ -1,0 +1,63 @@
+---
+import '../styles/global.css';
+import { LOCALES, LOCALE_META, t, href, switchLocale, type Locale } from '../i18n/locales';
+
+interface Props {
+  locale: Locale;
+  title?: string;
+  description?: string;
+}
+
+const { locale, title, description } = Astro.props;
+const { dir } = LOCALE_META[locale];
+const siteTitle = t(locale, 'site.title');
+const pageTitle = title ? `${title} — ${siteTitle}` : siteTitle;
+const pageDescription = description ?? t(locale, 'site.description');
+const year = new Date().getFullYear();
+const pathname = Astro.url.pathname;
+---
+
+<!doctype html>
+<html lang={locale} dir={dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:locale" content={locale} />
+    {LOCALES.map((l) => (
+      <link rel="alternate" hreflang={LOCALE_META[l].hreflang} href={new URL(switchLocale(pathname, l), Astro.site)} />
+    ))}
+    <link rel="alternate" hreflang="x-default" href={new URL(switchLocale(pathname, 'en'), Astro.site)} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{t(locale, 'nav.skip')}</a>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href={href(locale)}>{siteTitle}</a>
+        <nav class="lang-switch" aria-label={t(locale, 'lang.switch')}>
+          <ul>
+            {LOCALES.map((l) => (
+              <li>
+                <a href={switchLocale(pathname, l)} lang={l} hreflang={l} aria-current={l === locale ? 'true' : undefined}>
+                  {LOCALE_META[l].label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="container" data-pagefind-body>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <p>{t(locale, 'footer.copyright').replace('{year}', String(year))}</p>
+        <p>{t(locale, 'footer.source')}</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+# Private source material — never publish (owner instruction)
+*.docx
+private/
+# Owner decision 2026-12-07: documents describing the book stay local (not in the public repo)
+CONTENT_MAP.md
+PROJECT_STATUS.md
+PHASE0_REPORT.md
+PROJECT_HANDOVER.md
+# Local tool settings
+.claude/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+node_modules/
+
+# Build output
+dist/
+.astro/

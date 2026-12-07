@@ -1,0 +1,22 @@
+{
+  "name": "ai-for-designers",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Multilingual (EN/HE/RU) educational website based on Mark Taslitski's book on AI for designers.",
+  "scripts": {
+    "dev": "astro dev",
+    "check": "node scripts/check-locales.mjs && node scripts/guard.mjs",
+    "build": "npm run check && astro build && pagefind --site dist",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "pagefind": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

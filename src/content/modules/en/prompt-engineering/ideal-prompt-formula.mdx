@@ -1,0 +1,395 @@
+---
+id: "A9"
+section: prompt-engineering
+title: "The ideal prompt formula"
+description: "Eight parts of a prompt — task, format, style, length, details, sources, constraints, example — and 23 worked examples."
+sourceLines: L7998-L8219
+origin: book
+hero: fig-128
+order: 101
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+
+<Block origin="book" lines="L7999-L8006">
+
+- Main task
+- Format
+- Style
+- Length
+- Details
+- Sources
+- Constraints
+- Example
+
+</Block>
+
+<Block origin="new" lines="after L8006">
+
+In [module 2.1](../prompt-formula/) a prompt is built from four elements: context, action, specifics and the expected result. The eight-part formula is a more detailed version of the same approach: the "main task" is the action, "details" and "sources" give context and specifics, "format", "style", "length" and "example" describe the expected result, and "constraints" get a line of their own. Four elements are enough for short requests; for large documents — reports, presentations, plans — eight are more convenient.
+
+</Block>
+
+## Here are some example prompts built with the "ideal prompt formula"
+
+### Example 1: Writing an article
+
+<Block origin="book" lines="L8009-L8016">
+
+- **Main task:** Write an article about the benefits of using artificial intelligence in business.
+- **Format:** A blog article.
+- **Style:** A friendly, informative tone.
+- **Length:** 800–1,000 words.
+- **Details:** Mention aspects such as process automation, data analysis and higher efficiency.
+- **Sources:** Use up-to-date research and articles on the topic.
+- **Constraints:** Avoid overly technical terms and keep the text accessible to a wide audience.
+- **Example:** "Artificial intelligence: how it is changing business today and what to expect tomorrow?"
+
+</Block>
+
+### Example 2: Creating an image
+
+<Block origin="book" lines="L8018-L8025">
+
+- **Main task:** Generate an image of a cosy Scandinavian-style living room.
+- **Format:** An illustration.
+- **Style:** Light, natural tones.
+- **Length:** 1024×1024 pixels.
+- **Details:** Light wood, minimalist furniture, an emphasis on textiles, green potted plants.
+- **Sources:** Style and atmosphere as on Pinterest.
+- **Constraints:** Avoid bright or loud colours, keeping a calm palette.
+- **Example:** "A living room with a soft sofa, a wooden coffee table and a warm rug in light tones."
+
+</Block>
+
+### Example 3: A script for a role-play agent
+
+<Block origin="book" lines="L8027-L8034">
+
+- **Main task:** Create a dialogue for a role-play agent that plays an HR manager.
+- **Format:** A dialogue with questions and answers.
+- **Style:** Professional but friendly.
+- **Length:** 10 questions with possible answers.
+- **Details:** The questions cover work experience, motivation and teamwork skills.
+- **Sources:** An example from a real interview.
+- **Constraints:** Avoid questions that may seem too personal or awkward.
+- **Example:** "Tell me about a project you are especially proud of and what your role in the team was."
+
+</Block>
+
+### Example 4: Data analysis
+
+<Block origin="book" lines="L8036-L8043">
+
+- **Main task:** Analyse last quarter's sales data and present the results.
+- **Format:** A report with graphs and charts.
+- **Style:** Clear and structured.
+- **Length:** 5–7 pages.
+- **Details:** Include an analysis by product category, growth and decline trends, and recommendations for improvement.
+- **Sources:** Data from the CRM system.
+- **Constraints:** Write for a management audience and avoid overly technical language.
+- **Example:** "Recommendations for increasing sales based on an analysis of last quarter's data."
+
+</Block>
+
+### Example 5: Developing a presentation
+
+<Block origin="book" lines="L8045-L8053">
+
+- **Main task:** Create a presentation for a start-up entering the market with a new product.
+- **Format:** A PowerPoint presentation.
+- **Style:** Modern, concise.
+- **Length:** 10 slides.
+- **Details:** Focus on the product's unique advantages, the market analysis and the promotion strategy.
+- **Sources:** Market research and the business plan.
+- **Constraints:** Avoid overloading slides with text; emphasise visual elements.
+- **Example:** "New product presentation: introduction, problem, solution, market, competition, strategy, finances."
+
+These examples show how to structure prompts effectively to get the result you need with minimal corrections.
+
+</Block>
+
+## Here are some example prompts for various business tasks
+
+### Example 1: Competitor analysis
+
+<Block origin="book" lines="L8056-L8063">
+
+- **Main task:** Analyse the competitors in the market for fitness mobile apps.
+- **Format:** A report.
+- **Style:** Formal, analytical.
+- **Length:** 3–5 pages.
+- **Details:** Include a SWOT analysis, the competitors' main strengths and weaknesses, and their promotion strategies.
+- **Sources:** Use data from open sources such as the App Store and Google Play.
+- **Constraints:** Avoid overly complex and obscure terms.
+- **Example:** "SWOT analysis of the three largest competitors in the fitness app market: Nike Training Club, Fitbit and MyFitnessPal."
+
+</Block>
+
+### Example 2: Marketing strategy
+
+<Block origin="book" lines="L8065-L8072">
+
+- **Main task:** Develop a marketing strategy for launching a new product.
+- **Format:** A strategic plan.
+- **Style:** Structured, professional.
+- **Length:** 8–10 pages.
+- **Details:** Include target audience analysis, promotion channels, budget and KPIs.
+- **Sources:** Market analysis, data on the competitive environment, consumer research.
+- **Constraints:** Avoid excessive detail on each channel; focus on the key aspects.
+- **Example:** "Go-to-market strategy for a new organic health drink: audience segmentation, choice of channels and budget."
+
+</Block>
+
+### Example 3: Preparing an investor presentation
+
+<Block origin="book" lines="L8074-L8081">
+
+- **Main task:** Prepare a presentation to raise $500,000 from investors.
+- **Format:** A PowerPoint presentation.
+- **Style:** Professional, persuasive.
+- **Length:** 10–12 slides.
+- **Details:** Focus on the uniqueness of the product, the market analysis, financial figures and return on investment.
+- **Sources:** The financial plan, market research.
+- **Constraints:** The presentation must be short and clear, without unnecessary detail.
+- **Example:** "Start-up presentation: problem, solution, market, competitive advantage, financial model, team, growth forecasts."
+
+</Block>
+
+### Example 4: Writing a sales script
+
+<Block origin="book" lines="L8083-L8090">
+
+- **Main task:** Create a script for cold calls to potential B2B clients.
+- **Format:** A script with options for handling objections.
+- **Style:** Polite but persistent.
+- **Length:** 1–2 pages.
+- **Details:** Include questions for identifying needs, answers to typical objections and closing the deal.
+- **Sources:** An analysis of typical objections and sales best practices.
+- **Constraints:** The script should be simple and flexible, letting the manager adapt to the situation.
+- **Example:** "Good afternoon! I represent [company name]. We help companies in your industry streamline processes and cut costs by 20%. How would you feel about discussing this in more detail?"
+
+</Block>
+
+### Example 5: A content plan for the company blog
+
+<Block origin="book" lines="L8092-L8099">
+
+- **Main task:** Develop a content plan for the company blog for the next three months.
+- **Format:** A table or a list of articles.
+- **Style:** Informative, expert.
+- **Length:** A plan for 12–15 articles.
+- **Details:** The article topics should address the target audience's problems, include SEO keywords and attract leads.
+- **Sources:** An analysis of audience queries, research on the topic, content-marketing trends.
+- **Constraints:** The plan should include only topics relevant to the target audience and the company's business goals.
+- **Example:** "Article topics: 1) How to choose a CRM system for a small business; 2) 10 tips for increasing B2B sales; 3) The main digital-marketing trends in 2024."
+
+</Block>
+
+### Example 6: Preparing instructions for new employees
+
+<Block origin="book" lines="L8101-L8108">
+
+- **Main task:** Write instructions on using the CRM system for new employees.
+- **Format:** Step-by-step instructions.
+- **Style:** Clear, instructive.
+- **Length:** 5–7 pages.
+- **Details:** Include a description of the CRM's main functions, steps for adding new contacts, setting up tasks and creating reports.
+- **Sources:** The company's internal materials and examples from practice.
+- **Constraints:** The instructions should be accessible even to people who have never worked with a CRM.
+- **Example:** "Instructions: 1) How to log in; 2) Creating a new contact; 3) Setting up the sales funnel; 4) Creating an activity report."
+
+</Block>
+
+### Example 7: Analysing the effectiveness of an ad campaign
+
+<Block origin="book" lines="L8110-L8117">
+
+- **Main task:** Analyse the effectiveness of a Google Ads campaign over the past month.
+- **Format:** A report with graphs.
+- **Style:** Analytical, structured.
+- **Length:** 4–5 pages.
+- **Details:** Include an analysis of conversions, cost per click, ROI and recommendations for optimisation.
+- **Sources:** Google Ads data, analytics reports.
+- **Constraints:** Focus on the key metrics and specific actions for improvement.
+- **Example:** "Campaign analysis: 1) Conversion dynamics; 2) Average cost per click; 3) The main channels that brought in leads; 4) Recommendations for improvement."
+
+</Block>
+
+### Example 8: Developing a business plan
+
+<Block origin="book" lines="L8119-L8127">
+
+- **Main task:** Create a business plan for launching a new online consultation service.
+- **Format:** A business plan with financial forecasts.
+- **Style:** Formal, strategic.
+- **Length:** 15–20 pages.
+- **Details:** Include market analysis, a product description, the promotion strategy, financial forecasts and a risk analysis.
+- **Sources:** Market research, financial data, analytical reports.
+- **Constraints:** The plan should be adapted for presentation to investors.
+- **Example:** "Sections: 1) Product description; 2) Competitor analysis; 3) Growth strategy; 4) Financial model and forecasts; 5) Risk assessment and ways to minimise risks."
+
+These examples will help you organise your business tasks and requests, stating clearly what needs to be done and what result should be achieved.
+
+</Block>
+
+## Here are 10 more example prompts built with the "ideal prompt formula"
+
+### Example 1: Researching the target audience
+
+<Block origin="book" lines="L8130-L8137">
+
+- **Main task:** Research the target audience for a new product.
+- **Format:** An analytical report.
+- **Style:** Professional, structured.
+- **Length:** 5–7 pages.
+- **Details:** Include demographics, behavioural aspects, needs and pain points of the audience.
+- **Sources:** Surveys, analytical reports, CRM data.
+- **Constraints:** Avoid overusing technical terms; make the conclusions understandable to everyone.
+- **Example:** "Target audience analysis for a new organic shampoo: age, interests, product preferences."
+
+</Block>
+
+### Example 2: Creating a training course
+
+<Block origin="book" lines="L8139-L8146">
+
+- **Main task:** Develop the programme of an online course on effective time management.
+- **Format:** A course structure.
+- **Style:** Instructive, motivating.
+- **Length:** A programme of 6–8 modules.
+- **Details:** Include the module topics, a description of the key themes, sample exercises and case studies.
+- **Sources:** Books and research on time management.
+- **Constraints:** The course should be clear even to beginners and easy to apply in practice.
+- **Example:** "Course programme: 1) Time-management basics; 2) Prioritising tasks; 3) Productivity techniques; 4) Managing stress."
+
+</Block>
+
+### Example 3: Building a marketing funnel
+
+<Block origin="book" lines="L8148-L8155">
+
+- **Main task:** Create a marketing funnel to attract participants to a new webinar.
+- **Format:** An action plan.
+- **Style:** Professional, structured.
+- **Length:** 3–4 pages.
+- **Details:** Include the stages: lead capture, nurture series, sales and post-sale marketing.
+- **Sources:** Data from previous campaigns, marketing research.
+- **Constraints:** Minimise costs while maximising ROI.
+- **Example:** "Funnel stages: 1) A free lead magnet; 2) A series of educational emails; 3) A direct offer to buy a webinar seat; 4) Post-webinar follow-up."
+
+</Block>
+
+### Example 4: Preparing a case study
+
+<Block origin="book" lines="L8157-L8164">
+
+- **Main task:** Prepare a case study on how our company helped a client increase sales.
+- **Format:** A case description.
+- **Style:** Informative, with an emphasis on results.
+- **Length:** 2–3 pages.
+- **Details:** Include the starting data, the solutions applied, the results and the client's testimonial.
+- **Sources:** Internal project data and an interview with the client.
+- **Constraints:** Emphasise achievements and practical results.
+- **Example:** "Case study: how our recommendations for optimising the sales funnel increased the client's conversion rate by 30% in 3 months."
+
+</Block>
+
+### Example 5: Product development
+
+<Block origin="book" lines="L8166-L8173">
+
+- **Main task:** Come up with a concept for a new fitness mobile app.
+- **Format:** A description of the product idea.
+- **Style:** Creative but structured.
+- **Length:** 1–2 pages.
+- **Details:** Include the main features, the target audience and the unique advantages.
+- **Sources:** Competitor analysis and market needs.
+- **Constraints:** The app should be simple and easy to use.
+- **Example:** "Fitness app concept: activity tracker, personalised workout plans, smartwatch integration."
+
+</Block>
+
+### Example 6: Writing a press release
+
+<Block origin="book" lines="L8175-L8182">
+
+- **Main task:** Write a press release about the launch of a new product.
+- **Format:** A press release.
+- **Style:** Official but accessible.
+- **Length:** 500–600 words.
+- **Details:** Include the key messages, quotes from management and a call to action.
+- **Sources:** The company's internal materials, product information.
+- **Constraints:** Keep the text short, highlighting only the most important points.
+- **Example:** "Our company is launching a new product that will help thousands of people reach their fitness goals faster and more conveniently."
+
+</Block>
+
+### Example 7: Creating a content-marketing plan
+
+<Block origin="book" lines="L8184-L8191">
+
+- **Main task:** Develop a content-marketing plan for the next quarter.
+- **Format:** A content plan.
+- **Style:** Structured, audience-focused.
+- **Length:** 3–5 pages.
+- **Details:** Include the main topics, content types and promotion channels.
+- **Sources:** Competitor analysis, content-marketing trends.
+- **Constraints:** Keep the focus on value for the audience and on SEO.
+- **Example:** "Main topics: 1) How to choose the ideal CRM for a small business; 2) Digital-marketing trends 2024; 3) How to increase sales with content marketing."
+
+</Block>
+
+### Example 8: Creating an email campaign
+
+<Block origin="book" lines="L8193-L8200">
+
+- **Main task:** Create a series of emails to promote an online course.
+- **Format:** An email campaign script.
+- **Style:** Inspiring, motivating.
+- **Length:** 5–7 emails.
+- **Details:** Include a welcome email, educational emails and a final offer.
+- **Sources:** An analysis of successful campaigns and the target audience's needs.
+- **Constraints:** Avoid aggressive selling; emphasise the value of the course.
+- **Example:** "Campaign script: 1) Welcome; 2) A sample lesson; 3) Student success stories; 4) The course's benefits; 5) A direct offer."
+
+</Block>
+
+### Example 9: Organising a webinar
+
+<Block origin="book" lines="L8202-L8209">
+
+- **Main task:** Plan a webinar for entrepreneurs.
+- **Format:** A webinar plan.
+- **Style:** Businesslike but motivating.
+- **Length:** 1–2 pages.
+- **Details:** Include the main topics, the schedule and offers for participants.
+- **Sources:** Research and trends in entrepreneurship.
+- **Constraints:** The webinar should be informative but not overloaded.
+- **Example:** "Webinar topics: 1) How to increase profits in 2024; 2) New methods of business automation; 3) How to attract clients through digital channels."
+
+</Block>
+
+### Example 10: Creating a business presentation
+
+<Block origin="book" lines="L8211-L8218">
+
+- **Main task:** Prepare a presentation for a meeting with key partners.
+- **Format:** A PowerPoint presentation.
+- **Style:** Professional, persuasive.
+- **Length:** 10–12 slides.
+- **Details:** Include an analysis of the current situation, plans for cooperation, financial figures and the benefits for the partner.
+- **Sources:** The company's internal data, market research.
+- **Constraints:** The presentation should be short and to the point, without unnecessary information.
+- **Example:** "Presentation structure: 1) Introduction; 2) Goals of cooperation; 3) Overview of the current situation; 4) Financial figures; 5) Benefits for the partner."
+
+</Block>
+
+<Block origin="new" lines="after L8218">
+
+The "Sources" line does not guarantee that the model actually uses them: without access to your files or to search it may cite studies that do not exist. Attach the data yourself or turn on web search — and check the links. Also update dates in your templates: several examples above mention 2024.
+
+</Block>

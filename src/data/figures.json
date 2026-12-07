@@ -702,5 +702,38 @@
   "origin": "AI-generated",
   "rights": "Mark Taslitski",
   "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-124",
+  "alt": {
+   "en": "Sunny kitchen with wooden cabinets, open shelves, green tiles and a sea view",
+   "he": "מטבח שטוף שמש עם ארונות עץ, מדפים פתוחים, אריחים ירוקים ונוף לים",
+   "ru": "Солнечная кухня с деревянными шкафами, открытыми полками, зелёной плиткой и видом на море"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-125",
+  "alt": {
+   "en": "Open kitchen with an orange island, bar stools and an arched opening onto a terrace with a city view",
+   "he": "מטבח פתוח עם אי כתום, כיסאות בר ופתח מקושת למרפסת עם נוף לעיר",
+   "ru": "Открытая кухня с оранжевым островом, барными стульями и арочным выходом на террасу с видом на город"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-128",
+  "alt": {
+   "en": "Kitchen with a grey island, bar stools, open shelves and glass doors onto a balcony",
+   "he": "מטבח עם אי אפור, כיסאות בר, מדפים פתוחים ודלתות זכוכית למרפסת",
+   "ru": "Кухня с серым островом, барными стульями, открытыми полками и стеклянными дверями на балкон"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
  }
 ]

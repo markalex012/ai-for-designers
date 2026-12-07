@@ -2,6 +2,15 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-07 — Appendices A9, A4, A5
+### Added
+- A9 The ideal prompt formula (eight parts and 23 worked examples) in S03 after 1.10 (`order: 101`); A4 Role-play interior designer GPT agent (with the copyable system prompt) and A5 Ten conversation scenarios for a designer agent in S14 "AI Assistants and GPT Agents" (`order: 200/201`, after the Part 6 modules to come). EN/HE/RU, draft. Alt text for fig-124, fig-125, fig-128.
+- New blocks: how the eight-part formula maps onto the four-element formula of 2.1, with a link (A9); "Sources" do not guarantee real sources, check links, update 2024 dates in templates (A9); tell clients the agent is AI, confirm prices and decisions, no client personal data without consent (A4).
+- Update note (checked 2026-12-07, source: OpenAI help): custom GPTs scheduled to retire on 2026-12-11; use the system prompt in Projects instructions or a similar field (A4).
+- Generator: `labelLines`, `promptLines`, early `listItems` for quoted bullets; `replies` strip list markers and quotes.
+### Tested
+- `npm run build`: locale parity (45 modules × 3 locales), publication guard (317 files), Pagefind 198 pages. Earlier parts regenerated: no changes. Browser: 12 new/changed pages, 24 internal links and images resolve (including the A9 → 2.1 link); same prompt/reply/update-note counts in all locales; HE A9 at 375 px without overflow, number ranges read correctly. No book or appendix mentions.
+
 ## 2026-12-07 — Part 1 (ChatGPT basics, modules 1.1–1.10)
 ### Added
 - Section S02 "AI Fundamentals for Designers": intro (Book, L34–L41, hero fig-003; phrases naming the book replaced by "this section", recorded in a source comment) and modules 1.1 Uploading your own materials, 1.2 ChatGPT API, 1.3 Illustrations in ChatGPT, 1.4 Uploading and processing images, 1.5 Charts and graphs, 1.6 Monitoring online resources, 1.7 Customising ChatGPT, 1.8 Conversations, 1.9 External plugins, in EN/HE/RU (draft; EN/HE translated from RU). Module 1.10 Prompt generators placed in S03 after 2.12 (`order: 100`). Alt text for fig-003–fig-022 in three languages.

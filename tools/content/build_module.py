@@ -88,10 +88,16 @@ for n in range(S + 1, E + 1):
         if not B.get(n - 1, '').startswith('| '): add('|' + '---|' * len(cells), n, 'table')
         continue
     if n in cfg.get('replies', []):
-        add(f'<p class="ai-reply">{esc(txt(n))}</p>', n, 'p'); continue
+        r = bul(txt(n)).strip()
+        if len(r) > 1 and r[0] in '"«“' and r[-1] in '"»”': r = r[1:-1]
+        add(f'<p class="ai-reply">{esc(r)}</p>', n, 'p'); continue
+    if n in cfg.get('labelLines', []):
+        label = bul(txt(n)).rstrip(':').strip(); continue
+    if n in cfg.get('listItems', []) and is_prompt(n):
+        add('- ' + esc(bul(txt(n))), n, 'ul'); continue
     pm = re.match(r'^(Промпт|Промт|Prompt): ', s)
-    if pm:
-        r = txt(n).split(': ', 1)[1].strip()
+    if pm or n in cfg.get('promptLines', []):
+        r = txt(n).split(': ', 1)[1].strip() if pm else txt(n).strip()
         q = r.rstrip('. ')
         if len(q) > 1 and q[0] in '"«“' and q[-1] in '"»”': r = q[1:-1].strip()
         attr = ' ltr' if loc == 'he' and not re.search('[֐-׿]', r) else ''

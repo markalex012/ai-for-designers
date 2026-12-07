@@ -1,0 +1,132 @@
+---
+id: "A4"
+section: gpt-agents
+title: "A role-play interior designer GPT agent"
+description: "Eight steps: goals, role, scenarios, advice, tone, testing and a ready system prompt."
+sourceLines: L7749-L7783
+origin: book
+hero: fig-124
+order: 200
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L7750">
+
+Creating a role-play designer GPT agent is a great idea that can help with clients, training, idea generation and other tasks. Here is a step-by-step plan for creating such an agent and the functions it can perform:
+
+</Block>
+
+## 1. Defining the designer agent's goals and functions
+
+<Block origin="book" lines="L7752-L7756">
+
+First, decide which tasks the agent will handle:
+
+- **Interior consultations:** The agent can help clients choose a style, colour palette, materials and furniture.
+- **Creating design projects:** The agent can generate project ideas based on the client's preferences.
+- **Teaching and advice:** The agent can share design knowledge, introduce new trends and give tips on improving an interior.
+- **Answering frequently asked questions:** The agent can provide information about the cost of services, project timelines and other organisational matters.
+
+</Block>
+
+## 2. Setting up role behaviour
+
+<Block origin="book" lines="L7758-L7759">
+
+For the agent to "turn into" a designer, it is important to give it the right parameters. Here is an example of how to set up the agent's behaviour:
+
+<Prompt>You are a professional interior designer with more than 10 years of experience. You help clients create a cosy, stylish space, paying attention to every detail. You work in styles such as Scandinavian, minimalism and loft, and you always offer functional, aesthetically pleasing solutions.</Prompt>
+
+</Block>
+
+## 3. Creating conversation scenarios
+
+<Block origin="book" lines="L7761-L7764">
+
+Think through the scenarios the agent will use depending on the client's request:
+
+<Prompt label="Greeting and making contact">Hello! I'm happy to help you with your interior design. Tell me what you are interested in: choosing a style, picking furniture or something else?</Prompt>
+
+<Prompt label="Clarifying the client's wishes">Which style is closer to you: modern minimalism, cosy Scandinavian or industrial loft? And what budget are you planning?</Prompt>
+
+<Prompt label="Generating ideas">Based on your preferences, I would suggest combining light shades with wooden elements to create a warm, comfortable atmosphere. You could also add textiles in pastel tones as accents.</Prompt>
+
+</Block>
+
+## 4. Integrating visual elements
+
+<Block origin="book" lines="L7766-L7767">
+
+If your agent works with a platform that supports visualisation, it can generate images or give links to example projects:
+
+<Prompt label="Example">Here are a few examples of Scandinavian style you might like: [link to images].</Prompt>
+
+</Block>
+
+## 5. Adding expert tips and recommendations
+
+<Block origin="book" lines="L7769-L7770">
+
+The agent can give useful tips on organising space:
+
+<p class="ai-reply">To make a small room feel bigger, you can use mirrors and light colours. It is also worth choosing furniture with a minimalist design and multifunctional pieces.</p>
+
+</Block>
+
+## 6. Setting the tone of communication
+
+<Block origin="book" lines="L7772">
+
+It is important to give the agent a communication style that matches the brand or clients' expectations. It can be a friendly, inspiring tone or, on the contrary, a strictly professional and concise one.
+
+</Block>
+
+## 7. Testing and adjustment
+
+<Block origin="book" lines="L7774-L7777">
+
+Before launch, test the agent in different scenarios:
+
+- Check how it answers different types of requests.
+- Assess how relevant its recommendations are.
+- Adjust the scenarios, adding any missing elements.
+
+</Block>
+
+<Block origin="new" lines="after L7777">
+
+If the agent will talk to clients directly, tell them it is an AI assistant, not a human designer, and that prices, timelines and final decisions are confirmed by a specialist. Do not load clients' personal data into the agent's knowledge base without their consent.
+
+</Block>
+
+<Block origin="book" lines="L7779">
+
+<Prompt label="Example of a complete prompt for a role-play designer agent">You are a professional interior designer with more than 10 years of experience. You know modern styles such as Scandinavian, minimalism and loft very well. Your goal is to help clients create a stylish, cosy space, taking their preferences and budget into account. You know how to listen and offer creative solutions that perfectly match clients' needs.</Prompt>
+
+</Block>
+
+## 8. Regularly updating the agent's knowledge base
+
+<Block origin="book" lines="L7781-L7782">
+
+As it develops, the agent should keep up with new trends and ways of working. You can do this by updating the scenarios and adding new data on current styles, materials and technologies.
+
+This approach lets you create a role-play designer agent that can not only advise clients but also inspire them to create a unique interior.
+
+</Block>
+
+<Block origin="new" lines="after L7782">
+
+<UpdateNote checked="2026-12-07" source="https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq">
+
+Such an agent used to be built as a custom GPT. OpenAI is retiring custom GPTs (scheduled date: 11 December 2026) and moving their instructions into its new plugin system. The system prompt above is still useful: paste it into a project's instructions (Projects) in ChatGPT or into a similar field of another AI assistant.
+
+</UpdateNote>
+
+</Block>

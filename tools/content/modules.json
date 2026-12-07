@@ -1132,5 +1132,214 @@
    "en": "Templates and generators that write requests for you.",
    "he": "תבניות ומחוללים שכותבים בשבילכם את הבקשות."
   }
+ },
+ {
+  "id": "A9",
+  "slug": "ideal-prompt-formula",
+  "section": "prompt-engineering",
+  "order": 101,
+  "start": 7998,
+  "end": 8219,
+  "hero": "fig-128",
+  "title": {
+   "ru": "Формула идеального промпта",
+   "en": "The ideal prompt formula",
+   "he": "הנוסחה לפרומפט האידיאלי"
+  },
+  "description": {
+   "ru": "Восемь частей промпта — задача, формат, стиль, объём, детали, источники, ограничения, пример — и 23 готовых примера.",
+   "en": "Eight parts of a prompt — task, format, style, length, details, sources, constraints, example — and 23 worked examples.",
+   "he": "שמונה חלקים של פרומפט — משימה, פורמט, סגנון, היקף, פרטים, מקורות, מגבלות, דוגמה — ו-23 דוגמאות מוכנות."
+  },
+  "listItems": [
+   7999,
+   8000,
+   8001,
+   8002,
+   8003,
+   8004,
+   8005,
+   8006
+  ],
+  "bulletKeys": [
+   "Пример"
+  ],
+  "subheads": [
+   8008,
+   8017,
+   8026,
+   8035,
+   8044,
+   8055,
+   8064,
+   8073,
+   8082,
+   8091,
+   8100,
+   8109,
+   8118,
+   8129,
+   8138,
+   8147,
+   8156,
+   8165,
+   8174,
+   8183,
+   8192,
+   8201,
+   8210
+  ],
+  "inserts": [
+   {
+    "after": 8006,
+    "text": {
+     "ru": "В [модуле 2.1](../prompt-formula/) промпт собирается из четырёх элементов: контекст, действие, специфика и ожидаемый результат. Восьмичастная формула — более подробная версия того же подхода: «основная задача» соответствует действию, «детали» и «источники» — контексту и специфике, «формат», «стилистика», «объём» и «пример» описывают ожидаемый результат, а «ограничения» вынесены отдельно. Для коротких запросов хватает четырёх элементов, для больших документов — отчётов, презентаций, планов — удобнее восемь.",
+     "en": "In [module 2.1](../prompt-formula/) a prompt is built from four elements: context, action, specifics and the expected result. The eight-part formula is a more detailed version of the same approach: the \"main task\" is the action, \"details\" and \"sources\" give context and specifics, \"format\", \"style\", \"length\" and \"example\" describe the expected result, and \"constraints\" get a line of their own. Four elements are enough for short requests; for large documents — reports, presentations, plans — eight are more convenient.",
+     "he": "ב[מודול 2.1](../prompt-formula/) פרומפט נבנה מארבעה רכיבים: הקשר, פעולה, פירוט ותוצאה צפויה. הנוסחה בת שמונת החלקים היא גרסה מפורטת יותר של אותה גישה: „המשימה העיקרית” היא הפעולה, „פרטים” ו„מקורות” נותנים הקשר ופירוט, „פורמט”, „סגנון”, „היקף” ו„דוגמה” מתארים את התוצאה הצפויה, ו„מגבלות” מקבלות שורה משלהן. לבקשות קצרות מספיקים ארבעה רכיבים; למסמכים גדולים — דוחות, מצגות, תוכניות — נוח יותר להשתמש בשמונה."
+    }
+   },
+   {
+    "after": 8218,
+    "text": {
+     "ru": "Пункт «Источники» не гарантирует, что модель действительно их использует: без доступа к вашим файлам или к поиску она может сослаться на несуществующие исследования. Прикладывайте данные сами или включайте поиск в интернете — и проверяйте ссылки. И обновляйте даты в шаблонах: несколько примеров выше упоминают 2024 год.",
+     "en": "The \"Sources\" line does not guarantee that the model actually uses them: without access to your files or to search it may cite studies that do not exist. Attach the data yourself or turn on web search — and check the links. Also update dates in your templates: several examples above mention 2024.",
+     "he": "השורה „מקורות” לא מבטיחה שהמודל באמת ישתמש בהם: בלי גישה לקבצים שלכם או לחיפוש הוא עלול לצטט מחקרים שלא קיימים. צרפו את הנתונים בעצמכם או הפעילו חיפוש ברשת — ובדקו את הקישורים. ועדכנו תאריכים בתבניות: כמה מהדוגמאות למעלה מזכירות את 2024."
+    }
+   }
+  ]
+ },
+ {
+  "id": "A4",
+  "slug": "role-play-designer-agent",
+  "section": "gpt-agents",
+  "order": 200,
+  "start": 7749,
+  "end": 7783,
+  "hero": "fig-124",
+  "title": {
+   "ru": "Ролевой GPT-агент — дизайнер интерьеров",
+   "en": "A role-play interior designer GPT agent",
+   "he": "סוכן GPT בתפקיד מעצב פנים"
+  },
+  "description": {
+   "ru": "Восемь шагов: цели, роль, сценарии, советы, тон, тестирование и готовый системный промпт.",
+   "en": "Eight steps: goals, role, scenarios, advice, tone, testing and a ready system prompt.",
+   "he": "שמונה שלבים: מטרות, תפקיד, תרחישים, עצות, טון, בדיקות ופרומפט מערכת מוכן."
+  },
+  "headings": [
+   7751,
+   7757,
+   7760,
+   7765,
+   7768,
+   7771,
+   7773,
+   7780
+  ],
+  "replies": [
+   7770
+  ],
+  "labelLines": [
+   7778
+  ],
+  "promptLines": [
+   7779
+  ],
+  "inserts": [
+   {
+    "after": 7777,
+    "text": {
+     "ru": "Если агент будет общаться с клиентами напрямую, предупреждайте, что это AI-ассистент, а не живой дизайнер, и что цены, сроки и окончательные решения подтверждает специалист. Не загружайте в базу знаний агента личные данные клиентов без их согласия.",
+     "en": "If the agent will talk to clients directly, tell them it is an AI assistant, not a human designer, and that prices, timelines and final decisions are confirmed by a specialist. Do not load clients' personal data into the agent's knowledge base without their consent.",
+     "he": "אם הסוכן ידבר עם לקוחות ישירות, ציינו שזה עוזר AI ולא מעצב אנושי, ושמחירים, לוחות זמנים והחלטות סופיות מאשר איש מקצוע. אל תעלו לבסיס הידע של הסוכן מידע אישי של לקוחות בלי הסכמתם."
+    }
+   },
+   {
+    "after": 7782,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+    "text": {
+     "ru": "Раньше такого агента обычно собирали как пользовательский GPT. OpenAI выводит пользовательские GPTs из работы (плановая дата — 11 декабря 2026 года) и переносит их инструкции в новую систему плагинов. Системный промпт выше пригодится и сейчас: вставьте его в инструкции проекта (Projects) в ChatGPT или в похожее поле другого AI-ассистента.",
+     "en": "Such an agent used to be built as a custom GPT. OpenAI is retiring custom GPTs (scheduled date: 11 December 2026) and moving their instructions into its new plugin system. The system prompt above is still useful: paste it into a project's instructions (Projects) in ChatGPT or into a similar field of another AI assistant.",
+     "he": "בעבר בנו סוכן כזה בדרך כלל כ-GPT מותאם אישית. OpenAI מוציאה משימוש את ה-GPTs המותאמים אישית (התאריך המתוכנן: 11 בדצמבר 2026) ומעבירה את ההוראות שלהם למערכת התוספים החדשה. פרומפט המערכת שלמעלה עדיין שימושי: הדביקו אותו בהוראות של פרויקט (Projects) ב-ChatGPT או בשדה דומה של עוזר AI אחר."
+    }
+   }
+  ]
+ },
+ {
+  "id": "A5",
+  "slug": "designer-scenarios",
+  "section": "gpt-agents",
+  "order": 201,
+  "start": 7784,
+  "end": 7866,
+  "hero": "fig-125",
+  "title": {
+   "ru": "Сценарии диалога для агента-дизайнера",
+   "en": "Conversation scenarios for a designer agent",
+   "he": "תרחישי שיחה לסוכן-מעצב"
+  },
+  "description": {
+   "ru": "Десять сценариев — от приветствия до подготовки к ремонту — с ответами клиента и агента.",
+   "en": "Ten scenarios — from the greeting to planning a renovation — with client and agent replies.",
+   "he": "עשרה תרחישים — מהברכה ועד תכנון שיפוץ — עם תשובות של הלקוח ושל הסוכן."
+  },
+  "headings": [
+   7785,
+   7793,
+   7801,
+   7809,
+   7817,
+   7825,
+   7833,
+   7841,
+   7849,
+   7857
+  ],
+  "listItems": [
+   7788,
+   7789,
+   7790,
+   7796,
+   7797,
+   7798,
+   7804,
+   7805,
+   7806,
+   7812,
+   7813,
+   7814,
+   7820,
+   7821,
+   7822,
+   7828,
+   7829,
+   7830,
+   7836,
+   7837,
+   7838,
+   7844,
+   7845,
+   7846,
+   7852,
+   7853,
+   7854,
+   7860,
+   7861,
+   7862
+  ],
+  "replies": [
+   7792,
+   7800,
+   7808,
+   7816,
+   7824,
+   7832,
+   7840,
+   7848,
+   7856,
+   7864
+  ]
  }
 ]

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "prompt",
+    "sourceLines": "L456",
+    "term": { "en": "Prompt", "he": "פרומפט", "ru": "Промпт" },
+    "definition": {
+      "en": "The instruction you give an AI model: what to make, for whom, in what style and with which limits.",
+      "he": "ההנחיה שנותנים למודל בינה מלאכותית: מה ליצור, עבור מי, באיזה סגנון ובאילו מגבלות.",
+      "ru": "Инструкция для AI-модели: что создать, для кого, в каком стиле и с какими ограничениями."
+    }
+  },
+  {
+    "id": "prompt-formula",
+    "sourceLines": "L456, L7998",
+    "term": { "en": "Prompt formula", "he": "נוסחת פרומפט", "ru": "Формула промпта" },
+    "definition": {
+      "en": "A fixed structure for writing prompts (role, task, context, format, limits) so results are predictable and repeatable.",
+      "he": "מבנה קבוע לכתיבת פרומפטים (תפקיד, משימה, הקשר, פורמט, מגבלות) כדי שהתוצאות יהיו צפויות וניתנות לחזרה.",
+      "ru": "Постоянная структура промпта (роль, задача, контекст, формат, ограничения), чтобы результат был предсказуемым и повторяемым."
+    }
+  },
+  {
+    "id": "role-prompt",
+    "sourceLines": "L633",
+    "term": { "en": "Role prompt", "he": "פרומפט תפקיד", "ru": "Ролевой промпт" },
+    "definition": {
+      "en": "A prompt that asks the model to act as a specific expert, for example an interior designer or a marketer.",
+      "he": "פרומפט שמבקש מהמודל לפעול כמומחה מסוים, למשל מעצב פנים או משווק.",
+      "ru": "Промпт, в котором модель просят выступить в роли конкретного специалиста, например дизайнера интерьера или маркетолога."
+    }
+  },
+  {
+    "id": "meta-prompt",
+    "sourceLines": "L779",
+    "term": { "en": "Meta-prompt", "he": "מטא-פרומפט", "ru": "Метапромпт" },
+    "definition": {
+      "en": "A prompt that asks the model to write or improve another prompt.",
+      "he": "פרומפט שמבקש מהמודל לכתוב או לשפר פרומפט אחר.",
+      "ru": "Промпт, который просит модель написать или улучшить другой промпт."
+    }
+  },
+  {
+    "id": "correction-prompt",
+    "sourceLines": "L842",
+    "term": { "en": "Correction prompt", "he": "פרומפט תיקון", "ru": "Коррекционный промпт" },
+    "definition": {
+      "en": "A follow-up prompt that fixes a specific problem in the previous answer instead of starting over.",
+      "he": "פרומפט המשך שמתקן בעיה מסוימת בתשובה הקודמת, במקום להתחיל מחדש.",
+      "ru": "Уточняющий промпт, который исправляет конкретную проблему в предыдущем ответе, не начиная заново."
+    }
+  },
+  {
+    "id": "sequential-prompts",
+    "sourceLines": "L909",
+    "term": { "en": "Sequential prompts", "he": "פרומפטים רציפים", "ru": "Последовательные промпты" },
+    "definition": {
+      "en": "A large task split into a chain of smaller prompts, each building on the previous result.",
+      "he": "משימה גדולה שמחולקת לשרשרת של פרומפטים קטנים, שכל אחד מהם נבנה על התוצאה הקודמת.",
+      "ru": "Большая задача, разбитая на цепочку небольших промптов, где каждый опирается на предыдущий результат."
+    }
+  },
+  {
+    "id": "ideal-final-result",
+    "sourceLines": "L990",
+    "term": { "en": "Ideal Final Result", "he": "התוצאה הסופית האידיאלית", "ru": "Идеальный конечный результат (ИКР)" },
+    "definition": {
+      "en": "A clear description of the perfect outcome, written before the prompt, so the model knows what “done” looks like.",
+      "he": "תיאור ברור של התוצאה המושלמת, שנכתב לפני הפרומפט, כדי שהמודל יידע איך נראית משימה שהושלמה.",
+      "ru": "Чёткое описание идеального результата, составленное до промпта, чтобы модель понимала, как выглядит «готово»."
+    }
+  },
+  {
+    "id": "tone-of-voice",
+    "sourceLines": "L1174",
+    "term": { "en": "Tone of voice", "he": "טון דיבור", "ru": "Tone of Voice" },
+    "definition": {
+      "en": "The consistent manner of speaking of a brand or studio: formal or friendly, expert or playful.",
+      "he": "אופן הדיבור העקבי של מותג או סטודיו: רשמי או ידידותי, מקצועי או שובב.",
+      "ru": "Единая манера общения бренда или студии: официальная или дружеская, экспертная или игривая."
+    }
+  },
+  {
+    "id": "custdev",
+    "sourceLines": "L1496",
+    "term": { "en": "Customer development (CustDev)", "he": "פיתוח לקוחות (CustDev)", "ru": "CustDev (Customer Development)" },
+    "definition": {
+      "en": "Interviewing real or potential clients to learn their needs before designing a service or product.",
+      "he": "ראיונות עם לקוחות אמיתיים או פוטנציאליים כדי להבין את צורכיהם לפני תכנון שירות או מוצר.",
+      "ru": "Интервью с реальными или потенциальными клиентами, чтобы понять их потребности до создания услуги или продукта."
+    }
+  },
+  {
+    "id": "customer-journey-map",
+    "sourceLines": "L1825",
+    "term": { "en": "Customer Journey Map (CJM)", "he": "מפת מסע לקוח (CJM)", "ru": "Карта пути клиента (CJM)" },
+    "definition": {
+      "en": "A map of every step a client takes with you, from first contact to after the project ends.",
+      "he": "מפה של כל שלב שהלקוח עובר איתכם, מהפנייה הראשונה ועד אחרי סיום הפרויקט.",
+      "ru": "Карта всех шагов клиента: от первого контакта до момента после завершения проекта."
+    }
+  },
+  {
+    "id": "swot",
+    "sourceLines": "L1978",
+    "term": { "en": "SWOT analysis", "he": "ניתוח SWOT", "ru": "SWOT-анализ" },
+    "definition": {
+      "en": "A review of a business’s Strengths, Weaknesses, Opportunities and Threats.",
+      "he": "סקירה של החוזקות, החולשות, ההזדמנויות והאיומים של עסק.",
+      "ru": "Разбор сильных и слабых сторон бизнеса, его возможностей и угроз."
+    }
+  },
+  {
+    "id": "semantic-core",
+    "sourceLines": "L2129",
+    "term": { "en": "Keyword set (semantic core)", "he": "מאגר מילות מפתח", "ru": "Семантическое ядро" },
+    "definition": {
+      "en": "The full list of search phrases clients use to find services like yours; the basis for SEO texts.",
+      "he": "הרשימה המלאה של ביטויי החיפוש שבהם לקוחות מחפשים שירותים כמו שלכם; הבסיס לטקסטים לקידום אורגני.",
+      "ru": "Полный список поисковых запросов, по которым клиенты ищут подобные услуги; основа для SEO-текстов."
+    }
+  },
+  {
+    "id": "lead-magnet",
+    "sourceLines": "L5073",
+    "term": { "en": "Lead magnet", "he": "מגנט לידים", "ru": "Лид-магнит" },
+    "definition": {
+      "en": "A free, useful item (checklist, guide, mini-consultation) offered in exchange for a client’s contact details.",
+      "he": "פריט חינמי ושימושי (רשימת בדיקה, מדריך, מיני-ייעוץ) שמוצע תמורת פרטי הקשר של הלקוח.",
+      "ru": "Бесплатный полезный материал (чек-лист, гайд, мини-консультация) в обмен на контакты клиента."
+    }
+  },
+  {
+    "id": "warm-up",
+    "sourceLines": "L4833",
+    "term": { "en": "Warm-up campaign", "he": "קמפיין חימום", "ru": "Прогрев" },
+    "definition": {
+      "en": "A series of posts or messages that builds trust and interest before you offer a paid service.",
+      "he": "סדרת פוסטים או הודעות שבונה אמון ועניין לפני שמציעים שירות בתשלום.",
+      "ru": "Серия постов или сообщений, которая выстраивает доверие и интерес до предложения платной услуги."
+    }
+  },
+  {
+    "id": "storytelling",
+    "sourceLines": "L4687",
+    "term": { "en": "Storytelling", "he": "סטוריטלינג", "ru": "Сторителлинг" },
+    "definition": {
+      "en": "Presenting a project as a story with a client, a problem and a transformation, instead of a list of facts.",
+      "he": "הצגת פרויקט כסיפור עם לקוח, בעיה ושינוי, במקום רשימת עובדות.",
+      "ru": "Подача проекта как истории — с клиентом, проблемой и преображением, — а не как списка фактов."
+    }
+  },
+  {
+    "id": "api",
+    "sourceLines": "L61",
+    "term": { "en": "API", "he": "API", "ru": "API" },
+    "definition": {
+      "en": "A programming interface that lets other apps use an AI model directly, without the chat window.",
+      "he": "ממשק תכנות שמאפשר לאפליקציות אחרות להשתמש במודל בינה מלאכותית ישירות, בלי חלון הצ׳אט.",
+      "ru": "Программный интерфейс, через который другие приложения используют AI-модель напрямую, без окна чата."
+    }
+  },
+  {
+    "id": "gpt-agent",
+    "sourceLines": "L3607",
+    "term": { "en": "GPT agent (custom GPT)", "he": "סוכן GPT (GPT מותאם)", "ru": "GPT-агент" },
+    "definition": {
+      "en": "A version of ChatGPT set up once with your instructions and files, so it repeats a specific job reliably.",
+      "he": "גרסה של ChatGPT שמוגדרת פעם אחת עם ההוראות והקבצים שלכם, כדי שתבצע משימה מסוימת באופן עקבי.",
+      "ru": "Версия ChatGPT, один раз настроенная вашими инструкциями и файлами, чтобы надёжно выполнять конкретную задачу."
+    }
+  },
+  {
+    "id": "virtual-twin",
+    "sourceLines": "L4093",
+    "term": { "en": "Virtual twin", "he": "תאום וירטואלי", "ru": "Виртуальный двойник" },
+    "definition": {
+      "en": "An agent trained on your own texts and answers so it replies to clients in your style.",
+      "he": "סוכן שאומן על הטקסטים והתשובות שלכם כדי שיענה ללקוחות בסגנון שלכם.",
+      "ru": "Агент, обученный на ваших текстах и ответах, чтобы отвечать клиентам в вашем стиле."
+    }
+  },
+  {
+    "id": "gpt-store",
+    "sourceLines": "L4424",
+    "term": { "en": "GPT Store", "he": "GPT Store", "ru": "GPT Store" },
+    "definition": {
+      "en": "OpenAI’s catalogue where custom GPTs can be published and found by other users.",
+      "he": "הקטלוג של OpenAI שבו אפשר לפרסם סוכני GPT מותאמים ולמצוא אותם.",
+      "ru": "Каталог OpenAI, где публикуют пользовательские GPT и где их находят другие пользователи."
+    }
+  },
+  {
+    "id": "text-to-image",
+    "sourceLines": "L6553",
+    "term": { "en": "Text to image", "he": "טקסט לתמונה", "ru": "Text to Image" },
+    "definition": {
+      "en": "Generating a picture from a written description.",
+      "he": "יצירת תמונה מתוך תיאור כתוב.",
+      "ru": "Создание изображения по текстовому описанию."
+    }
+  },
+  {
+    "id": "image-to-video",
+    "sourceLines": "L5906",
+    "term": { "en": "Image to video", "he": "תמונה לווידאו", "ru": "Image to Video" },
+    "definition": {
+      "en": "Turning a still image, such as a render, into a short animated clip.",
+      "he": "הפיכת תמונה סטטית, למשל הדמיה, לסרטון מונפש קצר.",
+      "ru": "Превращение статичного изображения, например визуализации, в короткий анимированный ролик."
+    }
+  },
+  {
+    "id": "remix",
+    "sourceLines": "L6647",
+    "term": { "en": "Remix", "he": "רמיקס", "ru": "Remix" },
+    "definition": {
+      "en": "Re-generating an existing image with a changed prompt while keeping its overall composition.",
+      "he": "יצירה מחדש של תמונה קיימת עם פרומפט משונה, תוך שמירה על הקומפוזיציה הכללית.",
+      "ru": "Повторная генерация готового изображения с изменённым промптом при сохранении общей композиции."
+    }
+  },
+  {
+    "id": "upscale",
+    "sourceLines": "L6740",
+    "term": { "en": "Upscale", "he": "הגדלת רזולוציה (Upscale)", "ru": "Апскейл (Upscale)" },
+    "definition": {
+      "en": "Increasing an image’s resolution and detail so it can be printed or shown large.",
+      "he": "הגדלת הרזולוציה והפרטים של תמונה כדי שאפשר יהיה להדפיס או להציג אותה בגודל גדול.",
+      "ru": "Увеличение разрешения и детализации изображения для печати или показа в крупном формате."
+    }
+  },
+  {
+    "id": "midjourney-parameters",
+    "sourceLines": "L6827",
+    "term": { "en": "Midjourney parameters", "he": "פרמטרים של Midjourney", "ru": "Параметры Midjourney" },
+    "definition": {
+      "en": "Settings added at the end of a prompt, such as --ar for aspect ratio or --v for model version.",
+      "he": "הגדרות שמוסיפים בסוף הפרומפט, למשל ‎--ar‎ ליחס גובה-רוחב או ‎--v‎ לגרסת המודל.",
+      "ru": "Настройки в конце промпта, например --ar для соотношения сторон или --v для версии модели."
+    }
+  },
+  {
+    "id": "style-tuner",
+    "sourceLines": "L7196",
+    "term": { "en": "Style Tuner", "he": "Style Tuner", "ru": "Style Tuner" },
+    "definition": {
+      "en": "A Midjourney tool for building a reusable visual style code from your choices between sample images.",
+      "he": "כלי של Midjourney ליצירת קוד סגנון חוזר, על סמך בחירות בין תמונות לדוגמה.",
+      "ru": "Инструмент Midjourney для создания кода стиля, который можно использовать повторно, на основе выбора между образцами."
+    }
+  },
+  {
+    "id": "fine-tuning",
+    "sourceLines": "L6297",
+    "term": { "en": "Fine-tuning", "he": "כוונון עדין (Fine-tuning)", "ru": "Файнтюнинг (Finetuning)" },
+    "definition": {
+      "en": "Extra training of a model on your own examples so it reproduces a specific face, voice or style.",
+      "he": "אימון נוסף של מודל על דוגמאות משלכם כדי שישחזר פנים, קול או סגנון מסוימים.",
+      "ru": "Дообучение модели на ваших примерах, чтобы она воспроизводила конкретное лицо, голос или стиль."
+    }
+  },
+  {
+    "id": "digital-avatar",
+    "sourceLines": "L6247",
+    "term": { "en": "Digital avatar", "he": "אווטאר דיגיטלי", "ru": "Цифровой аватар" },
+    "definition": {
+      "en": "An AI-generated likeness of a person that can appear in images and videos.",
+      "he": "דמות של אדם שנוצרה בבינה מלאכותית ויכולה להופיע בתמונות ובסרטונים.",
+      "ru": "Созданный AI образ человека, который может появляться на изображениях и в видео."
+    }
+  }
+]

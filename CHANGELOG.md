@@ -2,6 +2,15 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-07 — Phase 1: glossary, figure provenance, translation workflow
+### Decisions (owner)
+- Translation workflow: Claude drafts all three languages; the owner reviews translations after the content work is done. Translated text stays `draft` until then.
+- Figure rights: the owner states he made the book images; no third-party permission needed.
+### Added
+- `src/data/glossary.json`: 27 terms from the book with short definitions in EN/HE/RU (definitions are New content; `sourceLines` point to the book chapter).
+- `check-locales.mjs` now also checks glossary terms and definitions in every locale.
+- Local only (not in Git): provenance tags for all 128 book figures.
+
 ## 2026-12-07 — Phase 1: fonts and design tokens
 ### Added
 - Self-hosted fonts (Fontsource, SIL OFL 1.1): Playfair Display + Frank Ruhl Libre (headings), IBM Plex Sans + IBM Plex Sans Hebrew (body), IBM Plex Mono (prompts); `src/styles/fonts.css`.

@@ -2,6 +2,17 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-07 — Part 10, batch 1 (modules 10.1–10.10)
+### Added
+- Section S04 "Image generation": intro (Book, L6498–L6504, hero fig-091; "this part of the book" → "this section") and modules 10.1 Interfaces, 10.2 Text to image, 10.3 Style prompts, 10.4 Remix, 10.5 Collages, 10.6 Upscale, 10.7 Post-processing, 10.8 Midjourney parameters, 10.9 Saving and reusing a style, 10.10 Illustrations from photos, in EN/HE/RU (draft; EN/HE translated from RU). Figures fig-091–fig-115 with alt text in three languages; fig-099–fig-110 shown inline in 10.8.
+- Dated update notes (checked 2026-12-07, with sources): Midjourney web app (Discord optional); DALL·E 3 replaced in ChatGPT by GPT-4o image generation (2025-03-25); `--v 4` and `--q` values legacy, V7 `--q` = 1/2/4; `--style 4a/4b/4c` codes legacy; seeds do not guarantee a style, use `--sref`; Gigapixel AI superseded by Topaz Gigapixel (2025-09-16); DeepArt offline since 2022.
+- New blocks: living artists' names in style prompts (10.3), rights in source images (10.4), `--stylize`/`--chaos`/`--sref` (10.8), consent of people in photos (10.10).
+- `UpdateNote` shows an icon, the check date and a source link; `.prompt-note` style for comments after a prompt.
+### Fixed
+- Markdown typography turned `--` into an en dash, which broke Midjourney flags in prompts; the generator now writes `--` as entities. Inline code reads left to right inside Hebrew text.
+### Tested
+- `npm run build`: locale parity (22 modules × 3 locales), publication guard, Pagefind 129 pages. Part 2 regenerated with the updated generator: no changes. Browser: HE 10.8 RTL with 13 figures, 0 broken images, LTR English prompts, update notes; flags render as `--v 4`; RU 10.9 at 375 px without horizontal overflow. Book mentioned only in the footer (other hits are generic: "illustrations for a book").
+
 ## 2026-12-07 — Part 2 complete (modules 2.2–2.12)
 ### Added
 - Modules 2.2 Role prompts, 2.3 Dialogue prompts, 2.4 Meta-prompts, 2.5 Correction prompts, 2.6 Sequential prompts, 2.7 Ideal Final Result, 2.8 Turning a task into an algorithm, 2.9 Stating constraints, 2.10 Tone of Voice, 2.11 Copywriting frameworks, 2.12 Testing and correcting a prompt, in EN/HE/RU (draft; EN/HE translated from RU). Heroes fig-025–fig-033 (book order).

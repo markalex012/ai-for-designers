@@ -1,0 +1,195 @@
+---
+id: "10.8"
+section: image-generation
+title: "עבודה עם הפרמטרים של Midjourney"
+description: "מה עושים הפרמטרים של Midjourney לגרסה, לאיכות, ליחס הגובה-רוחב, לסגנון, ל-seed, להשמטת אלמנטים ולמצב אריחים, עם דוגמאות פרומפטים ותוצאות."
+sourceLines: L6827-L6889
+origin: book
+hero: fig-111
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+import Figure from '../../../../components/Figure.astro';
+
+<Block origin="book" lines="L6828">
+
+Midjourney הוא אחד הכלים הפופולריים ביותר ליצירת איורים בעזרת בינה מלאכותית. הוא ידוע בגמישות שלו וביכולת ליצור תמונות במגוון רחב של סגנונות, ממציאותיים ועד פנטסטיים. אבל כדי לקבל תוצאות ייחודיות ואיכותיות באמת, צריך לדעת לעבוד נכון עם הפרמטרים ש-Midjourney מציע. בפרק הזה נראה איך להשתמש בפרמטרים של Midjourney כדי לכוונן תמונות כך שיתאימו בדיוק לדרישות שלכם.
+
+</Block>
+
+## מהם פרמטרים ב-Midjourney?
+
+<Block origin="book" lines="L6830-L6835">
+
+פרמטרים של Midjourney הם הגדרות מיוחדות שאפשר להוסיף לפרומפטים כדי ליצור תמונות בדיוק רב יותר. בעזרתם אפשר לשנות את הסגנון, האיכות, הגודל, הפרטים והיבטים אחרים של התמונה. השימוש בפרמטרים מאפשר לשלוט בתהליך היצירה ולקבל בדיוק את התוצאה שאתם צריכים.
+
+דוגמה לפרומפט בסיסי:
+
+<Prompt label="פרומפט בלי פרמטרים" ltr>A cozy living room with a fireplace.</Prompt>
+
+<Figure id="fig-099" caption />
+
+<Prompt label="פרומפט עם פרמטרים" ltr>A cozy living room with a fireplace &#45;&#45;v 5 &#45;&#45;q 2 &#45;&#45;ar 16:9</Prompt>
+
+<Figure id="fig-100" caption />
+
+</Block>
+
+## הפרמטרים העיקריים של Midjourney ואיך משתמשים בהם
+
+<Block origin="book" lines="L6837-L6841">
+
+**הפרמטר ‎&#45;&#45;v (גרסה)**
+
+- קובע באיזו גרסה של האלגוריתם ישתמשו ליצירת התמונה. גרסאות שונות יכולות לתת סגנונות ורמות פירוט שונים.
+
+<Prompt label="דוגמה" ltr>A futuristic city skyline &#45;&#45;v 4</Prompt>
+
+<p class="prompt-note">משתמש בגרסה הרביעית של האלגוריתם ליצירה</p>
+
+**הפרמטר ‎&#45;&#45;q (איכות)**
+
+- קובע את רמת הפירוט של התמונה. הערך יכול לנוע בין 0.25 ל-5, כאשר 1 היא איכות רגילה ו-2 איכות גבוהה.
+
+</Block>
+
+<Block origin="new" lines="after L6841">
+
+<UpdateNote checked="2026-12-07" source="https://docs.midjourney.com/hc/en-us/articles/32176522101773-Quality">
+
+הטווח 0.25–5 שייך לגרסאות ישנות של Midjourney. בגרסה V7 ‏`--q` מקבל רק 1, 2 ו-4 (ברירת המחדל 1); ב-V6 הוא קיבל 0.5, 1 ו-2. ערכים מהדוגמאות למטה (`--q 5`, ‏`--q 1.5`) לא יעבדו בגרסאות החדשות.
+
+</UpdateNote>
+
+</Block>
+
+<Block origin="book" lines="L6842-L6850">
+
+<Figure id="fig-101" caption />
+
+<Prompt label="דוגמה" ltr>A detailed portrait of a lion &#45;&#45;q 5</Prompt>
+
+<p class="prompt-note">יוצר תמונה עם פירוט מוגבר</p>
+
+<Figure id="fig-102" caption />
+
+**הפרמטר ‎&#45;&#45;ar (יחס גובה-רוחב)**
+
+- קובע את יחס הגובה-רוחב של התמונה. ערך ברירת המחדל הוא 1:1 (ריבוע), אבל אפשר להשתמש בערכים אחרים, למשל 16:9 לתמונות רחבות.
+
+<Prompt label="דוגמה" ltr>A sunset over the ocean &#45;&#45;ar 16:9</Prompt>
+
+<p class="prompt-note">יוצר תמונה ביחס רחב</p>
+
+**הפרמטר ‎&#45;&#45;style (סגנון)**
+
+- מאפשר לקבוע את הסגנון האמנותי הכללי של התמונה. לדוגמה, אפשר לבחור סגנון מופשט או מציאותי יותר.
+
+<Prompt label="דוגמה" ltr>An abstract painting of a forest &#45;&#45;style 4b</Prompt>
+
+<p class="prompt-note">משתמש בסגנון מופשט עם דגש על מרקמים</p>
+
+</Block>
+
+<Block origin="new" lines="after L6850">
+
+<UpdateNote checked="2026-12-07" source="https://docs.midjourney.com/docs/legacy-model-parameters">
+
+קודי סגנון כמו `4a`, ‏`4b` ו-`4c` עבדו רק עם המודל הישן V4 וכעת הם פונקציות ישנות (legacy). אם Midjourney לא מקבל קוד סגנון מהדוגמה, הסירו אותו מהפרומפט.
+
+</UpdateNote>
+
+</Block>
+
+<Block origin="book" lines="L6851-L6862">
+
+**הפרמטר ‎&#45;&#45;seed (סיד)**
+
+- הסיד מאפשר לחזור על יצירת תמונה עם אותן הגדרות. זה שימושי אם אתם רוצים ליצור כמה וריאציות על בסיס תמונת מקור אחת.
+
+<Prompt label="דוגמה" ltr>A colorful galaxy &#45;&#45;seed 12345</Prompt>
+
+<p class="prompt-note">משתמש בסיד קבוע כדי לשחזר את אותה תמונה</p>
+
+<Figure id="fig-103" caption />
+
+**הפרמטר ‎&#45;&#45;no (השמטת אלמנטים)**
+
+- מאפשר להשמיט אלמנטים מסוימים מהתמונה, למשל אם אתם לא רוצים לראות עצים בסצנת נוף.
+
+<Prompt label="דוגמה" ltr>A mountain landscape &#45;&#45;no trees</Prompt>
+
+<p class="prompt-note">יוצר נוף הררי בלי עצים</p>
+
+<Figure id="fig-104" caption />
+
+**הפרמטר ‎&#45;&#45;tile (מצב אריחים)**
+
+- מפעיל מצב שיוצר תמונות שאפשר להשתמש בהן כמרקמים שחוזרים על עצמם בלי תפרים.
+
+<Prompt label="דוגמה" ltr>A geometric pattern &#45;&#45;tile</Prompt>
+
+<p class="prompt-note">יוצר מרקם רציף</p>
+
+<Figure id="fig-105" caption />
+
+</Block>
+
+<Block origin="new" lines="after L6862">
+
+**מה עוד כדאי לדעת.** מלבד הפרמטרים ברשימה הזו, ב-Midjourney משתמשים לעיתים קרובות ב-`--stylize` (כמה חזק המודל מוסיף אסתטיקה משלו), ב-`--chaos` (כמה שונות יהיו ארבע הגרסאות) וב-`--sref` (תמונת ייחוס לסגנון). הרשימה המלאה לגרסה שלכם נמצאת בתיעוד של Midjourney.
+
+</Block>
+
+## דוגמאות לעבודה עם פרמטרים
+
+<Block origin="book" lines="L6865-L6883">
+
+<Prompt label="יצירת פריים קולנועי" ltr>A dramatic scene from a movie with a hero standing on a cliff &#45;&#45;v 5 &#45;&#45;ar 21:9 &#45;&#45;q 2</Prompt>
+
+<p class="ai-reply"><strong>תוצאה:</strong> Midjourney ייצור תמונה בפורמט מסך רחב עם קומפוזיציה קולנועית ובאיכות גבוהה.</p>
+
+<Figure id="fig-106" caption />
+
+<Prompt label="איור לאמנות קונספט ברזולוציה גבוהה" ltr>A futuristic cityscape at night with neon lights &#45;&#45;q 2 &#45;&#45;style 4a &#45;&#45;v 4</Prompt>
+
+<p class="ai-reply"><strong>תוצאה:</strong> תמונה מפורטת בסגנון פנטסטי עם דגש על אור ומרקמים.</p>
+
+<Figure id="fig-107" caption />
+
+<Prompt label="עיצוב מינימליסטי בלי אלמנטים מיותרים" ltr>A minimalist living room with a large window &#45;&#45;no clutter &#45;&#45;v 5</Prompt>
+
+<p class="ai-reply"><strong>תוצאה:</strong> תמונה נקייה ותמציתית בלי פרטים מיותרים.</p>
+
+<Figure id="fig-108" caption />
+
+<Prompt label="ניסויים בסגנונות שונים" ltr>A portrait of a woman in a surreal style &#45;&#45;style 5c &#45;&#45;q 1.5 &#45;&#45;v 4</Prompt>
+
+<p class="ai-reply"><strong>תוצאה:</strong> דיוקן עם אלמנטים בוהקים וסוריאליסטיים ופתרונות צבע מעניינים.</p>
+
+<Figure id="fig-109" caption />
+
+<Prompt label="יצירת מרקמים לעיצוב אתרים" ltr>A seamless pattern of geometric shapes &#45;&#45;tile &#45;&#45;q 1</Prompt>
+
+<p class="ai-reply"><strong>תוצאה:</strong> מרקם רציף שמוכן לשימוש בעיצוב אתרים או בממשקים.</p>
+
+<Figure id="fig-110" caption />
+
+</Block>
+
+## היתרונות של עבודה עם הפרמטרים של Midjourney
+
+<Block origin="book" lines="L6885-L6888">
+
+- **שליטה בתהליך היצירה:** הפרמטרים מאפשרים לכוונן תמונות בגמישות למשימות ולסגנונות מסוימים.
+- **שיפור איכות התמונות:** שימוש בפרמטרים לשיפור הפירוט והאיכות עוזר לקבל תוצאות מקצועיות יותר.
+- **ניסויים בפורמטים ובסגנונות:** האפשרות לשנות בקלות את יחס הגובה-רוחב, הסגנון והיבטים אחרים של התמונה פותחת אפשרויות יצירה רחבות.
+
+עבודה עם הפרמטרים של Midjourney היא מיומנות חשובה שמאפשרת לממש את מלוא הפוטנציאל של הפלטפורמה. שימוש נכון בפרמטרים עוזר להגיע בדיוק לתוצאה שתכננתם, בין אם זה איור איכותי, אמנות קונספט מסוגננת או מרקם ייחודי. התנסו, נסו שילובים שונים וצרו תמונות שמתאימות למטרות היצירתיות שלכם ומעוררות השראה לפרויקטים חדשים.
+
+</Block>

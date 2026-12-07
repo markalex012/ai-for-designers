@@ -1,0 +1,130 @@
+---
+id: "10.3"
+section: image-generation
+title: "Working with style prompts"
+description: "How to set the artistic style of an image: choosing and mixing styles, references to art movements, light, colour and texture, and platform parameters."
+sourceLines: L6602-L6646
+origin: book
+hero: fig-094
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L6603">
+
+Style prompts are the key to unique, expressive illustrations that reflect not only the idea but also the character of your project. When you generate images with AI, it is not enough to describe an object or a scene: you also need to set the style that shapes how the final image is perceived. In this chapter we look at how to phrase style prompts so that the images match your idea as closely as possible.
+
+</Block>
+
+## What is a style prompt?
+
+<Block origin="book" lines="L6605-L6608">
+
+A style prompt is the part of a text description that states the artistic or visual style of the image. The style can apply to the whole image or to individual elements such as textures, lighting or colour palette. From realism and impressionism to minimalism and futurism, the possibilities are endless.
+
+Example:
+
+<Prompt label="Ordinary prompt">A winter forest with snow-covered trees.</Prompt>
+
+<Prompt label="Style prompt">A winter forest with snow-covered trees in the style of impressionism, with soft brushstrokes and a warm colour palette.</Prompt>
+
+</Block>
+
+## How to use style prompts well
+
+<Block origin="book" lines="L6610-L6618">
+
+**Define the main style**
+
+- Before you write a prompt, decide which style you need. It may be classical painting, contemporary design, retro or something more experimental.
+
+<Prompt label="Example prompt">A portrait of a woman in a photorealistic style with detailed skin and hair textures.</Prompt>
+
+**Combine styles**
+
+- You are not limited to one style. Experiment by mixing different approaches: cyberpunk and baroque, surrealism and retro. Such combinations often lead to unique and original results.
+
+<Prompt label="Example prompt">A steampunk cityscape with art deco elements and neon accents.</Prompt>
+
+**Use well-known art styles and movements**
+
+- Mentioning well-known art styles (impressionism, cubism, art nouveau) or artists' names can help the AI understand what result you expect.
+
+<Prompt label="Example prompt">A landscape in the style of Van Gogh with bright swirls in the sky and rich colours.</Prompt>
+
+</Block>
+
+<Block origin="new" lines="after L6618">
+
+**Artists' names.** A reference to Van Gogh or the Impressionists draws on shared art history. Be more careful with the names of living artists and illustrators: copying a specific author's recognisable manner in commercial work raises ethical questions, and sometimes legal ones. It is safer to describe the features of the style: the technique, the brushwork, the palette, the period.
+
+</Block>
+
+<Block origin="book" lines="L6619-L6624">
+
+**Add directions on textures, lighting and colours**
+
+- Style is not only form but also texture, light and palette. State whether lines should be smooth or sharp, lighting soft or contrasting, and colours saturated or pastel.
+
+<Prompt label="Example prompt">A minimalist illustration with smooth lines, pastel colours and soft diffused light.</Prompt>
+
+**Fine-tune unique styles with platform parameters**
+
+- Some platforms, such as Midjourney or DALL·E 3, support extra parameters for setting the style. Use them for a more precise result.
+
+<Prompt label="Example prompt with parameters">A surreal landscape with long shadows and bizarre shapes, &#45;&#45;v 4 &#45;&#45;q 2.</Prompt>
+
+</Block>
+
+<Block origin="new" lines="after L6624">
+
+<UpdateNote checked="2026-12-07" source="https://docs.midjourney.com/hc/en-us/articles/32176522101773-Quality">
+
+The parameters in this example belong to older Midjourney versions. `--v 4` is a legacy model. In V7 the `--q` parameter accepts 1, 2 and 4 (the default is 1). Check current values in the Midjourney documentation.
+
+</UpdateNote>
+
+</Block>
+
+## Examples of style prompts
+
+<Block origin="book" lines="L6627-L6640">
+
+<Prompt label="A retro-futurist illustration">An advertising poster in a retro-futurist style with bright neon accents and vintage fonts.</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The AI will create a poster with the look typical of retro-futurism: retro fonts, bright contrasting colours and elements of the future seen through a retro lens.</p>
+
+<Prompt label="Steampunk concept art">Concept art of a steampunk city with detailed antique mechanisms and copper pipes.</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The AI will offer a detailed image with classic steampunk elements: mechanical devices, gears and the atmosphere of the industrial age.</p>
+
+<Prompt label="A Scandinavian-style interior">A Scandinavian-style interior design with minimalist furniture, light colours and natural wood elements.</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The AI will generate a cosy image with clean shapes, natural materials and light tones.</p>
+
+<Prompt label="Cubist abstract art">An abstract image in the style of cubism with sharp geometric shapes and bright blocks of colour.</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The AI will create an image with the fragmented composition typical of cubism, where objects are broken into geometric elements.</p>
+
+<Prompt label="A surrealist landscape">A surreal landscape with floating islands hanging in the sky and twisted trees.</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The AI will offer a fantastic image in which real and imaginary elements intertwine, creating a surreal effect.</p>
+
+</Block>
+
+## The benefits of style prompts
+
+<Block origin="book" lines="L6642-L6645">
+
+- **Flexibility and creativity:** Experimenting with different styles and their combinations opens the way to unique visual solutions.
+- **Quick adaptation to tasks:** You can change the style of an illustration quickly just by adjusting the prompt.
+- **Saving time on concept development:** Visual concepts that used to take a long time to create can now be generated in minutes.
+
+Working with style prompts is an important skill that unlocks the full potential of AI image tools. Knowing how to phrase style requests helps you not only reach the result you need quickly but also create truly original and memorable illustrations. Experiment, combine styles and don't be afraid to go beyond the familiar to discover new horizons in AI illustration.
+
+</Block>

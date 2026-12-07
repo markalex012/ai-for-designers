@@ -26,14 +26,16 @@ if os.path.exists(trp):
         TR[int(n)] = t
 skip = set(cfg.get('skip', []))
 
-def esc(s): return s.replace('{', '&#123;').replace('}', '&#125;').replace('<', '&lt;').replace('>', '&gt;')
+# '--' is written as entities so the Markdown typographer (smartypants) keeps Midjourney flags like --v intact.
+def esc(s): return s.replace('{', '&#123;').replace('}', '&#125;').replace('<', '&lt;').replace('>', '&gt;').replace('--', '&#45;&#45;')
 def txt(n):
     if loc != 'ru' and n not in TR: raise SystemExit(f'{loc} {mid}: missing translation for line {n}: {B[n][:60]}')
     return TR.get(n, B[n])
 def bul(s): return s[2:] if s.startswith('- ') else s
-PROMPT = re.compile(r'^- (?:([^"]{1,70}?): )?["«](.*)["»]\.?$')
+PROMPT = re.compile(r'^- (?:([^"]{1,70}?): )?["«](.*)["»](?:\s*\([^"]*\))?\.?$')
+BULLET_KEYS = ['Пример использования'] + cfg.get('bulletKeys', [])
 def is_prompt(n): return n in B and bool(PROMPT.match(B[n]))
-def is_label(n): return B[n].startswith('- ') and B[n].endswith(':') and is_prompt(n + 1)
+def is_label(n): return B[n].startswith('- ') and (B[n].endswith(':') or (': ' not in B[n] and len(B[n]) < 90 and not B[n].endswith(('.', '!', '?')))) and is_prompt(n + 1)
 def is_heading(n):
     s = B[n]
     if n in cfg.get('headings', []): return True
@@ -61,7 +63,10 @@ def insert(n):
     i = INS.get(n)
     if not i: return
     flush()
-    out.append(f'<Block origin="new" lines="after L{n}">\n\n' + i['text'][loc].strip() + '\n\n</Block>\n')
+    body = i['text'][loc].strip()
+    if i.get('kind') == 'update':
+        body = f'<UpdateNote checked="{i["checked"]}" source="{i["source"]}">\n\n{body}\n\n</UpdateNote>'
+    out.append(f'<Block origin="new" lines="after L{n}">\n\n' + body + '\n\n</Block>\n')
 for n in range(S + 1, E + 1):
     insert(n - 1)
     if n in skip: continue
@@ -73,7 +78,7 @@ for n in range(S + 1, E + 1):
     if n in cfg.get('subheads', []):
         flush(); mode = None
         out.append('### ' + esc(re.sub(r'^\d+\. ', '', bul(txt(n))).rstrip(':').strip()) + '\n'); continue
-    if is_prompt(n) and PROMPT.match(B[n]).group(1) in cfg.get('bulletKeys', []):
+    if is_prompt(n) and PROMPT.match(B[n]).group(1) in BULLET_KEYS:
         k, _, r = bul(txt(n)).partition(': ')
         add(f'- **{esc(k)}:** {esc(r)}', n, 'ul'); continue
     if is_heading(n):
@@ -100,13 +105,18 @@ for n in range(S + 1, E + 1):
             add(f'<p class="ai-reply"><strong>{esc(key)}:</strong> {esc(body)}</p>', n, 'p'); continue
         lab = label or (None if rukey == 'Промпт' else key)
         attr = f' label="{lab.replace(chr(34), "&quot;")}"' if lab else ''
-        add(f'<Prompt{attr}>{esc(body)}</Prompt>', n, 'p'); label = None; continue
+        if loc == 'he' and not re.search('[֐-׿]', body): attr += ' ltr'
+        add(f'<Prompt{attr}>{esc(body)}</Prompt>', n, 'p'); label = None
+        tail = rest[b + 1:].strip().rstrip('.') if 0 <= a < b else ''
+        if tail.startswith('('): add(f'<p class="prompt-note">{esc(tail.strip("()"))}</p>', n, 'p')
+        continue
     t = txt(n)
     if s.startswith('- '):
         t = bul(t)
         k, sep, r = t.partition(': ')
         if sep and len(k) <= 70 and ':' not in k: add(f'- **{esc(k)}:** {esc(r)}', n, 'ul')
         elif t.endswith(':'): add(f'**{esc(t.rstrip(":"))}**', n, 'p')
+        elif ': ' not in B[n] and not B[n].endswith(('.', '!', '?')) and len(B[n]) < 90 and B.get(n + 1, '').startswith('- '): add(f'**{esc(t)}**', n, 'p')
         else: add('- ' + esc(t), n, 'ul')
     elif re.match(r'^\d+\. ', s):
         num, _, r = t.partition('. ')
@@ -129,6 +139,7 @@ fm += ['figures: []', '---']
 body = '\n'.join(out)
 imports = ["import Block from '../../../../components/Block.astro';"]
 if '<Prompt' in body: imports.append("import Prompt from '../../../../components/Prompt.astro';")
+if '<UpdateNote' in body: imports.append("import UpdateNote from '../../../../components/UpdateNote.astro';")
 if '<Figure' in body: imports.append("import Figure from '../../../../components/Figure.astro';")
 note = cfg.get('note', {}).get(loc)
 res = '\n'.join(fm) + '\n' + '\n'.join(imports) + '\n\n' + (f'{{/* {note} */}}\n\n' if note else '') + body

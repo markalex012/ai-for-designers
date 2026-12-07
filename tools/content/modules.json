@@ -254,5 +254,318 @@
    "en": "A six-step loop (write, check, find the problem, correct, retest and approve) with examples for a kitchen, a garden and lighting.",
    "he": "מחזור של שישה צעדים (כתיבה, בדיקה, זיהוי הבעיה, תיקון, בדיקה חוזרת ואישור) עם דוגמאות למטבח, לגינה ולתאורה."
   }
+ },
+ {
+  "id": "10.1",
+  "slug": "interfaces",
+  "section": "image-generation",
+  "start": 6505,
+  "end": 6552,
+  "hero": "fig-092",
+  "title": {
+   "ru": "Работа с интерфейсами Midjourney, Leonardo, Kandinsky и DALL·E 3",
+   "en": "Working with Midjourney, Leonardo, Kandinsky and DALL·E 3",
+   "he": "עבודה עם הממשקים של Midjourney, Leonardo, Kandinsky ו-DALL·E 3"
+  },
+  "description": {
+   "ru": "Четыре популярные платформы для нейроиллюстрации: чем они сильны, как устроен их интерфейс, плюсы и минусы и пример промпта для каждой.",
+   "en": "Four popular platforms for AI illustration: what each is good at, how its interface works, pros and cons, and a sample prompt for each.",
+   "he": "ארבע פלטפורמות פופולריות לאיור בבינה מלאכותית: במה כל אחת חזקה, איך בנוי הממשק שלה, יתרונות וחסרונות ודוגמת פרומפט לכל אחת."
+  },
+  "inserts": [
+   {
+    "after": 6517,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://docs.midjourney.com/hc/en-us/articles/33329300781837-Web-vs-Discord",
+    "text": {
+     "ru": "Сегодня Midjourney работает и в собственном веб-интерфейсе на midjourney.com: там можно писать промпты, настраивать параметры и смотреть галерею без Discord. Discord остался как дополнительный способ работы.",
+     "en": "Today Midjourney also has its own web interface at midjourney.com: you can write prompts, set parameters and browse your gallery there without Discord. Discord remains as an optional way to work.",
+     "he": "כיום ל-Midjourney יש גם ממשק אינטרנט משלה בכתובת midjourney.com: אפשר לכתוב שם פרומפטים, לקבוע פרמטרים ולעיין בגלריה בלי Discord. ‏Discord נשאר דרך עבודה נוספת לבחירה."
+    }
+   },
+   {
+    "after": 6550,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://openai.com/index/gpt-4o-image-generation-system-card-addendum/",
+    "text": {
+     "ru": "25 марта 2025 года OpenAI заменила DALL·E 3 в ChatGPT встроенной генерацией изображений модели GPT-4o. Приёмы работы с промптами из этого раздела по-прежнему применимы, но в ChatGPT картинки теперь создаёт уже не DALL·E 3.",
+     "en": "On 25 March 2025 OpenAI replaced DALL·E 3 in ChatGPT with the native image generation of GPT-4o. The prompting techniques in this section still apply, but in ChatGPT images are no longer made by DALL·E 3.",
+     "he": "ב-25 במרץ 2025 החליפה OpenAI ב-ChatGPT את DALL·E 3 ביצירת תמונות מובנית של המודל GPT-4o. שיטות העבודה עם פרומפטים בפרק הזה עדיין רלוונטיות, אבל ב-ChatGPT התמונות כבר לא נוצרות על ידי DALL·E 3."
+    }
+   }
+  ]
+ },
+ {
+  "id": "10.2",
+  "slug": "text-to-image",
+  "section": "image-generation",
+  "start": 6553,
+  "end": 6601,
+  "hero": "fig-093",
+  "title": {
+   "ru": "Создание иллюстраций в формате Text to Image",
+   "en": "Creating illustrations with text to image",
+   "he": "יצירת איורים בשיטת Text to Image"
+  },
+  "description": {
+   "ru": "Как из текстового описания получить нужную картинку: пять этапов работы, выбор платформы и готовые промпты для интерьера, пейзажа, абстракции и рекламы.",
+   "en": "How to turn a text description into the image you need: five steps, choosing a platform, and ready prompts for interiors, landscapes, abstract art and ads.",
+   "he": "איך להפוך תיאור טקסטואלי לתמונה הרצויה: חמישה שלבים, בחירת פלטפורמה ופרומפטים מוכנים לעיצוב פנים, נוף, אמנות מופשטת ופרסום."
+  }
+ },
+ {
+  "id": "10.3",
+  "slug": "style-prompts",
+  "section": "image-generation",
+  "start": 6602,
+  "end": 6646,
+  "hero": "fig-094",
+  "title": {
+   "ru": "Работа со стилевыми промтами",
+   "en": "Working with style prompts",
+   "he": "עבודה עם פרומפטים של סגנון"
+  },
+  "description": {
+   "ru": "Как задать художественный стиль изображения: выбор и смешение стилей, отсылки к направлениям в искусстве, свет, цвет и текстуры, параметры платформ.",
+   "en": "How to set the artistic style of an image: choosing and mixing styles, references to art movements, light, colour and texture, and platform parameters.",
+   "he": "איך לקבוע את הסגנון האמנותי של תמונה: בחירה ושילוב של סגנונות, הפניות לזרמים באמנות, אור, צבע ומרקם, ופרמטרים של הפלטפורמות."
+  },
+  "inserts": [
+   {
+    "after": 6618,
+    "text": {
+     "ru": "**Имена художников.** Отсылка к Ван Гогу или импрессионистам — это обращение к общему художественному наследию. С именами ныне живущих художников и иллюстраторов стоит быть осторожнее: копирование узнаваемой манеры конкретного автора в коммерческой работе вызывает этические вопросы, а иногда и юридические. Надёжнее описывать признаки стиля: технику, мазок, палитру, эпоху.",
+     "en": "**Artists' names.** A reference to Van Gogh or the Impressionists draws on shared art history. Be more careful with the names of living artists and illustrators: copying a specific author's recognisable manner in commercial work raises ethical questions, and sometimes legal ones. It is safer to describe the features of the style: the technique, the brushwork, the palette, the period.",
+     "he": "**שמות של אמנים.** הפניה לוואן גוך או לאימפרסיוניסטים נשענת על מורשת אמנותית משותפת. עם שמות של אמנים ומאיירים חיים כדאי להיזהר יותר: העתקת הסגנון המזוהה של יוצר מסוים בעבודה מסחרית מעוררת שאלות אתיות ולפעמים גם משפטיות. בטוח יותר לתאר את מאפייני הסגנון: הטכניקה, משיכות המכחול, הפלטה, התקופה."
+    }
+   },
+   {
+    "after": 6624,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://docs.midjourney.com/hc/en-us/articles/32176522101773-Quality",
+    "text": {
+     "ru": "Параметры в этом примере относятся к старым версиям Midjourney. `--v 4` — устаревшая (legacy) модель. В версии V7 параметр `--q` принимает значения 1, 2 и 4 (по умолчанию 1). Проверяйте актуальные значения в документации Midjourney.",
+     "en": "The parameters in this example belong to older Midjourney versions. `--v 4` is a legacy model. In V7 the `--q` parameter accepts 1, 2 and 4 (the default is 1). Check current values in the Midjourney documentation.",
+     "he": "הפרמטרים בדוגמה הזו שייכים לגרסאות ישנות של Midjourney. ‏`--v 4` הוא מודל ישן (legacy). בגרסה V7 הפרמטר `--q` מקבל את הערכים 1, 2 ו-4 (ברירת המחדל היא 1). בדקו את הערכים העדכניים בתיעוד של Midjourney."
+    }
+   }
+  ]
+ },
+ {
+  "id": "10.4",
+  "slug": "remix",
+  "section": "image-generation",
+  "start": 6647,
+  "end": 6693,
+  "hero": "fig-095",
+  "title": {
+   "ru": "Работа в формате Remix",
+   "en": "Working with Remix",
+   "he": "עבודה במצב Remix"
+  },
+  "description": {
+   "ru": "Как переработать готовое изображение в новом стиле, сохранив композицию: этапы работы и примеры для интерьера, постера, логотипа и персонажа.",
+   "en": "How to rework an existing image in a new style while keeping its composition: the steps, with examples for an interior, a poster, a logo and a character.",
+   "he": "איך לעבד מחדש תמונה קיימת בסגנון חדש ולשמור על הקומפוזיציה: השלבים, עם דוגמאות לעיצוב פנים, פוסטר, לוגו ודמות."
+  },
+  "inserts": [
+   {
+    "after": 6654,
+    "text": {
+     "ru": "**Права на исходник.** Для Remix берите свои изображения, свои прошлые генерации или материалы с явной лицензией на переработку. Чужая фотография или иллюстрация из интернета не становится свободной оттого, что её изменил AI.",
+     "en": "**Rights to the source.** For a remix, use your own images, your own earlier generations or material with an explicit licence that allows reworking. Someone else's photo or illustration from the internet does not become free to use because AI has changed it.",
+     "he": "**זכויות על המקור.** ל-Remix השתמשו בתמונות שלכם, ביצירות קודמות שלכם או בחומרים עם רישיון מפורש שמתיר עיבוד. תצלום או איור של מישהו אחר מהאינטרנט לא הופך לחופשי לשימוש רק מפני שבינה מלאכותית שינתה אותו."
+    }
+   }
+  ]
+ },
+ {
+  "id": "10.5",
+  "slug": "collages",
+  "section": "image-generation",
+  "start": 6694,
+  "end": 6739,
+  "hero": "fig-096",
+  "title": {
+   "ru": "Создание коллажей",
+   "en": "Creating collages",
+   "he": "יצירת קולאז'ים"
+  },
+  "description": {
+   "ru": "Как собрать с помощью AI цельный коллаж из разных образов и текстур: концепция, подбор элементов, компоновка и примеры для рекламы, выставки и соцсетей.",
+   "en": "How to build a coherent collage from different images and textures with AI: concept, choosing elements, layout, and examples for ads, exhibitions and social media.",
+   "he": "איך להרכיב בעזרת בינה מלאכותית קולאז' שלם מדימויים ומרקמים שונים: קונספט, בחירת אלמנטים, קומפוזיציה ודוגמאות לפרסום, לתערוכה ולרשתות החברתיות."
+  }
+ },
+ {
+  "id": "10.6",
+  "slug": "upscale",
+  "section": "image-generation",
+  "start": 6740,
+  "end": 6781,
+  "hero": "fig-097",
+  "title": {
+   "ru": "Upscale иллюстраций",
+   "en": "Upscaling illustrations",
+   "he": "הגדלת רזולוציה של איורים"
+  },
+  "description": {
+   "ru": "Как увеличить разрешение сгенерированной иллюстрации для печати и больших экранов: инструменты, параметры, проверка артефактов и примеры задач.",
+   "en": "How to raise the resolution of a generated illustration for print and large screens: tools, settings, checking for artefacts, and sample tasks.",
+   "he": "איך להגדיל את הרזולוציה של איור שנוצר לצורכי הדפסה ומסכים גדולים: כלים, הגדרות, בדיקת ארטיפקטים ודוגמאות למשימות."
+  },
+  "inserts": [
+   {
+    "after": 6747,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://docs.topazlabs.com/topaz-gigapixel/tgai-vs-tg",
+    "text": {
+     "ru": "16 сентября 2025 года Topaz Labs заменила Gigapixel AI (последняя версия 8.4.4) новым приложением Topaz Gigapixel, которое распространяется по подписке.",
+     "en": "On 16 September 2025 Topaz Labs replaced Gigapixel AI (final version 8.4.4) with a new subscription app, Topaz Gigapixel.",
+     "he": "ב-16 בספטמבר 2025 החליפה Topaz Labs את Gigapixel AI (הגרסה האחרונה 8.4.4) באפליקציה חדשה במנוי, Topaz Gigapixel."
+    }
+   }
+  ]
+ },
+ {
+  "id": "10.7",
+  "slug": "post-processing",
+  "section": "image-generation",
+  "start": 6782,
+  "end": 6826,
+  "hero": "fig-098",
+  "title": {
+   "ru": "Обработка иллюстраций",
+   "en": "Post-processing illustrations",
+   "he": "עיבוד איורים"
+  },
+  "description": {
+   "ru": "Финальная доводка сгенерированной картинки: цвет и контраст, текстуры, артефакты, свет и подготовка под печать, веб и соцсети.",
+   "en": "Finishing a generated image: colour and contrast, textures, artefacts, light, and preparing it for print, the web and social media.",
+   "he": "ליטוש סופי של תמונה שנוצרה: צבע וניגודיות, מרקמים, ארטיפקטים, אור והכנה להדפסה, לאתר ולרשתות החברתיות."
+  }
+ },
+ {
+  "id": "10.8",
+  "slug": "midjourney-parameters",
+  "section": "image-generation",
+  "start": 6827,
+  "end": 6889,
+  "hero": "fig-111",
+  "title": {
+   "ru": "Работа с параметрами Midjourney",
+   "en": "Working with Midjourney parameters",
+   "he": "עבודה עם הפרמטרים של Midjourney"
+  },
+  "description": {
+   "ru": "Что делают параметры --v, --q, --ar, --style, --seed, --no и --tile, с примерами промптов и результатами генерации.",
+   "en": "What the --v, --q, --ar, --style, --seed, --no and --tile parameters do, with sample prompts and generated results.",
+   "he": "מה עושים הפרמטרים של Midjourney לגרסה, לאיכות, ליחס הגובה-רוחב, לסגנון, ל-seed, להשמטת אלמנטים ולמצב אריחים, עם דוגמאות פרומפטים ותוצאות."
+  },
+  "inserts": [
+   {
+    "after": 6841,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://docs.midjourney.com/hc/en-us/articles/32176522101773-Quality",
+    "text": {
+     "ru": "Диапазон 0.25–5 относится к старым версиям Midjourney. В версии V7 `--q` принимает только 1, 2 и 4 (по умолчанию 1), в V6 принимал 0.5, 1 и 2. Значения из примеров ниже (`--q 5`, `--q 1.5`) в новых версиях не сработают.",
+     "en": "The 0.25–5 range belongs to older Midjourney versions. In V7 `--q` accepts only 1, 2 and 4 (the default is 1); V6 accepted 0.5, 1 and 2. Values from the examples below (`--q 5`, `--q 1.5`) will not work in newer versions.",
+     "he": "הטווח 0.25–5 שייך לגרסאות ישנות של Midjourney. בגרסה V7 ‏`--q` מקבל רק 1, 2 ו-4 (ברירת המחדל 1); ב-V6 הוא קיבל 0.5, 1 ו-2. ערכים מהדוגמאות למטה (`--q 5`, ‏`--q 1.5`) לא יעבדו בגרסאות החדשות."
+    }
+   },
+   {
+    "after": 6850,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://docs.midjourney.com/docs/legacy-model-parameters",
+    "text": {
+     "ru": "Коды стиля вроде `4a`, `4b` и `4c` работали только со старой моделью V4 и теперь относятся к устаревшим (legacy) функциям. Если Midjourney не принимает код стиля из примера, уберите его из промпта.",
+     "en": "Style codes such as `4a`, `4b` and `4c` worked only with the old V4 model and are now legacy features. If Midjourney does not accept a style code from an example, remove it from the prompt.",
+     "he": "קודי סגנון כמו `4a`, ‏`4b` ו-`4c` עבדו רק עם המודל הישן V4 וכעת הם פונקציות ישנות (legacy). אם Midjourney לא מקבל קוד סגנון מהדוגמה, הסירו אותו מהפרומפט."
+    }
+   },
+   {
+    "after": 6862,
+    "text": {
+     "ru": "**Что ещё стоит знать.** Кроме параметров из этого списка, в Midjourney часто используют `--stylize` (насколько сильно модель добавляет собственную эстетику), `--chaos` (насколько разными будут четыре варианта) и `--sref` (ссылка на изображение-образец стиля). Полный список параметров для вашей версии есть в документации Midjourney.",
+     "en": "**What else to know.** Besides the parameters in this list, Midjourney users often rely on `--stylize` (how strongly the model adds its own aesthetic), `--chaos` (how different the four variants will be) and `--sref` (a reference image for the style). The full list for your version is in the Midjourney documentation.",
+     "he": "**מה עוד כדאי לדעת.** מלבד הפרמטרים ברשימה הזו, ב-Midjourney משתמשים לעיתים קרובות ב-`--stylize` (כמה חזק המודל מוסיף אסתטיקה משלו), ב-`--chaos` (כמה שונות יהיו ארבע הגרסאות) וב-`--sref` (תמונת ייחוס לסגנון). הרשימה המלאה לגרסה שלכם נמצאת בתיעוד של Midjourney."
+    }
+   }
+  ]
+ },
+ {
+  "id": "10.9",
+  "slug": "style-consistency",
+  "section": "image-generation",
+  "start": 6890,
+  "end": 6935,
+  "title": {
+   "ru": "Сохранение и дублирование стиля",
+   "en": "Saving and reusing a style",
+   "he": "שמירה ושכפול של סגנון"
+  },
+  "description": {
+   "ru": "Как сохранить найденный стиль и повторить его в серии изображений: seed, параметры, шаблоны промптов, палитра и обучение собственной модели.",
+   "en": "How to keep a style you have found and repeat it across a series: seeds, parameters, prompt templates, palette, and training your own model.",
+   "he": "איך לשמור סגנון שמצאתם ולחזור עליו בסדרת תמונות: seed, פרמטרים, תבניות פרומפט, פלטה ואימון מודל משלכם."
+  },
+  "inserts": [
+   {
+    "after": 6900,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://docs.midjourney.com/docs/seeds",
+    "text": {
+     "ru": "По документации Midjourney, seed (число от 0 до 4294967295) задаёт только начальный шум генерации. Он не гарантирует единый стиль, а результаты с тем же seed могут отличаться между сессиями и в режиме Turbo. Чтобы держать стиль серии, Midjourney рекомендует Style Reference — параметр `--sref` со ссылкой на изображение-образец ([документация](https://docs.midjourney.com/hc/en-us/articles/32180011136653-Style-Reference)).",
+     "en": "According to the Midjourney documentation, a seed (a number from 0 to 4294967295) only sets the starting noise of a generation. It does not guarantee a consistent style, and results with the same seed can differ between sessions and in Turbo mode. To keep a series in one style, Midjourney recommends Style Reference: the `--sref` parameter with a link to a sample image ([documentation](https://docs.midjourney.com/hc/en-us/articles/32180011136653-Style-Reference)).",
+     "he": "לפי התיעוד של Midjourney, ‏seed (מספר בין 0 ל-4294967295) קובע רק את רעש הפתיחה של היצירה. הוא לא מבטיח סגנון אחיד, ותוצאות עם אותו seed עשויות להשתנות בין סשנים ובמצב Turbo. כדי לשמור על סגנון אחיד בסדרה, Midjourney ממליצה על Style Reference: הפרמטר `--sref` עם קישור לתמונת דוגמה ([תיעוד](https://docs.midjourney.com/hc/en-us/articles/32180011136653-Style-Reference))."
+    }
+   }
+  ]
+ },
+ {
+  "id": "10.10",
+  "slug": "photo-to-illustration",
+  "section": "image-generation",
+  "start": 6936,
+  "end": 6983,
+  "hero": "fig-115",
+  "title": {
+   "ru": "Создание иллюстраций на основе фото",
+   "en": "Creating illustrations from photos",
+   "he": "יצירת איורים על בסיס תמונות"
+  },
+  "description": {
+   "ru": "Как превратить фотографию в иллюстрацию: выбор снимка и стиля, инструменты стилизации, доработка и примеры для портрета, города, постера и пейзажа.",
+   "en": "How to turn a photo into an illustration: choosing the shot and style, stylisation tools, finishing, and examples for a portrait, a street, a poster and a landscape.",
+   "he": "איך להפוך תצלום לאיור: בחירת התמונה והסגנון, כלים לעיבוד סגנוני, ליטוש ודוגמאות לדיוקן, לרחוב, לפוסטר ולנוף."
+  },
+  "inserts": [
+   {
+    "after": 6946,
+    "text": {
+     "ru": "**Согласие людей на фото.** Если на снимке есть узнаваемые люди, получите их согласие, прежде чем превращать портрет в иллюстрацию и публиковать результат. Стилизация не отменяет права человека на собственное изображение.",
+     "en": "**Consent of the people in the photo.** If a photo shows recognisable people, get their consent before turning the portrait into an illustration and publishing the result. Stylisation does not cancel a person's rights to their own image.",
+     "he": "**הסכמה של האנשים בתמונה.** אם בתצלום מופיעים אנשים שאפשר לזהות, קבלו את הסכמתם לפני שאתם הופכים את הדיוקן לאיור ומפרסמים את התוצאה. עיבוד סגנוני לא מבטל את זכותו של אדם על דמותו."
+    }
+   },
+   {
+    "after": 6954,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://en.wikipedia.org/wiki/DeepArt",
+    "text": {
+     "ru": "Сервис DeepArt больше не работает: сайт стал недоступен в августе 2022 года или позже. Похожую стилизацию фото сегодня делают генераторы изображений с загрузкой исходного снимка.",
+     "en": "The DeepArt service no longer works: its site became inaccessible in or after August 2022. Similar photo stylisation is now done by image generators that accept an uploaded photo.",
+     "he": "שירות DeepArt כבר לא פועל: האתר שלו הפך ללא זמין באוגוסט 2022 או אחריו. עיבוד סגנוני דומה של תצלומים נעשה כיום במחוללי תמונות שמקבלים תמונת מקור."
+    }
+   }
+  ]
  }
 ]

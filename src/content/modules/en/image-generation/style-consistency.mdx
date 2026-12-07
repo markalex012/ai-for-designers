@@ -1,0 +1,130 @@
+---
+id: "10.9"
+section: image-generation
+title: "Saving and reusing a style"
+description: "How to keep a style you have found and repeat it across a series: seeds, parameters, prompt templates, palette, and training your own model."
+sourceLines: L6890-L6935
+origin: book
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+import Figure from '../../../../components/Figure.astro';
+
+<Block origin="book" lines="L6891">
+
+When you find a style that perfectly suits your tasks or project, it is important to be able to keep it and reproduce it in later images. In AI illustration, saving and reusing a style is how you achieve visual unity and consistency across a series of works. In this chapter we discuss how to keep a style you have found and use it to create new images with the same visual approach.
+
+</Block>
+
+## Why save and reuse a style?
+
+<Block origin="book" lines="L6893-L6896">
+
+Saving a style is useful in the following situations:
+
+- **Brand visuals:** It is important to keep a single style for all images related to a brand or project.
+- **Illustration series:** If you are creating a series of images, for example for a book, a website or a marketing campaign, a single style will tie them together.
+- **Repeated use:** When you need the same style many times for different tasks, being able to reproduce it easily saves time and effort.
+
+</Block>
+
+## The main methods of saving and reusing a style
+
+<Block origin="book" lines="L6898-L6900">
+
+**Using the &#45;&#45;seed parameter in Midjourney**
+
+- The &#45;&#45;seed parameter lets you fix certain generation settings. When you set the same seed for different prompts, you get images that keep a single style and composition.
+
+<Prompt label="Example prompt">A surreal landscape with floating islands &#45;&#45;seed 7890</Prompt>
+
+<p class="prompt-note">you can use this seed to generate later images in the same style</p>
+
+</Block>
+
+<Block origin="new" lines="after L6900">
+
+<UpdateNote checked="2026-12-07" source="https://docs.midjourney.com/docs/seeds">
+
+According to the Midjourney documentation, a seed (a number from 0 to 4294967295) only sets the starting noise of a generation. It does not guarantee a consistent style, and results with the same seed can differ between sessions and in Turbo mode. To keep a series in one style, Midjourney recommends Style Reference: the `--sref` parameter with a link to a sample image ([documentation](https://docs.midjourney.com/hc/en-us/articles/32180011136653-Style-Reference)).
+
+</UpdateNote>
+
+</Block>
+
+<Block origin="book" lines="L6901-L6914">
+
+**Setting style and quality parameters**
+
+- If you have found a good combination of parameters (for example &#45;&#45;style, &#45;&#45;q, &#45;&#45;v), save it and apply it when creating new images. This ensures uniform visual elements.
+
+<Prompt label="Example prompt">A minimalistic portrait with soft lighting &#45;&#45;style 4b &#45;&#45;q 1.5 &#45;&#45;v 5</Prompt>
+
+<p class="prompt-note">keep these parameters for all portraits in the series</p>
+
+**Using templates and copying prompts**
+
+- In Midjourney and other platforms you can save prompts that create images in the style you need. Then you just edit small details (objects, colours) and leave the main part of the prompt unchanged.
+- **Example prompt:** "A retro-futuristic cityscape with neon lights" can be used as a template, changing only the key elements (for example adding new characters or changing the colour palette).
+
+<Figure id="fig-112" caption />
+
+**Setting colour schemes and composition**
+
+- Keep the same colour palette and composition for all images in the series. This creates visual harmony and lets the images look like a single whole.
+
+<Prompt label="Example prompt">A cozy living room in warm tones with soft shadows and natural textures</Prompt>
+
+<p class="prompt-note">use the same palette for all images</p>
+
+<Figure id="fig-113" caption />
+
+**Creating a style through fine-tuning and model training**
+
+- If you have a specific style you need to reproduce regularly, consider training an AI model on examples of your images. This lets the style be reproduced automatically when generating new images.
+- **Example of use:** Prepare a series of images in a single style so that the model can learn from them and then apply this style automatically.
+
+</Block>
+
+## Examples of reusing a style
+
+<Block origin="book" lines="L6917-L6930">
+
+<Prompt label="A series of illustrations for a book">A whimsical illustration of a magical forest &#45;&#45;style 4a &#45;&#45;seed 9876</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> All the illustrations in the book will share a single fairy-tale style, keeping the atmosphere and visual unity.</p>
+
+<Prompt label="Brand images for a marketing campaign">A stylish minimalist ad with clean lines and pastel colors &#45;&#45;q 2 &#45;&#45;ar 4:5</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The whole ad series will keep one style, which strengthens the brand and makes the campaign visually memorable.</p>
+
+<Prompt label="A series of illustrations for social media">A cozy lifestyle scene with muted colors and vintage textures &#45;&#45;style 3b &#45;&#45;v 5</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The social media content will be visually consistent, which improves perception and supports recognition of the style.</p>
+
+<Prompt label="Concept art for a video game">A dark fantasy landscape with gothic architecture &#45;&#45;seed 45678</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The game's concept art will be done in one style, which sets the tone for the whole visual side of the project.</p>
+
+<Prompt label="An art exhibition in a single style">A series of abstract paintings with bold geometric shapes and vivid colors &#45;&#45;style 2c &#45;&#45;q 1.5</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> All the works at the exhibition will look harmonious together, creating a shared concept and style.</p>
+
+</Block>
+
+## The benefits of saving and reusing a style
+
+<Block origin="book" lines="L6932-L6935">
+
+- **Consistent visuals:** A single style helps create a coherent impression for series and brands.
+- **Saving time:** Automation and templates let you reproduce a style easily and quickly.
+- **Flexible settings:** You can change small details while keeping the overall style.
+
+Saving and reusing a style is an important part of AI illustration that helps keep projects visually coherent and harmonious. Whether you are creating a series of images for a brand, a book or a marketing campaign, being able to reuse a style you have found makes the work much easier and your visual content recognisable and memorable.
+
+</Block>

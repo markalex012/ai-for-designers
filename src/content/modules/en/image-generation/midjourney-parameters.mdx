@@ -1,0 +1,195 @@
+---
+id: "10.8"
+section: image-generation
+title: "Working with Midjourney parameters"
+description: "What the --v, --q, --ar, --style, --seed, --no and --tile parameters do, with sample prompts and generated results."
+sourceLines: L6827-L6889
+origin: book
+hero: fig-111
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+import Figure from '../../../../components/Figure.astro';
+
+<Block origin="book" lines="L6828">
+
+Midjourney is one of the most popular tools for generating illustrations with artificial intelligence. It is known for its flexibility and its ability to create images in a wide range of styles, from realistic to fantastical. But to get truly unique, high-quality results, you need to know how to work with the parameters Midjourney offers. In this chapter we look at how to use Midjourney parameters to fine-tune images so they match your requirements perfectly.
+
+</Block>
+
+## What are Midjourney parameters?
+
+<Block origin="book" lines="L6830-L6835">
+
+Midjourney parameters are special settings you can add to prompts for more precise image generation. With them you can change the style, quality, size, details and other aspects of the image. Parameters let you control the generation process and get exactly the result you need.
+
+A basic prompt example:
+
+<Prompt label="Prompt without parameters">A cozy living room with a fireplace.</Prompt>
+
+<Figure id="fig-099" caption />
+
+<Prompt label="Prompt with parameters">A cozy living room with a fireplace &#45;&#45;v 5 &#45;&#45;q 2 &#45;&#45;ar 16:9</Prompt>
+
+<Figure id="fig-100" caption />
+
+</Block>
+
+## The main Midjourney parameters and how to use them
+
+<Block origin="book" lines="L6837-L6841">
+
+**The &#45;&#45;v parameter (version)**
+
+- Sets which version of the algorithm is used to generate the image. Different versions can give different styles and levels of detail.
+
+<Prompt label="Example">A futuristic city skyline &#45;&#45;v 4</Prompt>
+
+<p class="prompt-note">uses the fourth version of the algorithm for generation</p>
+
+**The &#45;&#45;q parameter (quality)**
+
+- Controls the level of detail in the image. The value can range from 0.25 to 5, where 1 is standard quality and 2 is high quality.
+
+</Block>
+
+<Block origin="new" lines="after L6841">
+
+<UpdateNote checked="2026-12-07" source="https://docs.midjourney.com/hc/en-us/articles/32176522101773-Quality">
+
+The 0.25–5 range belongs to older Midjourney versions. In V7 `--q` accepts only 1, 2 and 4 (the default is 1); V6 accepted 0.5, 1 and 2. Values from the examples below (`--q 5`, `--q 1.5`) will not work in newer versions.
+
+</UpdateNote>
+
+</Block>
+
+<Block origin="book" lines="L6842-L6850">
+
+<Figure id="fig-101" caption />
+
+<Prompt label="Example">A detailed portrait of a lion &#45;&#45;q 5</Prompt>
+
+<p class="prompt-note">creates an image with increased detail</p>
+
+<Figure id="fig-102" caption />
+
+**The &#45;&#45;ar parameter (aspect ratio)**
+
+- Sets the aspect ratio of the image. The default is 1:1 (a square), but you can use other values, for example 16:9 for widescreen images.
+
+<Prompt label="Example">A sunset over the ocean &#45;&#45;ar 16:9</Prompt>
+
+<p class="prompt-note">creates an image with a widescreen aspect ratio</p>
+
+**The &#45;&#45;style parameter (style)**
+
+- Lets you set the overall artistic style of the image. For example, you can choose a more abstract or a more realistic style.
+
+<Prompt label="Example">An abstract painting of a forest &#45;&#45;style 4b</Prompt>
+
+<p class="prompt-note">uses an abstract style with an emphasis on textures</p>
+
+</Block>
+
+<Block origin="new" lines="after L6850">
+
+<UpdateNote checked="2026-12-07" source="https://docs.midjourney.com/docs/legacy-model-parameters">
+
+Style codes such as `4a`, `4b` and `4c` worked only with the old V4 model and are now legacy features. If Midjourney does not accept a style code from an example, remove it from the prompt.
+
+</UpdateNote>
+
+</Block>
+
+<Block origin="book" lines="L6851-L6862">
+
+**The &#45;&#45;seed parameter (seed)**
+
+- A seed lets you repeat a generation with the same settings. This is useful if you want to create several variations based on one source image.
+
+<Prompt label="Example">A colorful galaxy &#45;&#45;seed 12345</Prompt>
+
+<p class="prompt-note">uses a fixed seed to reproduce the same image</p>
+
+<Figure id="fig-103" caption />
+
+**The &#45;&#45;no parameter (excluding elements)**
+
+- Lets you exclude certain elements from the image, for example if you don't want trees in a landscape scene.
+
+<Prompt label="Example">A mountain landscape &#45;&#45;no trees</Prompt>
+
+<p class="prompt-note">creates a mountain landscape without trees</p>
+
+<Figure id="fig-104" caption />
+
+**The &#45;&#45;tile parameter (tile mode)**
+
+- Turns on a mode that generates images you can use as seamlessly repeating textures.
+
+<Prompt label="Example">A geometric pattern &#45;&#45;tile</Prompt>
+
+<p class="prompt-note">creates a seamless texture</p>
+
+<Figure id="fig-105" caption />
+
+</Block>
+
+<Block origin="new" lines="after L6862">
+
+**What else to know.** Besides the parameters in this list, Midjourney users often rely on `--stylize` (how strongly the model adds its own aesthetic), `--chaos` (how different the four variants will be) and `--sref` (a reference image for the style). The full list for your version is in the Midjourney documentation.
+
+</Block>
+
+## Examples of working with parameters
+
+<Block origin="book" lines="L6865-L6883">
+
+<Prompt label="Creating a cinematic frame">A dramatic scene from a movie with a hero standing on a cliff &#45;&#45;v 5 &#45;&#45;ar 21:9 &#45;&#45;q 2</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> Midjourney will create a widescreen image with a cinematic composition and high quality.</p>
+
+<Figure id="fig-106" caption />
+
+<Prompt label="A high-resolution concept-art illustration">A futuristic cityscape at night with neon lights &#45;&#45;q 2 &#45;&#45;style 4a &#45;&#45;v 4</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> A detailed image in a fantasy style with an emphasis on light and texture.</p>
+
+<Figure id="fig-107" caption />
+
+<Prompt label="A minimalist design without extra elements">A minimalist living room with a large window &#45;&#45;no clutter &#45;&#45;v 5</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> A clean, concise image without unnecessary details.</p>
+
+<Figure id="fig-108" caption />
+
+<Prompt label="Experimenting with different styles">A portrait of a woman in a surreal style &#45;&#45;style 5c &#45;&#45;q 1.5 &#45;&#45;v 4</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> A portrait with bright, surreal elements and interesting colour choices.</p>
+
+<Figure id="fig-109" caption />
+
+<Prompt label="Creating textures for web design">A seamless pattern of geometric shapes &#45;&#45;tile &#45;&#45;q 1</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> A seamless texture ready for use in web design or interfaces.</p>
+
+<Figure id="fig-110" caption />
+
+</Block>
+
+## The benefits of working with Midjourney parameters
+
+<Block origin="book" lines="L6885-L6888">
+
+- **Control over generation:** Parameters let you tune images flexibly to specific tasks and styles.
+- **Better image quality:** Using parameters to improve detail and quality helps you get more professional results.
+- **Experimenting with formats and styles:** Being able to change the aspect ratio, style and other aspects of the image easily opens wide creative possibilities.
+
+Working with Midjourney parameters is an important skill that unlocks the full potential of the platform. Using parameters well helps you get exactly the result you had in mind, whether a high-quality illustration, stylish concept art or a unique texture. Experiment, try different combinations and create images that match your creative goals and inspire new projects.
+
+</Block>

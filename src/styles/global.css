@@ -304,3 +304,11 @@ ol > li > .prompt { margin-block: var(--space-3); }
 .module-pager__title { font-family: var(--font-serif); font-size: var(--text-lg); }
 :dir(rtl) .flip-rtl { transform: scaleX(-1); }
 @media (max-width: 480px) { .module-pager { grid-template-columns: 1fr; } .module-pager > span:empty { display: none; } }
+
+/* Comment after a prompt (book explanations in parentheses) and update notes */
+.prompt-note { margin-block: calc(-1 * var(--space-2)) var(--space-5); color: var(--stone); font-size: var(--text-sm); }
+.update-note strong { display: inline-flex; align-items: center; gap: var(--space-2); }
+.update-note__source { font-size: var(--text-sm); overflow-wrap: anywhere; }
+
+/* Inline code (Midjourney flags such as --q 2) always reads left to right, also inside RTL text. */
+:dir(rtl) :not(pre) > code { direction: ltr; unicode-bidi: isolate; }

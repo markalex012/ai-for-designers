@@ -163,5 +163,280 @@
   "origin": "AI-generated",
   "rights": "Mark Taslitski",
   "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-091",
+  "alt": {
+   "en": "Home office with built-in wooden shelving, a desk by large windows and a reading nook",
+   "he": "חדר עבודה ביתי עם מדפי עץ מובנים, שולחן ליד חלונות גדולים ופינת קריאה",
+   "ru": "Домашний кабинет со встроенными деревянными стеллажами, столом у больших окон и уголком для чтения"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-092",
+  "alt": {
+   "en": "Home office with dark green walls, black shelving, an orange sofa and a large botanical print",
+   "he": "חדר עבודה עם קירות ירוק כהה, מדפים שחורים, ספה כתומה והדפס בוטני גדול",
+   "ru": "Кабинет с тёмно-зелёными стенами, чёрными стеллажами, оранжевым диваном и крупным ботаническим принтом"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-093",
+  "alt": {
+   "en": "Teal home office with built-in bookcases, a bright abstract painting and a red chair",
+   "he": "חדר עבודה בגוון טורקיז עם ספריות מובנות, ציור מופשט צבעוני וכיסא אדום",
+   "ru": "Кабинет в бирюзовых тонах со встроенными книжными шкафами, яркой абстрактной картиной и красным креслом"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-094",
+  "alt": {
+   "en": "Dark teal study with lit shelving, a wooden desk, leather sofas and plants",
+   "he": "חדר עבודה בגוון טורקיז כהה עם מדפים מוארים, שולחן עץ, ספות עור וצמחים",
+   "ru": "Тёмно-бирюзовый кабинет с подсвеченными полками, деревянным столом, кожаными диванами и растениями"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-095",
+  "alt": {
+   "en": "Light minimalist home office with open oak shelving and a long desk by the window",
+   "he": "חדר עבודה מינימליסטי ובהיר עם מדפי אלון פתוחים ושולחן ארוך ליד החלון",
+   "ru": "Светлый минималистичный кабинет с открытыми дубовыми полками и длинным столом у окна"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-096",
+  "alt": {
+   "en": "Corner home office with an L-shaped desk, two armchairs and wall-to-wall shelving",
+   "he": "חדר עבודה פינתי עם שולחן בצורת L, שתי כורסאות ומדפים לאורך הקיר",
+   "ru": "Угловой кабинет со столом в форме буквы L, двумя креслами и стеллажами во всю стену"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-097",
+  "alt": {
+   "en": "Infographic-style illustration of a robot head surrounded by technical icons",
+   "he": "איור בסגנון אינפוגרפיקה של ראש רובוט מוקף באייקונים טכניים",
+   "ru": "Иллюстрация в стиле инфографики: голова робота в окружении технических иконок"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-098",
+  "alt": {
+   "en": "Bright attic study with a corner desk, black chair and shelving under a sloped ceiling",
+   "he": "חדר עבודה בהיר בעליית גג עם שולחן פינתי, כיסא שחור ומדפים מתחת לתקרה משופעת",
+   "ru": "Светлый кабинет в мансарде с угловым столом, чёрным креслом и полками под скатом крыши"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-099",
+  "alt": {
+   "en": "Four Midjourney variants of a cosy living room with a fireplace, generated without parameters",
+   "he": "ארבע גרסאות Midjourney של סלון נעים עם אח, שנוצרו בלי פרמטרים",
+   "ru": "Четыре варианта Midjourney уютной гостиной с камином, созданные без параметров"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-100",
+  "alt": {
+   "en": "Four widescreen variants of the same living room with a fireplace, generated with parameters",
+   "he": "ארבע גרסאות רחבות של אותו סלון עם אח, שנוצרו עם פרמטרים",
+   "ru": "Четыре широкоформатных варианта той же гостиной с камином, созданные с параметрами"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-101",
+  "alt": {
+   "en": "Four lion portraits in different styles, from photographic to pencil drawing",
+   "he": "ארבעה דיוקנאות של אריה בסגנונות שונים, מצילום ועד רישום בעיפרון",
+   "ru": "Четыре портрета льва в разных стилях, от фотографии до карандашного рисунка"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-102",
+  "alt": {
+   "en": "Four highly detailed lion portraits generated with a higher quality setting",
+   "he": "ארבעה דיוקנאות אריה מפורטים מאוד שנוצרו בהגדרת איכות גבוהה",
+   "ru": "Четыре детализированных портрета льва, созданных с повышенным параметром качества"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-103",
+  "alt": {
+   "en": "Four colourful galaxy images generated with a fixed seed",
+   "he": "ארבע תמונות צבעוניות של גלקסיה שנוצרו עם seed קבוע",
+   "ru": "Четыре красочных изображения галактики, созданных с фиксированным seed"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-104",
+  "alt": {
+   "en": "Four mountain landscapes generated with the instruction to exclude trees",
+   "he": "ארבעה נופי הרים שנוצרו עם הוראה להשמיט עצים",
+   "ru": "Четыре горных пейзажа, созданных с исключением деревьев"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-105",
+  "alt": {
+   "en": "Four seamless geometric patterns generated in tile mode",
+   "he": "ארבעה דפוסים גיאומטריים רציפים שנוצרו במצב אריחים",
+   "ru": "Четыре бесшовных геометрических узора, созданных в плиточном режиме"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-106",
+  "alt": {
+   "en": "Four cinematic widescreen frames of a lone figure standing on a sea cliff",
+   "he": "ארבעה פריימים קולנועיים רחבים של דמות בודדת על צוק מעל הים",
+   "ru": "Четыре кинематографичных широкоформатных кадра: одинокая фигура на скале над морем"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-107",
+  "alt": {
+   "en": "Four futuristic night cityscapes with neon lights",
+   "he": "ארבעה נופים עירוניים עתידניים בלילה עם אורות ניאון",
+   "ru": "Четыре футуристических ночных городских пейзажа с неоновыми огнями"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-108",
+  "alt": {
+   "en": "Four minimalist living rooms with large windows and no clutter",
+   "he": "ארבעה סלונים מינימליסטיים עם חלונות גדולים וללא עומס",
+   "ru": "Четыре минималистичные гостиные с большими окнами и без лишних предметов"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-109",
+  "alt": {
+   "en": "Four surreal portraits of women with flowers and graphic shapes",
+   "he": "ארבעה דיוקנאות סוריאליסטיים של נשים עם פרחים וצורות גרפיות",
+   "ru": "Четыре сюрреалистичных женских портрета с цветами и графическими формами"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-110",
+  "alt": {
+   "en": "Four seamless patterns of colourful geometric shapes for web design",
+   "he": "ארבעה דפוסים רציפים של צורות גיאומטריות צבעוניות לעיצוב אתרים",
+   "ru": "Четыре бесшовных узора из цветных геометрических фигур для веб-дизайна"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-111",
+  "alt": {
+   "en": "Illustrated open-plan living room with a stone fireplace, built-in cabinets and leather sofas",
+   "he": "איור של סלון פתוח עם אח אבן, ארונות מובנים וספות עור",
+   "ru": "Иллюстрация гостиной открытой планировки с каменным камином, встроенными шкафами и кожаными диванами"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-112",
+  "alt": {
+   "en": "Four neon cyberpunk cityscapes in one consistent style",
+   "he": "ארבעה נופים עירוניים בסגנון סייברפאנק עם ניאון, בסגנון אחיד",
+   "ru": "Четыре неоновых городских пейзажа в стиле киберпанк, выдержанные в едином стиле"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-113",
+  "alt": {
+   "en": "Four cosy living rooms in warm tones with soft shadows, kept in one style",
+   "he": "ארבעה סלונים נעימים בגוונים חמים עם צללים רכים, בסגנון אחיד",
+   "ru": "Четыре уютные гостиные в тёплых тонах с мягкими тенями, в едином стиле"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-114",
+  "alt": {
+   "en": "A man's portrait shown as a photo and as a painted illustration side by side",
+   "he": "דיוקן של גבר כתצלום וכאיור מצויר, זה לצד זה",
+   "ru": "Портрет мужчины: фотография и живописная иллюстрация рядом"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-115",
+  "alt": {
+   "en": "A young woman's portrait turned into several stylised illustrations",
+   "he": "דיוקן של אישה צעירה שהפך לכמה איורים מסוגננים",
+   "ru": "Портрет девушки, превращённый в несколько стилизованных иллюстраций"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
  }
 ]

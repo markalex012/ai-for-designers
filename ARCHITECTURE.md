@@ -48,7 +48,16 @@ frontmatter:
   figures: [ fig-024 ]      # only owner-approved figures
 ```
 
-Body components: `<BookBlock>` / `<NewBlock>` (visible label "From the book" / "Added for this site"), `<Prompt copy>`, `<Steps>`, `<Exercise>`, `<Quiz>`, `<Mistakes>`, `<Summary>`, `<UpdateNote>` (dated correction with source link).
+Body components (implemented in Phase 2, `src/components/`):
+- `<Block origin="book|new" lines="L…">` — every content block, with the visible label "From the book" / "Added for this site"; `lines` is kept as `data-source` for audits.
+- `<Formula parts={[…]} />` — a prompt formula shown as chips.
+- `<Prompt [ltr]>` — a ready-to-use prompt with a Copy button (Clipboard API, then `execCommand`, then text left selected). `ltr` keeps English image prompts left-to-right inside Hebrew pages.
+- `<AIAnswer>` — a full AI answer from the book, folded in `<details>` (owner decision 2026-12-07).
+- `<UpdateNote>` — dated correction with a source link.
+
+Planned: `<Exercise>`, `<Quiz>`, interactive prompt builder. Exercises and common mistakes are plain `new` blocks for now.
+
+The Russian module text is generated from the private extract by a local script so that book blocks match the book word for word; EN and HE are translations (status `draft` until the owner reviews them). MDX is enabled with `@astrojs/mdx`. Module pages: `src/pages/[lang]/[section]/[slug].astro`.
 
 Data collections: `prompts.json` (id, module, locale texts, tags: interior/landscape/marketing…), `tools.json` (name, url, category, "as of" date, verified flag), `glossary.json`, `quizzes.json`, `figures.json` (provenance, licence, alt text per locale).
 

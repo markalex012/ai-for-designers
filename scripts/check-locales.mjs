@@ -1,5 +1,5 @@
 // Fails the build if UI strings or section titles are missing in any locale (handover §3: full parity).
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 
 const LOCALES = ['en', 'he', 'ru'];
 const errors = [];
@@ -33,8 +33,27 @@ for (const g of glossary) {
   }
 }
 
+// Modules: the same <section>/<slug> file with the same `id` must exist in every locale.
+const modRoot = new URL('../src/content/modules/', import.meta.url);
+const listModules = (l) => {
+  try {
+    return readdirSync(new URL(`${l}/`, modRoot), { recursive: true })
+      .map(String).map((f) => f.replaceAll('\\', '/')).filter((f) => /\.mdx?$/.test(f));
+  } catch { return []; }
+};
+const modIds = (l, f) => readFileSync(new URL(`${l}/${f}`, modRoot), 'utf8').match(/^id:\s*"?([^"\n]+)"?/m)?.[1];
+const modFiles = new Set(LOCALES.flatMap(listModules));
+for (const f of modFiles) {
+  const ids = new Set();
+  for (const l of LOCALES) {
+    if (!listModules(l).includes(f)) { errors.push(`Module ${f} missing in ${l}`); continue; }
+    ids.add(modIds(l, f));
+  }
+  if (ids.size > 1) errors.push(`Module ${f} has different ids across locales: ${[...ids].join(', ')}`);
+}
+
 if (errors.length) {
   console.error(`Locale parity check failed (${errors.length}):\n- ` + errors.join('\n- '));
   process.exit(1);
 }
-console.log(`Locale parity OK: ${allKeys.size} UI keys, ${sections.length} sections, ${glossary.length} glossary terms × ${LOCALES.length} locales.`);
+console.log(`Locale parity OK: ${allKeys.size} UI keys, ${sections.length} sections, ${glossary.length} glossary terms, ${modFiles.size} modules × ${LOCALES.length} locales.`);

@@ -1,0 +1,21 @@
+---
+// A ready-to-use prompt with a copy button. Direction follows the page unless `ltr` is set
+// (English image prompts stay LTR inside Hebrew pages).
+import { t } from '../i18n/locales';
+import { pageLocale } from './pageLocale';
+
+interface Props {
+  ltr?: boolean;
+  label?: string;
+}
+const { ltr = false, label } = Astro.props;
+const locale = pageLocale(Astro.params);
+---
+
+<figure class="prompt">
+  <figcaption>
+    <span>{label ?? t(locale, 'module.prompt')}</span>
+    <button type="button" class="copy-btn" data-copy data-label-done={t(locale, 'module.copied')}>{t(locale, 'module.copy')}</button>
+  </figcaption>
+  <div class="prompt__text" dir={ltr ? 'ltr' : undefined}><slot /></div>
+</figure>

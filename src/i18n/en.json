@@ -7,8 +7,8 @@
   "nav.home": "Home",
   "nav.sections": "Sections",
   "lang.switch": "Language",
-  "home.intro": "This site turns Mark Taslitski's book into a structured learning platform. It is under construction: the sections below are planned.",
-  "home.sections": "Planned sections",
+  "home.intro": "This site turns Mark Taslitski's book into a structured learning platform. It is under construction: the first module is open, the other sections are planned.",
+  "home.sections": "Sections",
   "status.planned": "Planned",
   "label.book": "From the book",
   "label.new": "Added for this site",
@@ -22,5 +22,16 @@
   "design.heading": "A calm, well-lit room",
   "label.update": "Update",
   "design.update": "This statement is from 2024. A dated correction with a source will appear here.",
-  "design.prompt": "Prompt (stays in English)"
+  "design.prompt": "Prompt (stays in English)",
+  "nav.breadcrumb": "Breadcrumb",
+  "module.kicker": "Module {id}",
+  "module.draft.ru": "Draft: the module text is awaiting the author’s review.",
+  "module.draft.translated": "Draft translation from Russian, awaiting review by the author.",
+  "module.prompt": "Prompt",
+  "module.copy": "Copy",
+  "module.copied": "Copied",
+  "module.aiAnswer": "AI answer from the book",
+  "module.formula": "Prompt formula",
+  "status.available": "Available",
+  "home.modules": "Modules"
 }

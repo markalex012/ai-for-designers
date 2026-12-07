@@ -1,14 +1,18 @@
 ---
+import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import sections from '../../data/sections.json';
-import { LOCALES, t, type Locale } from '../../i18n/locales';
+import { LOCALES, href, t, type Locale } from '../../i18n/locales';
 
 export function getStaticPaths() {
   return LOCALES.map((lang) => ({ params: { lang } }));
 }
 
 const locale = Astro.params.lang as Locale;
-const planned = sections.filter((s) => s.slug !== '');
+const modules = (await getCollection('modules')).filter((m) => m.id.startsWith(`${locale}/`));
+const list = sections
+  .filter((s) => s.slug !== '')
+  .map((s) => ({ ...s, modules: modules.filter((m) => m.data.section === s.slug) }));
 ---
 
 <Base locale={locale}>
@@ -18,10 +22,21 @@ const planned = sections.filter((s) => s.slug !== '');
 
   <h2>{t(locale, 'home.sections')}</h2>
   <ul class="section-grid">
-    {planned.map((s) => (
-      <li class="section-card">
+    {list.map((s) => (
+      <li class:list={['section-card', { 'section-card--open': s.modules.length > 0 }]}>
         <h3>{s.title[locale]}</h3>
-        <span class="badge">{t(locale, 'status.planned')}</span>
+        {s.modules.length > 0 ? (
+          <>
+            <span class="badge badge--open">{t(locale, 'status.available')}</span>
+            <ul class="module-links">
+              {s.modules.map((m) => (
+                <li><a href={href(locale, m.id.split('/').slice(1).join('/'))}>{m.data.id} · {m.data.title}</a></li>
+              ))}
+            </ul>
+          </>
+        ) : (
+          <span class="badge">{t(locale, 'status.planned')}</span>
+        )}
       </li>
     ))}
   </ul>

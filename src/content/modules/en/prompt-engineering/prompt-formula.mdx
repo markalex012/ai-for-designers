@@ -1,0 +1,422 @@
+---
+id: "2.1"
+section: prompt-engineering
+title: Building a prompt with a formula
+description: How to assemble a request to AI from four elements — context, action, specifics and expected result — plus five ready-made formulas for typical design tasks.
+sourceLines: L456-L631
+origin: mixed
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Formula from '../../../../components/Formula.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import AIAnswer from '../../../../components/AIAnswer.astro';
+
+<Block origin="book" lines="L457">
+
+When we talk about prompt engineering, one of the most important concepts is building a prompt according to a set formula. This technique not only improves the quality of your interaction with AI but also ensures that you get exactly the results you need. In this chapter we will look at how to use formulas to build prompts correctly, and how this approach can increase your productivity.
+
+</Block>
+
+## What is a prompt formula?
+
+<Block origin="book" lines="L459-L464">
+
+A prompt formula is a pre-designed template that helps you structure your requests to AI. It consists of specific elements that together form a clear and logical request. Such a formula lets you standardise your prompts and ensures that every new request is precise and effective.
+
+A formula usually includes the following elements:
+
+- **Context:** A description of the situation or task the prompt is created for.
+- **Action:** What you want the AI to do.
+- **Specifics:** Details that refine the request and make it more concrete.
+- **Expected result:** What you want to receive in response to your request.
+
+</Block>
+
+<Block origin="new" lines="L465">
+
+**An example of a simple formula:**
+
+<Formula parts={["Context", "Action", "Specifics", "Expected result"]} />
+
+This example is missing from the book; the formula is assembled from the four elements listed above.
+
+</Block>
+
+## Benefits of using a prompt formula
+
+<Block origin="book" lines="L467-L470">
+
+- **Structure:** A formula helps you structure your requests, making them clear and logical.
+- **Higher accuracy:** Clearly worded prompts let the AI understand the task better and give more accurate answers.
+- **Repeatability:** A formula can be reused to write prompts for similar tasks, which saves time and simplifies your work.
+- **Versatility:** Formulas can be adapted to different types of tasks and scenarios, which makes them useful in any context.
+
+</Block>
+
+## How do you build a prompt with a formula?
+
+<Block origin="book" lines="L472-L482">
+
+To build a prompt with a formula, follow these steps:
+
+1. **Define the context:** Start by describing the situation in which you want to use AI. This can be a description of a project, a task or a problem that needs solving.
+
+   <Prompt>I am designing a bedroom in a contemporary style.</Prompt>
+
+2. **State the action:** Say exactly what you want the AI to do. This can be creating content, generating ideas, analysing data and so on.
+
+   <Prompt>Suggest colour palette options for this design.</Prompt>
+
+3. **Add specifics:** Refine the details of the request so the AI can offer more precise solutions.
+
+   <Prompt>The colour palette should include soft, pastel tones suitable for a small room.</Prompt>
+
+4. **Define the expected result:** State what result you want in response. This can be a specific list of ideas, a description, a report and so on.
+
+   <Prompt>Provide three possible palette options with a short description of each.</Prompt>
+
+Combining these elements, we get the final prompt:
+
+<Prompt>I am designing a bedroom in a contemporary style. Suggest colour palette options for this design. The colour palette should include soft, pastel tones suitable for a small room. Provide three possible palette options with a short description of each.</Prompt>
+
+</Block>
+
+## Examples of using formulas to build prompts
+
+### For creating content
+
+<Block origin="book" lines="L484-L510">
+
+<Formula parts={["Context", "Action", "Target audience", "Format"]} />
+
+<Prompt>I need to write a blog article about trends in interior design. Write an article aimed at young professionals, formatted as a list of key points.</Prompt>
+
+<AIAnswer>
+
+**Interior design trends: what young professionals need to know**
+
+Interior design is a constantly evolving field that responds to changes in society, technology and aesthetic preferences. For young professionals who want to stay relevant, it is important to keep up with current trends and know how to integrate them into their projects. Here is a list of key trends worth considering:
+
+**1. Biophilic design**
+
+Biophilic design aims to connect people with nature. Including plants, natural materials and daylight helps create cosy and healthy spaces. Plants, green walls and wood or stone finishes can significantly improve mood and productivity.
+
+**2. Minimalism with functionality**
+
+Minimalism remains popular, but with an emphasis on functionality. It is important not only to reduce the number of objects but also to make them multifunctional. Young designers should focus on creating simple yet comfortable spaces where every element of the interior serves several purposes.
+
+**3. Eco-friendliness and sustainability**
+
+Environmental considerations are becoming a key element of design. Young professionals need to integrate sustainability principles into their projects, using eco-friendly materials, energy-efficient solutions and recycled elements. Clients increasingly value a responsible approach to the environment.
+
+**4. Smart technology in the interior**
+
+Technology continues to make its way into our homes. Integrating smart devices, such as systems for lighting, climate, security and multimedia control, is becoming standard. Young designers need to understand these technologies and know how to adapt them in projects, creating functional and modern spaces.
+
+**5. A mix of styles**
+
+Contemporary interior design increasingly moves away from the strict limits of a single style. Eclecticism is the skilful combination of different styles, eras and cultures. Young professionals should experiment with mixing modern and classic elements, creating unique and individual spaces for their clients.
+
+**6. Inclusive design**
+
+Accessibility and comfort for everyone is another important aspect that is gaining popularity. Designing spaces that take into account the needs of people with disabilities or of different ages is becoming an important trend. Young designers should consider these factors when developing interiors.
+
+**7. Making the most of small spaces**
+
+City life often means small living areas. That is why good planning and the optimisation of small spaces are becoming more important. Young professionals must be able to work with limited areas, creating functional and comfortable interiors.
+
+**8. Colour accents and bold decisions**
+
+Colour continues to play an important role in interiors, and bold colour accents are becoming more and more popular. Young designers should experiment with saturated shades and contrasting combinations to give their projects expressiveness and individuality.
+
+**9. Craftsmanship and individuality**
+
+Clients are increasingly looking for unique and personalised solutions. Handcrafted elements, custom decor and handmade work are becoming an important part of interiors. Young professionals should collaborate with local craftspeople and create custom pieces for their projects.
+
+**10. Flexible and adaptable spaces**
+
+Contemporary interiors must be flexible and adapt to changing needs. Modular storage systems, transformable furniture and multifunctional zones make a space more versatile. This is especially relevant for young specialists working with dynamic clients.
+
+These trends will help young designers stay relevant and successful in their profession. It is important not only to follow fashion but also to adapt it skilfully to specific tasks and client preferences. Be bold in your decisions and strive to create unique and functional spaces!
+
+</AIAnswer>
+
+</Block>
+
+### For data analysis
+
+<Block origin="book" lines="L511-L545">
+
+<Formula parts={["Context", "Action", "Data", "Expected result"]} />
+
+<Prompt>I have data on apartment sales for the last quarter. Analyse the data and create a report highlighting the main trends and recommendations for improvement.</Prompt>
+
+<AIAnswer>
+
+Based on the data in the file you provided, here is a brief analysis and report on apartment sales for the last quarter, highlighting the main trends and recommendations for improvement:
+
+**Analysis of current apartment sales data**
+
+**Overall market situation:**
+
+- In 2023, apartment sales fell by 34.9% compared with 2022. This is a significant drop that reflects a difficult economic situation and lower demand in the real-estate market.
+- Of all apartments sold, about 41.9% were new apartments and 58.1% were resale apartments. This shows that the resale market remains the dominant segment.
+
+**Lower sales in the second half of the year:**
+
+- In the fourth quarter of 2023, the number of apartments sold was 18.4% lower than in the same period of 2022. The largest drop in sales was recorded in October, which is linked to the start of the war.
+- December saw some revival in the market, but the overall trend for the quarter remained negative.
+
+**Geographical features:**
+
+- The largest number of apartments sold was in the Southern region (23% of all apartments sold).
+- The Central region also showed strong results, with 23.2% of total sales.
+- Haifa recorded a drop in sales of both new and resale apartments, by 35.8% and 32.4% respectively.
+
+**Supply problems:**
+
+- The number of new apartments still on sale at the end of 2023 reached 67,760 units, which corresponds to 27.5 months of supply. This points to an oversaturated market for new properties and possible difficulties selling them in the future.
+
+**Main trends:**
+
+- The general fall in housing demand, especially in the fourth quarter, indicates buyer caution amid economic instability and possible expectations of falling prices.
+- Lower sales in central regions such as Tel Aviv and Haifa, which may be linked to market oversaturation and high prices that deter potential buyers.
+- The growing number of unsold new apartments shows the need for a more flexible approach to pricing and stimulating demand.
+
+**Recommendations for improving the situation:**
+
+**Adapting the pricing policy:**
+
+- Develop special promotions or offers for buyers to stimulate demand for new apartments that remain unsold.
+- Consider a temporary price reduction or flexible payment terms to attract more buyers.
+
+**Stronger marketing in the most active regions:**
+
+- Focus marketing efforts on the Southern and Central regions, where sales volumes are highest, to use their potential.
+
+**Improving the offer and the quality of housing:**
+
+- Highlight the unique advantages of new apartments in advertising, such as eco-friendliness, energy efficiency and modern design, to stand out from competitors.
+- Consider modifying or replanning existing unsold properties so they better match current buyer demand.
+
+**Competitor analysis:**
+
+- Analyse competitors and study their offers to understand which factors may be holding back sales, and adapt your offer to market needs.
+
+**Making resale housing more attractive:**
+
+- Draw attention to the advantages of resale housing, such as a lower price and immediate occupancy, for those looking for more affordable options.
+
+This report gives an overview of the current situation in the real-estate market and suggests concrete steps for improving sales in the coming months.
+
+</AIAnswer>
+
+</Block>
+
+<Block origin="new">
+
+One more example with the same formula, taken from the work of a design studio. Attach your own table of enquiries (CSV or Excel) to the request.
+
+<Prompt>I run an interior design studio. I am attaching a table of enquiries for the last six months: the source of each enquiry, the type of space, the budget and whether the client signed a contract. Analyse the data and write a short report: which sources bring clients who sign a contract, and what should change in our marketing next quarter.</Prompt>
+
+What you will get: enquiries broken down by source, the share of enquiries that reached a contract for each source and type of space, and 3–5 recommendations. Check the figures in the report against your table — AI can make mistakes in calculations.
+
+</Block>
+
+### For generating ideas
+
+<Block origin="book" lines="L546-L566">
+
+<Formula parts={["Context", "Action", "Theme", "Number of ideas"]} />
+
+<Prompt>I need to come up with ideas for a new product. Suggest 5 ideas for a product suitable for the youth accessories market.</Prompt>
+
+<AIAnswer>
+
+Here are five ideas for new products aimed at the youth accessories market:
+
+**1. Smart stickers for smartphones**
+
+- Description: Stickers with built-in NFC chips that let you instantly share contacts, social media profiles or moods. The stickers can change colour depending on body temperature or ambient light.
+- Feature: Easily customisable, with personalised data uploaded through an app.
+
+**2. Eco-friendly reusable sneaker covers**
+
+- Description: Covers that slip easily over sneakers and give them a new look. They are made from recycled materials and resist water and dirt.
+- Feature: A wide range of designs that can be swapped according to mood or trend, with minimal environmental impact.
+
+**3. A minimalist wallet with location tracking**
+
+- Description: A compact, stylish wallet with an integrated location-tracking module (for example via Bluetooth or GPS). Ideal for people who often lose their things.
+- Feature: A built-in search function through a mobile app, plus the option to customise the wallet’s appearance.
+
+**4. Customisable watch straps with interchangeable elements**
+
+- Description: Watch straps that can easily be modified by adding or removing elements such as metal inserts, decorations or even mini-gadgets (for example a torch or a USB stick).
+- Feature: The strap’s style can be changed without replacing the watch itself, so the accessory can be matched to different outfits.
+
+**5. Fashionable multifunctional baseball caps**
+
+- Description: Caps that not only protect from the sun but also have built-in gadgets, such as wireless earphones, a solar panel for charging devices or LED lighting.
+- Feature: Different modules can be fitted depending on the user’s needs (for example for sport, walks or evening events).
+
+These products are aimed at today’s young people, who value functionality, style and eco-friendliness. Each has potential for further customisation and adaptation to individual preferences.
+
+</AIAnswer>
+
+</Block>
+
+### For solving problems
+
+<Block origin="book" lines="L567-L611">
+
+<Formula parts={["Context", "Problem", "Action", "Expected result"]} />
+
+<Prompt>I have a problem with increasing traffic to my website. Analyse the current data and suggest strategies to increase traffic by 20% in three months.</Prompt>
+
+<AIAnswer>
+
+**Step 1: Analysing the current data**
+
+**Traffic sources:**
+
+- Determine where the current traffic comes from: search engines (SEO), social media, referral links, direct visits or paid advertising.
+- Determine which traffic source is the most effective and where there are gaps.
+
+**Page traffic:**
+
+- Look at the pages with the highest and lowest traffic. Determine which pages attract users and why.
+- Analyse pages with a high bounce rate — they may need improvement.
+
+**Keywords and SEO:**
+
+- Analyse the keywords users find your site by. Determine how relevant and competitive they are.
+- Check your site’s rankings in search engines for the main keywords.
+
+**Conversion:**
+
+- Determine the site’s conversion: which pages or forms attract the most actions (subscriptions, sign-ups, purchases and so on).
+- Look at the conversion funnel: where users drop off and what can be improved.
+
+**Content analysis:**
+
+- Analyse your existing content: articles, blog posts, videos. Which of them attract the most interest and engagement?
+- Determine how often content is updated and whether it matches the interests of your target audience.
+
+**Step 2: Strategies to increase traffic by 20% in three months**
+
+**Improving SEO (Search Engine Optimization):**
+
+- Keyword analysis: Review your current keywords and optimise them for your target audience’s queries. Use tools such as Google Keyword Planner, SEMrush or Ahrefs to find new keywords.
+- Page optimisation: Improve meta descriptions, headings and the structure of content on your pages so they rank better in search engines.
+- Mobile optimisation: Make sure your site is fully optimised for mobile devices, as this is critical for SEO and user experience.
+
+**Creating new content and updating existing content:**
+
+- Regular publishing: Create fresh, high-quality content on a regular basis. Write articles that match current trends and your audience’s interests.
+- Guest posts and collaboration: Consider publishing guest posts on popular blogs or collaborating with influencers in your niche.
+- Updating old content: Review and update old content so it stays relevant and attracts new traffic.
+
+**More activity on social media:**
+
+- Social media campaigns: Launch social media campaigns aimed at increasing brand awareness and driving traffic to the site.
+- Interactive content: Create polls, quizzes or contests that encourage participation and clicks through to the site.
+- Working with opinion leaders: Collaborate with influential people in your field who can promote your site to their followers.
+
+**Improving user experience (UX/UI):**
+
+- User behaviour analysis: Use analytics tools such as Google Analytics or Hotjar to understand how users interact with the site. Optimise the interface based on this data.
+- Site loading speed: Make sure the site loads quickly on all devices, as this is an important factor in keeping users.
+
+**Referral programmes and partnerships:**
+
+- Affiliate programmes: Consider creating affiliate programmes in which partners earn a commission for bringing traffic to your site.
+- Referral links: Create reward programmes that encourage users to share links to your site.
+
+**Launching advertising campaigns:**
+
+- Contextual advertising: Launch Google Ads campaigns targeting specific keywords to increase traffic.
+- Social media advertising: Use paid advertising on platforms such as Facebook, Instagram or LinkedIn to reach your target audience.
+
+**Analytics and adjusting the strategy:**
+
+- Regular monitoring: Track progress weekly and adjust the strategy based on the results. If one tactic works better than others, put more emphasis on it.
+- A/B testing: Run A/B tests on site pages and in advertising campaigns to find the most effective elements.
+
+To achieve 20% traffic growth in three months, it is important to approach the task comprehensively, combining better SEO, active engagement on social media, regular creation of quality content and an optimised user experience. Constant monitoring and flexibility in adjusting the strategy will help you reach your goals.
+
+</AIAnswer>
+
+</Block>
+
+### For communicating with clients
+
+<Block origin="book" lines="L612-L629">
+
+<Formula parts={["Context", "Action", "Goal", "Tone"]} />
+
+<Prompt>I need to send a client an email proposing a new project. Write an email that emphasises the project’s benefits, in a friendly but professional tone.</Prompt>
+
+<AIAnswer>
+
+Subject: An inspiring project for your business
+
+Dear [Client name],
+
+I hope you are well!
+
+My team and I have prepared a new proposal for you which, in our view, is ideally suited to the further development of your business. We have carefully studied your current needs and market trends to develop a project that not only meets your expectations but also offers several significant benefits.
+
+**The benefits of our proposal:**
+
+- Greater efficiency: Our project includes tools and solutions that will streamline your current processes and reduce the time spent on routine tasks. This will let your team focus on strategically important aspects of the business.
+- Greater competitiveness: We offer innovative solutions that will help you stand out in the market and attract more clients. The project includes a market analysis and recommendations for adopting the latest technologies, which will give you a significant advantage over competitors.
+- Flexibility and scalability: The project is designed with your business’s future growth in mind. You will be able to adapt and expand the solutions easily as your company grows and changes.
+- Lower costs: Thanks to efficient processes and technologies, you will be able to reduce operating expenses significantly. We offer several options so you can choose the most cost-effective solution.
+
+We are confident that this project will bring your business tangible results in the near future. I will be glad to share the details and answer all your questions at a meeting or at a time convenient for you.
+
+I would be happy to discuss this proposal in more detail and plan the next steps. If you have preferred dates and times for a meeting, please let me know.
+
+Thank you for your time — I look forward to the opportunity of working with you on this project!
+
+Kind regards,
+
+This email emphasises professionalism, friendliness and a focus on the client’s needs, which will help you build a good relationship and successfully propose a new project.
+
+</AIAnswer>
+
+</Block>
+
+## Conclusion
+
+<Block origin="book" lines="L631">
+
+Building prompts with a formula is a powerful tool in the arsenal of any specialist working with AI. This approach lets you structure your requests, improve their accuracy and repeatability, and make your interaction with AI more efficient and productive. Use formulas to build prompts in your work, and you will see how it improves the quality of your results and speeds up reaching your goals.
+
+</Block>
+
+## Practice
+
+<Block origin="new">
+
+Take a task from your current project and build a prompt with the formula:
+
+1. **Context** — one or two sentences: what the project is and who it is for.
+2. **Action** — one verb: suggest, write, compare, analyse.
+3. **Specifics** — style, dimensions, budget, constraints.
+4. **Expected result** — format and length: “three options”, “a table”, “an email under 150 words”.
+
+Send this prompt, then send the same request as a single sentence without the formula. Compare the answers: which one is more precise, and which would take longer to rework?
+
+**Common mistakes**
+
+- No expected result — the AI chooses the format and length itself and usually answers at too much length.
+- Several actions in one prompt — it is better to split the task into steps.
+- Specifics without numbers (“a small room”) — give the area, the budget or the number of options.
+
+</Block>

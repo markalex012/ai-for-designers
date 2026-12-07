@@ -1,0 +1,20 @@
+---
+// A prompt formula such as [Context] + [Action] + [Specifics]. Pass the parts in reading order.
+import { t } from '../i18n/locales';
+import { pageLocale } from './pageLocale';
+
+interface Props {
+  parts: string[];
+}
+const { parts } = Astro.props;
+const locale = pageLocale(Astro.params);
+---
+
+<p class="formula" aria-label={t(locale, 'module.formula')}>
+  {parts.map((p, i) => (
+    <>
+      {i > 0 && <span class="formula__plus" aria-hidden="true">+</span>}
+      <span class="formula__part">{p}</span>
+    </>
+  ))}
+</p>

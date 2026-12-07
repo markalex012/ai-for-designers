@@ -2,6 +2,22 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-07 — Phase 2 started: prototype module 2.1
+### Decisions (owner)
+- Phase 2 approved to start with module 2.1 "Prompt by formula".
+- Sensitive example (2023 real-estate report): kept as in the book, plus a new design-studio example with the same formula.
+- The missing "simple formula" example in the book is filled in and marked New.
+- Long AI answers are shown in full, folded.
+### Added
+- `@astrojs/mdx`; components `Block`, `Formula`, `Prompt` (copy button with fallbacks), `AIAnswer`.
+- Module page route `/<lang>/<section>/<slug>/` with breadcrumb and draft notice; home cards link to open modules.
+- Module 2.1 in RU (book text verbatim), EN and HE (draft translations).
+- `check-locales.mjs` checks that every module exists in all locales with the same id.
+- `TEST_REPORT_PHASE2.md`.
+
+## 2026-12-07 — Phase 1 approved
+- Owner approved Phase 1. Figure provenance complete (all 128 figures AI-generated or ChatGPT screenshots, confirmed by the owner); blocker B3 resolved.
+
 ## 2026-12-07 — Phase 1: glossary, figure provenance, translation workflow
 ### Decisions (owner)
 - Translation workflow: Claude drafts all three languages; the owner reviews translations after the content work is done. Translated text stays `draft` until then.

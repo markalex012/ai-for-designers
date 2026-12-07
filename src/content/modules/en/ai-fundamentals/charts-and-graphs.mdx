@@ -1,0 +1,200 @@
+---
+id: "1.5"
+section: ai-fundamentals
+title: "Charts and graphs"
+description: "How to give ChatGPT your data and get a clear visualisation."
+sourceLines: L178-L249
+origin: book
+hero: fig-018
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+import Figure from '../../../../components/Figure.astro';
+
+<Block origin="book" lines="L179">
+
+In the previous chapters we learned to work with text and illustrations and even mastered the ChatGPT API. Now it's time to get to know another important function — creating charts and graphs. Data visualisation is a key element of any analytical work, whether it's a design project, a financial report or market research. In this chapter we will look at how to use ChatGPT to create and use charts and graphs that visualise your ideas and data.
+
+</Block>
+
+## Why do you need charts and graphs?
+
+<Block origin="book" lines="L181">
+
+Charts and graphs are not just pretty pictures. They make complex information easier to grasp by making data clearer and more understandable. Imagine you need to explain to a client how the project budget is split, or show how the light level in a room changes with different types of lamps. You'll agree it is much simpler and more effective to use graphs and charts than to try to explain it in words.
+
+</Block>
+
+## How does ChatGPT help you create charts and graphs?
+
+<Block origin="book" lines="L183-L187">
+
+Although ChatGPT does not generate graphs on its own, it can help you create a description from which you can quickly and easily build the visualisation you need in third-party tools. Here is how:
+
+- Define the purpose of the visualisation. Before you start on a graph, decide what information you want to convey to the viewer. For example, you want to show how the budget of a design project is split or demonstrate how the light level in a room changes.
+- Write your request to ChatGPT. Describe the task to be solved and the data to be visualised. For example: "Create a bar chart showing the budget split of an interior project by category: furniture, lighting, decor, construction work."
+- Get a text description of the chart or graph. ChatGPT will offer you a description you can use in data visualisation tools such as Excel, Google Sheets or specialised software like Tableau or Matplotlib in Python.
+- Build the graph in a visualisation tool. Use the description to build the graph in the tool of your choice. For example, if you work in Excel, you can quickly enter the data and build a chart from it.
+
+</Block>
+
+<Block origin="new" lines="after L187">
+
+<UpdateNote checked="2026-12-07" source="https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt">
+
+This is no longer the case: ChatGPT's data analysis feature builds bar, line, pie and scatter charts itself from an uploaded file or from data in the prompt, by running Python code. The charts further down in this chapter were made exactly this way. A description for Excel or Google Sheets is still useful when the chart has to live in your own document.
+
+</UpdateNote>
+
+</Block>
+
+## A real-life example: analysing a project budget
+
+<Block origin="book" lines="L189">
+
+Say you are working on an interior design project and need to show the client how the budget is split. You describe it to ChatGPT: "Create a pie chart showing what percentage of the budget goes on furniture, lighting, decor and construction work." ChatGPT generates a text description that you use in Excel to create the chart. As a result you have a clear, visual chart that helps the client understand how the money is allocated.
+
+</Block>
+
+## A practical example: comparing lighting options
+
+<Block origin="book" lines="L191">
+
+Now imagine you want to show the client how the light level in a room changes with different types of lamps. You type a request into ChatGPT: "Create a line graph showing how the light level changes depending on the type of lamp: incandescent bulbs, LED bulbs, halogen bulbs." The AI generates a description that you use to build the graph in Google Sheets. The finished graph clearly shows the client which lighting option will be most effective.
+
+</Block>
+
+## Processing data and creating complex visualisations
+
+<Block origin="book" lines="L193">
+
+If you need more complex graphs or charts, for example to compare several different projects or show how things change over time, ChatGPT can also help generate a text description for such tasks. For example, you can ask: "Create a combined chart showing the split of costs and the timeline of the project's implementation." Once you have the description, you can use it to build the graph in more powerful tools such as Tableau or Python.
+
+</Block>
+
+## Example prompts for creating charts and graphs
+
+<Block origin="book" lines="L196-L204">
+
+<Prompt label="Breakdown of project costs">Create a pie chart showing the interior design budget split by category: furniture, lighting, decor, construction work.</Prompt>
+
+<Prompt label="Comparing the effectiveness of different solutions">Create a line graph showing how effective different types of insulation are depending on the season.</Prompt>
+
+<Prompt label="Analysing client preferences">Create a bar chart showing how popular different interior styles were with clients over the past year: Scandinavian, minimalism, loft, eclectic.</Prompt>
+
+<Prompt label="Project progress over time">Create a graph showing week-by-week progress of the project stages and how well they match the planned schedule.</Prompt>
+
+<Prompt label="Assessing workspace productivity">Create a Gantt chart showing how time is used in the workspace across different activities: meetings, individual work, breaks.</Prompt>
+
+</Block>
+
+## Passing data for building graphs and charts
+
+<Block origin="book" lines="L206">
+
+Data visualisation starts with understanding how to pass on the information you want to show in a graph or chart. Passing the data is a key stage at which your ideas and analysis results turn into clear images. In this section we look at how to prepare and pass data correctly to get high-quality, accurate visualisations.
+
+</Block>
+
+## Types of data that can be visualised
+
+<Block origin="book" lines="L208-L212">
+
+Before passing data for graphs and charts, it is important to understand which data suit visualisation. Here are the main types:
+
+- **Numerical data:** data that can be measured quantitatively, such as cost, quantity, time or other numerical values. For example, the cost of different interior design elements or the time spent on certain tasks.
+- **Categorical data:** data that can be split into groups or categories, such as types of materials, interior styles or project stages. For example, project cost categories: furniture, lighting, decor.
+- **Time series:** data that change over time, such as daily project progress, weekly cost dynamics or seasonal changes in client preferences.
+- **Hierarchical data:** data organised by levels or structure, such as organisational charts, project structures or the distribution of tasks in a team.
+
+</Block>
+
+## Ways of passing data for visualisation
+
+<Block origin="book" lines="L214-L223">
+
+Once you have identified the type of data you want to visualise, you need to pass it on correctly for building graphs or charts. Here are several ways to do it:
+
+- **Tabular data:** One of the simplest ways to pass data is with tables. A table can contain rows and columns, where rows represent individual records and columns represent variables. For example, to create a bar chart showing the split of project costs, the data could be organised like this:
+
+| Category | Cost (in $) |
+|---|---|
+| Furniture | 5000 |
+| Lighting | 2000 |
+| Decor | 1500 |
+| Construction work | 3500 |
+
+- **JSON data:** If you work with an API or programming tools such as Python, the JSON format is often used to pass data. This format is convenient for passing structured data. For example, the data for a line graph might look like this:
+
+</Block>
+
+<Block origin="book" lines="L224-L227">
+
+```json
+{
+  "Time (weeks)": [1, 2, 3, 4, 5],
+  "Material costs": [1000, 1500, 2000, 2500, 3000]
+}
+```
+
+</Block>
+
+<Block origin="book" lines="L228">
+
+- **CSV files:** The CSV (Comma-Separated Values) format is widely used for passing tabular data. It is a text file in which each line is a record and the values are separated by commas. For example:
+
+</Block>
+
+<Block origin="book" lines="L229-L234">
+
+```csv
+Time (weeks),Material costs
+1,1000
+2,1500
+3,2000
+4,2500
+5,3000
+```
+
+</Block>
+
+<Block origin="book" lines="L235-L238">
+
+- **Describing the data directly in the request:** Sometimes you can pass data directly in your request to ChatGPT, especially if the data is small and easy to describe. For example:
+
+<Prompt>Create a bar chart showing the following data: Furniture — $5000, Lighting — $2000, Decor — $1500, Construction work — $3500.</Prompt>
+
+<Figure id="fig-014" caption />
+
+- **Connecting to a database:** For more complex projects the data may be stored in a database. In this case you can pass data through SQL queries or other database connection tools to extract it for visualisation. For example, you can use Python to run an SQL query and then pass the result to a charting library such as Matplotlib, or to Tableau.
+
+</Block>
+
+## An example of passing data for visualisation
+
+<Block origin="book" lines="L240-L248">
+
+Say you need to create a pie chart showing the split of project expenses. Here is how the data can be organised in different formats:
+
+<Prompt>Create a pie chart for the following data: Furniture — $5000, Lighting — $2000, Decor — $1500, Construction work — $3500. Give each item its own colour.</Prompt>
+
+<Figure id="fig-015" caption />
+
+<Prompt>Create a line graph with this data.</Prompt>
+
+<Figure id="fig-016" caption />
+
+<Prompt>Create a report on this data.</Prompt>
+
+<Figure id="fig-017" caption />
+
+Passing data correctly is the foundation for creating high-quality, informative graphs and charts. Whatever data format you use, it is important to make sure the information is structured and understandable. ChatGPT can help you not only describe and interpret data but also choose the best way to visualise it. Keep exploring the world of data visualisation and use its possibilities for the benefit of your projects and clients!
+
+Creating charts and graphs is not only a useful but a necessary skill for any professional who works with data. With ChatGPT you can easily get text descriptions for building visualisations that help you and your clients understand and analyse information better. Use these tools in your work and you will see how much your handling and presentation of data improves. Even more interesting and useful chapters lie ahead, so keep learning and mastering new skills!
+
+</Block>

@@ -2,6 +2,14 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-07 — Part 1 (ChatGPT basics, modules 1.1–1.10)
+### Added
+- Section S02 "AI Fundamentals for Designers": intro (Book, L34–L41, hero fig-003; phrases naming the book replaced by "this section", recorded in a source comment) and modules 1.1 Uploading your own materials, 1.2 ChatGPT API, 1.3 Illustrations in ChatGPT, 1.4 Uploading and processing images, 1.5 Charts and graphs, 1.6 Monitoring online resources, 1.7 Customising ChatGPT, 1.8 Conversations, 1.9 External plugins, in EN/HE/RU (draft; EN/HE translated from RU). Module 1.10 Prompt generators placed in S03 after 2.12 (`order: 100`). Alt text for fig-003–fig-022 in three languages.
+- Update notes (checked 2026-12-07, with sources): files and images attach directly in chat, Projects (1.1, 1.4); the API code uses the retired `openai.ChatCompletion`/gpt-3.5, current SDK pattern and key safety (1.2); ChatGPT generates images natively since March 2025 (1.3); data analysis builds charts itself (1.5); no continuous background monitoring, ChatGPT search and scheduled tasks, RSS/Google Alerts (1.6); custom instructions, Memory, Projects (1.7, 1.8); plugins beta closed in 2024, custom GPTs scheduled to retire on 2026-12-11 in favour of the new plugin system (1.9).
+- Generator: fenced code blocks, Markdown tables, prompts without a list marker, unlabelled AI replies, forced labels/list items, `order` in frontmatter. Styles for code blocks (always LTR; Hebrew string tokens isolated) and data tables.
+### Tested
+- `npm run build`: locale parity, publication guard, Pagefind 189 pages. Parts 2 and 10 regenerated with the extended generator: no changes. Browser: 33 new pages (3 locales) with all 34 image files served; HE pages at 375 px without horizontal overflow; HE JSON/CSV/Python code reads left to right; RU S03 lists 1.10 after 2.12. Book mentioned only in the footer (other hit: "bookcase").
+
 ## 2026-12-07 — Part 10 complete (modules 10.11–10.20)
 ### Added
 - Modules 10.11 Light, 10.12 Composition, 10.13 Colour schemes, 10.14 Camera, 10.15 Style Tuner, 10.16 Text on illustrations, 10.17 Social-media design, 10.18 Logos and brand identity, 10.19 Mascots, 10.20 Ad creatives and banners, in EN/HE/RU (draft; EN/HE translated from RU). Heroes fig-116–fig-123 with alt text in three languages.

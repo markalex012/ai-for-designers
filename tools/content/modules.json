@@ -791,5 +791,346 @@
    "en": "Goal and audience, key elements, style, copy and call to action, A/B tests: how to make ad banners with AI.",
    "he": "מטרה וקהל, אלמנטים מרכזיים, סגנון, טקסט וקריאה לפעולה, בדיקות A/B: איך ליצור באנרים לפרסום בעזרת בינה מלאכותית."
   }
+ },
+ {
+  "id": "1.1",
+  "slug": "uploading-materials",
+  "start": 42,
+  "end": 60,
+  "hero": "fig-004",
+  "title": {
+   "ru": "Загрузка собственных материалов в ChatGPT",
+   "en": "Uploading your own materials to ChatGPT",
+   "he": "העלאת חומרים משלכם ל-ChatGPT"
+  },
+  "description": {
+   "ru": "Как свои документы, фото и описания делают ответы ChatGPT точнее.",
+   "en": "How your own documents, photos and notes make ChatGPT's answers more precise.",
+   "he": "איך מסמכים, תמונות ותיאורים משלכם הופכים את התשובות של ChatGPT למדויקות יותר."
+  },
+  "inserts": [
+   {
+    "after": 50,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://help.openai.com/en/articles/8555545-file-uploads-faq",
+    "text": {
+     "ru": "Сегодня API для этого не нужен: документы, таблицы, презентации и изображения можно прикрепить прямо в чате ChatGPT кнопкой «+», в том числе на бесплатном тарифе. Для долгой работы над проектом удобны Projects: они хранят связанные чаты, файлы и инструкции вместе ([справка OpenAI о Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)).",
+     "en": "Today you do not need the API for this: documents, spreadsheets, presentations and images can be attached directly in a ChatGPT chat with the “+” button, including on the free plan. For longer projects, Projects are handy: they keep related chats, files and instructions together ([OpenAI help on Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)).",
+     "he": "כיום אין צורך ב-API לשם כך: אפשר לצרף מסמכים, גיליונות, מצגות ותמונות ישירות בצ'אט של ChatGPT בכפתור „+”, גם בתוכנית החינמית. לעבודה ארוכה על פרויקט נוח להשתמש ב-Projects: הם שומרים יחד צ'אטים, קבצים והוראות קשורים ([עזרה של OpenAI על Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt))."
+    }
+   }
+  ],
+  "section": "ai-fundamentals"
+ },
+ {
+  "id": "1.2",
+  "slug": "chatgpt-api",
+  "start": 61,
+  "end": 92,
+  "title": {
+   "ru": "Работа с API ChatGPT",
+   "en": "Working with the ChatGPT API",
+   "he": "עבודה עם ה-API של ChatGPT"
+  },
+  "description": {
+   "ru": "Как встроить ChatGPT в свой сайт или приложение: шаги и примеры.",
+   "en": "How to build ChatGPT into your own site or app: steps and examples.",
+   "he": "איך לשלב את ChatGPT באתר או באפליקציה שלכם: שלבים ודוגמאות."
+  },
+  "listItems": [
+   71
+  ],
+  "code": [
+   {
+    "start": 72,
+    "end": 81,
+    "lang": "python",
+    "indent": {
+     "75": 4,
+     "76": 4,
+     "77": 8,
+     "78": 8,
+     "79": 4
+    }
+   }
+  ],
+  "inserts": [
+   {
+    "after": 83,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://github.com/openai/openai-python",
+    "text": {
+     "ru": "Пример кода выше написан для старой версии библиотеки `openai`: вызов `openai.ChatCompletion.create` и модель gpt-3.5-turbo устарели. В актуальной Python-библиотеке создают клиент `client = OpenAI()` и отправляют запрос методом `client.responses.create()`, передавая в него модель, инструкции и текст запроса, а текст ответа берут из `response.output_text`. Название модели смотрите в текущей документации OpenAI. И главное: не вписывайте API-ключ в код. Храните его в переменной окружения `OPENAI_API_KEY` и никогда не размещайте в коде сайта или мобильного приложения, где его могут увидеть пользователи.",
+     "en": "The code above was written for an old version of the `openai` library: the `openai.ChatCompletion.create` call and the gpt-3.5-turbo model are outdated. With the current Python library you create a client with `client = OpenAI()`, send a request with `client.responses.create()`, passing it the model, the instructions and the input and read the answer from `response.output_text`. Check OpenAI's current documentation for the model name. Most importantly, do not write the API key into your code. Keep it in the `OPENAI_API_KEY` environment variable and never put it in website or mobile-app code, where users could see it.",
+     "he": "קוד הדוגמה למעלה נכתב לגרסה ישנה של הספרייה `openai`: הקריאה `openai.ChatCompletion.create` והמודל gpt-3.5-turbo מיושנים. בספריית ה-Python העדכנית יוצרים לקוח עם `client = OpenAI()`, שולחים בקשה בעזרת `client.responses.create()`, שאליה מעבירים את המודל, ההוראות ואת הקלט וקוראים את התשובה מתוך `response.output_text`. את שם המודל בדקו בתיעוד העדכני של OpenAI. והכי חשוב: אל תכתבו את מפתח ה-API בתוך הקוד. שמרו אותו במשתנה הסביבה `OPENAI_API_KEY` ולעולם אל תשימו אותו בקוד של אתר או של אפליקציה, שם המשתמשים יכולים לראות אותו."
+    }
+   }
+  ],
+  "section": "ai-fundamentals"
+ },
+ {
+  "id": "1.3",
+  "slug": "illustrations-in-chatgpt",
+  "start": 93,
+  "end": 134,
+  "title": {
+   "ru": "Создание иллюстраций в ChatGPT",
+   "en": "Creating illustrations with ChatGPT",
+   "he": "יצירת איורים ב-ChatGPT"
+  },
+  "description": {
+   "ru": "От описания идеи к картинке: пять промптов для интерьера и сада.",
+   "en": "From an idea to a picture: five prompts for interiors and gardens.",
+   "he": "מרעיון לתמונה: חמישה פרומפטים לעיצוב פנים ולגינות."
+  },
+  "replies": [
+   126
+  ],
+  "inserts": [
+   {
+    "after": 103,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://openai.com/index/gpt-4o-image-generation-system-card-addendum/",
+    "text": {
+     "ru": "С марта 2025 года ChatGPT создаёт изображения сам, прямо в чате: генерация изображений встроена в модель GPT-4o, и отдельный инструмент вроде DALL·E больше не нужен. Подход этой главы по-прежнему полезен: чем подробнее описание, тем лучше результат.",
+     "en": "Since March 2025 ChatGPT creates images itself, right in the chat: image generation is built into the GPT-4o model, so a separate tool such as DALL·E is no longer needed. The approach of this chapter still helps: the more detailed the description, the better the result.",
+     "he": "מאז מרץ 2025 ChatGPT יוצר תמונות בעצמו, ישירות בצ'אט: יצירת התמונות משולבת במודל GPT-4o, ואין עוד צורך בכלי נפרד כמו DALL·E. הגישה של הפרק עדיין מועילה: ככל שהתיאור מפורט יותר, התוצאה טובה יותר."
+    }
+   }
+  ],
+  "section": "ai-fundamentals"
+ },
+ {
+  "id": "1.4",
+  "slug": "image-upload",
+  "start": 135,
+  "end": 177,
+  "hero": "fig-013",
+  "title": {
+   "ru": "Загрузка и обработка иллюстраций",
+   "en": "Uploading and processing images",
+   "he": "העלאה ועיבוד של תמונות"
+  },
+  "description": {
+   "ru": "Как загрузить фото комнаты или план сада и получить рекомендации.",
+   "en": "Upload a room photo or a garden plan and get recommendations.",
+   "he": "העלו צילום של חדר או תוכנית גינה וקבלו המלצות."
+  },
+  "headings": [
+   164
+  ],
+  "labels": [
+   165,
+   167,
+   169,
+   171,
+   173
+  ],
+  "inserts": [
+   {
+    "after": 144,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://help.openai.com/en/articles/8555545-file-uploads-faq",
+    "text": {
+     "ru": "Сейчас изображения прикрепляют прямо в чате кнопкой «+»; API или сторонние сервисы для этого не нужны. ChatGPT анализирует загруженную картинку, а с 2025 года может и создать по ней новое изображение.",
+     "en": "Today you attach images directly in the chat with the “+” button; no API or third-party service is needed. ChatGPT analyses the uploaded picture and, since 2025, can also create a new image based on it.",
+     "he": "כיום מצרפים תמונות ישירות בצ'אט בכפתור „+”; אין צורך ב-API או בשירות חיצוני. ChatGPT מנתח את התמונה שהועלתה, ומאז 2025 הוא יכול גם ליצור על בסיסה תמונה חדשה."
+    }
+   }
+  ],
+  "section": "ai-fundamentals"
+ },
+ {
+  "id": "1.5",
+  "slug": "charts-and-graphs",
+  "start": 178,
+  "end": 249,
+  "hero": "fig-018",
+  "title": {
+   "ru": "Диаграммы и графики",
+   "en": "Charts and graphs",
+   "he": "תרשימים וגרפים"
+  },
+  "description": {
+   "ru": "Как передать данные ChatGPT и получить наглядную визуализацию.",
+   "en": "How to give ChatGPT your data and get a clear visualisation.",
+   "he": "איך להעביר נתונים ל-ChatGPT ולקבל המחשה ברורה."
+  },
+  "code": [
+   {
+    "start": 224,
+    "end": 227,
+    "lang": "json",
+    "indent": {
+     "225": 2,
+     "226": 2
+    }
+   },
+   {
+    "start": 229,
+    "end": 234,
+    "lang": "csv"
+   }
+  ],
+  "inserts": [
+   {
+    "after": 187,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
+    "text": {
+     "ru": "Сейчас это уже не так: функция анализа данных в ChatGPT сама строит столбчатые, линейные, круговые и точечные диаграммы по загруженному файлу или по данным из запроса, выполняя код на Python. Графики ниже в этой главе получены именно так. Описание для Excel или Google Sheets пригодится, когда график нужно сделать в своём документе.",
+     "en": "This is no longer the case: ChatGPT's data analysis feature builds bar, line, pie and scatter charts itself from an uploaded file or from data in the prompt, by running Python code. The charts further down in this chapter were made exactly this way. A description for Excel or Google Sheets is still useful when the chart has to live in your own document.",
+     "he": "זה כבר לא כך: יכולת ניתוח הנתונים של ChatGPT בונה בעצמה תרשימי עמודות, קו, עוגה ופיזור מתוך קובץ שהועלה או מנתונים שבבקשה, על ידי הרצת קוד Python. הגרפים בהמשך הפרק נוצרו בדיוק כך. תיאור ל-Excel או ל-Google Sheets עדיין שימושי כשהגרף צריך להיות במסמך שלכם."
+    }
+   }
+  ],
+  "section": "ai-fundamentals"
+ },
+ {
+  "id": "1.6",
+  "slug": "monitoring-online",
+  "start": 250,
+  "end": 280,
+  "title": {
+   "ru": "Мониторинг онлайн-ресурсов",
+   "en": "Monitoring online resources",
+   "he": "מעקב אחר משאבים מקוונים"
+  },
+  "description": {
+   "ru": "Следить за трендами, ценами и новостями отрасли с помощью ChatGPT.",
+   "en": "Track trends, prices and industry news with ChatGPT's help.",
+   "he": "מעקב אחר טרנדים, מחירים וחדשות בתחום בעזרת ChatGPT."
+  },
+  "inserts": [
+   {
+    "after": 265,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://help.openai.com/en/articles/9237897-chatgpt-search",
+    "text": {
+     "ru": "ChatGPT не ведёт постоянного фонового мониторинга сайтов. В нём есть поиск в интернете (ChatGPT search), который находит свежие материалы по запросу и даёт ссылки на источники, а в части тарифов — запланированные задачи ([Tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)), которые выполняют запрос по расписанию и присылают результат. Для непрерывного отслеживания конкретных сайтов надёжнее RSS-ридер или Google Alerts, а ChatGPT удобен для анализа и резюме собранного.",
+     "en": "ChatGPT does not run continuous background monitoring of websites. It has web search (ChatGPT search), which finds fresh material on request and links to the sources, and on some plans scheduled tasks ([Tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)), which run a prompt on a schedule and send you the result. To follow specific sites continuously, an RSS reader or Google Alerts is more reliable; ChatGPT is handy for analysing and summarising what you collect.",
+     "he": "ChatGPT לא מבצע מעקב רציף ברקע אחרי אתרים. יש בו חיפוש ברשת (ChatGPT search), שמוצא חומרים עדכניים לפי בקשה ומקשר למקורות, ובחלק מהתוכניות גם משימות מתוזמנות ([Tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)), שמריצות בקשה לפי לוח זמנים ושולחות את התוצאה. למעקב רציף אחרי אתרים מסוימים עדיף קורא RSS או Google Alerts, ו-ChatGPT נוח לניתוח ולסיכום של מה שנאסף."
+    }
+   }
+  ],
+  "section": "ai-fundamentals"
+ },
+ {
+  "id": "1.7",
+  "slug": "custom-preferences",
+  "start": 281,
+  "end": 323,
+  "hero": "fig-019",
+  "title": {
+   "ru": "Настройка ChatGPT под себя",
+   "en": "Customising ChatGPT",
+   "he": "התאמה אישית של ChatGPT"
+  },
+  "description": {
+   "ru": "Стиль общения, ключевые слова и шаблоны под ваши проекты.",
+   "en": "Tone, key terms and templates tuned to your projects.",
+   "he": "סגנון, מונחי מפתח ותבניות שמותאמים לפרויקטים שלכם."
+  },
+  "inserts": [
+   {
+    "after": 320,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://help.openai.com/en/articles/8590148-memory-faq",
+    "text": {
+     "ru": "Для такой настройки в ChatGPT есть отдельные функции: пользовательские инструкции (Custom instructions) — постоянные указания о стиле и контексте; память (Memory), в которую ChatGPT сохраняет сведения о вас и может опираться на прошлые чаты; и Projects с собственными инструкциями. Последний промпт ChatGPT сам каждую неделю выполнять не будет: такую проверку нужно запускать вручную или через запланированные задачи, если они доступны в вашем тарифе.",
+     "en": "ChatGPT has dedicated features for this kind of setup: custom instructions, which are standing directions about style and context; Memory, where ChatGPT saves details about you and can draw on past chats; and Projects with their own instructions. ChatGPT will not run the last prompt by itself every week: you have to start such a review yourself or use scheduled tasks, if your plan has them.",
+     "he": "ל-ChatGPT יש יכולות ייעודיות להתאמה כזו: הוראות מותאמות אישית (Custom instructions) — הנחיות קבועות לגבי סגנון והקשר; זיכרון (Memory), שבו ChatGPT שומר פרטים עליכם ויכול להסתמך על צ'אטים קודמים; ו-Projects עם הוראות משלהם. את הפרומפט האחרון ChatGPT לא יריץ בעצמו כל שבוע: בדיקה כזו צריך להפעיל ידנית או בעזרת משימות מתוזמנות, אם הן זמינות בתוכנית שלכם."
+    }
+   }
+  ],
+  "section": "ai-fundamentals"
+ },
+ {
+  "id": "1.8",
+  "slug": "dialogues",
+  "start": 324,
+  "end": 366,
+  "hero": "fig-020",
+  "title": {
+   "ru": "Работа с диалогами в ChatGPT",
+   "en": "Working with conversations in ChatGPT",
+   "he": "ניהול שיחות ב-ChatGPT"
+  },
+  "description": {
+   "ru": "Как строить последовательный диалог и получать точные ответы.",
+   "en": "How to build a consistent conversation and get precise answers.",
+   "he": "איך לבנות שיחה עקבית ולקבל תשובות מדויקות."
+  },
+  "inserts": [
+   {
+    "after": 337,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://help.openai.com/en/articles/8590148-memory-faq",
+    "text": {
+     "ru": "Ограничение «контекст только в пределах одной сессии» уже не абсолютное: при включённой памяти (Memory) ChatGPT сохраняет сведения о вас и может учитывать прошлые чаты. Памятью можно управлять и отключать её в настройках.",
+     "en": "The “context only within one session” limit is no longer absolute: with Memory turned on, ChatGPT saves details about you and can take past chats into account. You can manage Memory or turn it off in the settings.",
+     "he": "המגבלה „הקשר רק בתוך שיחה אחת” כבר אינה מוחלטת: כשהזיכרון (Memory) מופעל, ChatGPT שומר פרטים עליכם ויכול להתחשב בצ'אטים קודמים. אפשר לנהל את הזיכרון או לכבות אותו בהגדרות."
+    }
+   }
+  ],
+  "section": "ai-fundamentals"
+ },
+ {
+  "id": "1.9",
+  "slug": "external-plugins",
+  "start": 367,
+  "end": 404,
+  "hero": "fig-021",
+  "title": {
+   "ru": "Работа с внешними плагинами",
+   "en": "Working with external plugins",
+   "he": "עבודה עם תוספים חיצוניים"
+  },
+  "description": {
+   "ru": "Как подключать ChatGPT к таблицам, мессенджерам и трекерам задач.",
+   "en": "Connecting ChatGPT to spreadsheets, messengers and task trackers.",
+   "he": "חיבור ChatGPT לגיליונות, לאפליקציות מסרים ולמנהלי משימות."
+  },
+  "inserts": [
+   {
+    "after": 368,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+    "text": {
+     "ru": "Бета-версия плагинов ChatGPT, о которой идёт речь в этой главе, закрыта в 2024 году ([объявление OpenAI](https://community.openai.com/t/plugin-store-and-new-chats-with-plugins-closed-march-19-2024/689877)); на смену ей пришли GPTs. Теперь OpenAI выводит из работы и пользовательские GPTs: плановая дата — 11 декабря 2026 года, для части корпоративных пространств позже. Их переносят в новую систему плагинов, которая объединяет инструкции, справочные файлы и подключённые приложения. Сама идея главы — подключать ChatGPT к Google Sheets, Slack или Trello — актуальна, но конкретные шаги смотрите в текущей справке OpenAI.",
+     "en": "The ChatGPT plugins beta described in this chapter was closed in 2024 ([OpenAI announcement](https://community.openai.com/t/plugin-store-and-new-chats-with-plugins-closed-march-19-2024/689877)) and replaced by GPTs. OpenAI is now retiring custom GPTs as well: the scheduled date is 11 December 2026, later for some enterprise workspaces. They move to a new plugin system that brings together instructions, reference files and connected apps. The chapter's core idea — connecting ChatGPT to Google Sheets, Slack or Trello — still holds, but check OpenAI's current help for the exact steps.",
+     "he": "גרסת הבטא של התוספים ל-ChatGPT שהפרק מתאר נסגרה ב-2024 ([הודעת OpenAI](https://community.openai.com/t/plugin-store-and-new-chats-with-plugins-closed-march-19-2024/689877)), ו-GPTs באו במקומה. כעת OpenAI מוציאה משימוש גם את ה-GPTs המותאמים אישית: התאריך המתוכנן הוא 11 בדצמבר 2026, ובחלק מסביבות הארגונים מאוחר יותר. הם עוברים למערכת תוספים חדשה שמאגדת הוראות, קבצי עיון ואפליקציות מחוברות. הרעיון המרכזי של הפרק — לחבר את ChatGPT ל-Google Sheets, ל-Slack או ל-Trello — עדיין תקף, אבל את השלבים המדויקים בדקו בעזרה העדכנית של OpenAI."
+    }
+   }
+  ],
+  "section": "ai-fundamentals"
+ },
+ {
+  "id": "1.10",
+  "slug": "prompt-generators",
+  "section": "prompt-engineering",
+  "order": 100,
+  "start": 405,
+  "end": 447,
+  "hero": "fig-022",
+  "title": {
+   "ru": "Генераторы промптов",
+   "en": "Prompt generators",
+   "he": "מחוללי פרומפטים"
+  },
+  "description": {
+   "ru": "Шаблоны и генераторы, которые создают запросы за вас.",
+   "en": "Templates and generators that write requests for you.",
+   "he": "תבניות ומחוללים שכותבים בשבילכם את הבקשות."
+  }
  }
 ]

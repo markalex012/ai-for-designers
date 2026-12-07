@@ -1,0 +1,105 @@
+---
+id: "1.9"
+section: ai-fundamentals
+title: "Working with external plugins"
+description: "Connecting ChatGPT to spreadsheets, messengers and task trackers."
+sourceLines: L367-L404
+origin: book
+hero: fig-021
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L368">
+
+In the previous chapters we looked at how to use ChatGPT effectively for a range of tasks, from creating content to visualising data. Now it's time to talk about extending ChatGPT's functionality with external plugins. Connecting plugins opens up new possibilities, letting you integrate ChatGPT with various tools and services, boost productivity and automate many processes.
+
+</Block>
+
+<Block origin="new" lines="after L368">
+
+<UpdateNote checked="2026-12-07" source="https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq">
+
+The ChatGPT plugins beta described in this chapter was closed in 2024 ([OpenAI announcement](https://community.openai.com/t/plugin-store-and-new-chats-with-plugins-closed-march-19-2024/689877)) and replaced by GPTs. OpenAI is now retiring custom GPTs as well: the scheduled date is 11 December 2026, later for some enterprise workspaces. They move to a new plugin system that brings together instructions, reference files and connected apps. The chapter's core idea — connecting ChatGPT to Google Sheets, Slack or Trello — still holds, but check OpenAI's current help for the exact steps.
+
+</UpdateNote>
+
+</Block>
+
+## Why do you need external plugins?
+
+<Block origin="book" lines="L370-L374">
+
+External plugins are a kind of "add-on" that lets you use extra functions and capabilities not built into the standard version of ChatGPT. With them you can:
+
+- **Automate tasks:** Plugins can perform certain tasks automatically, such as sending emails, updating data in a CRM or launching processes in other systems.
+- **Integrate different services:** You can link ChatGPT with other tools such as Google Sheets, Slack, Trello and many more to improve your workflows.
+- **Extend data analysis:** By connecting data plugins, you can use ChatGPT to analyse large volumes of information and create complex reports and visualisations.
+- **Create more complex, personalised scenarios:** Plugins let you build complex chains of actions that can include several stages and interactions with different systems.
+
+</Block>
+
+## The main types of plugins and what they do
+
+<Block origin="book" lines="L376-L380">
+
+- **Data plugins:** These plugins help process, analyse and visualise data. For example, they let you connect ChatGPT to a database, integrate it with Google Sheets to update tables automatically, or create charts and graphs.
+- **Plugins for integrating with other applications:** With these plugins you can integrate ChatGPT with popular project management tools such as Trello, Asana or Slack. This lets you update tasks, send notifications and receive reports automatically.
+- **Content plugins:** These plugins can help create and edit content, for example by automatically translating text, checking grammar or generating images.
+- **Process automation plugins:** These plugins let you automate repetitive tasks such as sending emails, creating reports or processing requests. This saves a lot of time and reduces the risk of errors.
+- **Security and privacy plugins:** If you work with sensitive data, security plugins help protect your data and keep it confidential.
+
+</Block>
+
+## How do you connect and use plugins in ChatGPT?
+
+<Block origin="book" lines="L382-L387">
+
+Connecting plugins to ChatGPT takes a few steps:
+
+- **Choosing a plugin:** Decide which plugin you need for a specific task. For example, if you want to integrate ChatGPT with Google Sheets, choose the corresponding plugin.
+- **Installing the plugin:** Install the plugin following the developer's instructions. This may involve downloading a file, connecting through an API or using a dedicated plugin store, if one is available.
+- **Configuring the plugin:** After installing the plugin you will need to configure its settings. For example, if it is a Trello integration plugin, you will need to grant access to your account and choose which data will be passed.
+- **Using the plugin:** Once the plugin is configured, you can use its functions in conversations with ChatGPT. For example, you can give a command to update a table in Google Sheets or send a notification to Slack.
+- **Monitoring and updating:** It is important to keep an eye on how plugins work and update them regularly to keep them current and secure.
+
+</Block>
+
+## A real-life example: integrating with Google Sheets
+
+<Block origin="book" lines="L389">
+
+Say you work with spreadsheets and want to automate data updates. You can connect a Google Sheets plugin to ChatGPT and set it up so that data is updated automatically on request. For example, you can give the command: "Update the data in the sales table for the current month" — and the plugin will do it without you having to enter the data by hand.
+
+</Block>
+
+## A practical example: managing projects with Trello
+
+<Block origin="book" lines="L391">
+
+Imagine you manage projects and use Trello to track tasks. By connecting a Trello plugin to ChatGPT, you can automatically create new tasks, update the status of existing ones or send notifications to the team. For example, the team might receive the message: "The task 'Layout design' is complete. Move it to 'Done'".
+
+</Block>
+
+## Example prompts for working with plugins
+
+<Block origin="book" lines="L394-L403">
+
+<Prompt label="Integrating with Google Sheets">Add last quarter's sales data to the 'Sales report' table in Google Sheets.</Prompt>
+
+<Prompt label="Working with Trello">Create a new task in Trello called 'Prepare a presentation for the client' and set the deadline to Friday.</Prompt>
+
+<Prompt label="Sending notifications to Slack">Send a message to the #general channel in Slack saying the team has successfully completed the first stage of the project.</Prompt>
+
+<Prompt label="Data analysis">Use the connected plugin to analyse the data and create a graph of monthly sales changes over the past year.</Prompt>
+
+<Prompt label="Process automation">Schedule an automatic weekly report on completed tasks to be sent to the team's email.</Prompt>
+
+Working with external plugins greatly extends what ChatGPT can do, letting you automate tasks, integrate different services and improve workflows. Connecting and using plugins opens new horizons for productive work and makes working with ChatGPT even more powerful and effective. Experiment with plugins to find the ones that suit your needs best, and enjoy the benefits of automation in your work.
+
+</Block>

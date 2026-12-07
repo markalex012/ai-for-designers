@@ -312,3 +312,14 @@ ol > li > .prompt { margin-block: var(--space-3); }
 
 /* Inline code (Midjourney flags such as --q 2) always reads left to right, also inside RTL text. */
 :dir(rtl) :not(pre) > code { direction: ltr; unicode-bidi: isolate; }
+
+/* Code blocks (API examples, JSON, CSV) always read left to right; Hebrew strings inside stay readable. */
+.block pre, pre.astro-code { direction: ltr; text-align: left; margin-block: var(--space-4); padding: var(--space-4); border-radius: var(--radius); font-family: var(--font-mono); font-size: var(--text-sm); overflow-x: auto; }
+
+/* Data tables from the source text */
+.block table { border-collapse: collapse; margin-block: var(--space-4); font-size: var(--text-sm); background: var(--surface); }
+.block th, .block td { padding: var(--space-2) var(--space-4); border: 1px solid var(--rule); text-align: start; }
+.block th { background: var(--t-bg); font-weight: 600; }
+.block td:last-child, .block th:last-child { font-variant-numeric: tabular-nums; }
+/* Hebrew strings inside code: each token takes its own direction, so line order stays left to right. */
+:dir(rtl) pre code .line > span { unicode-bidi: plaintext; }

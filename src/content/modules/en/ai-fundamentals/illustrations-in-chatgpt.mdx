@@ -1,0 +1,119 @@
+---
+id: "1.3"
+section: ai-fundamentals
+title: "Creating illustrations with ChatGPT"
+description: "From an idea to a picture: five prompts for interiors and gardens."
+sourceLines: L93-L134
+origin: book
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+import Figure from '../../../../components/Figure.astro';
+
+<Block origin="book" lines="L94">
+
+So, we have already learned to upload our own materials to ChatGPT and to integrate it through the API. Now it's time for a more creative part of the work — creating illustrations with ChatGPT. Yes, you heard that right! This AI can be not only a helper with text but a real artist, able to create visual content for your projects.
+
+</Block>
+
+## Why create illustrations with ChatGPT?
+
+<Block origin="book" lines="L96-L97">
+
+Illustrations are not just pictures. They help tell a story, visualise an idea and give your project a special charm. Creating illustrations with ChatGPT is an ideal solution for anyone who wants to get visual content quickly and at good quality that matches the style and theme of the project.
+
+Imagine you are working on an interior design project and need a visualisation of the future room. Of course, you could turn to a designer or use ready-made tools. But what if you need something unique and fast? This is where ChatGPT steps in: it can suggest ideas for illustrations based on your descriptions and preferences.
+
+</Block>
+
+## How does ChatGPT create illustrations?
+
+<Block origin="book" lines="L99-L103">
+
+In fact, ChatGPT does not create images directly; it helps you generate a description that can then be used in illustration tools such as DALL·E or other image generators. Here is how it works:
+
+- Define the concept. Before you start creating an illustration, decide what exactly you want to visualise. Say you want an image of a cosy modern living room with boho elements.
+- Describe your idea in ChatGPT. Type a detailed description of how you see your living room. For example: "Imagine a cosy living room with large windows that let natural light pour in. In the middle of the room stands a soft sofa in neutral tones, and on the wall hangs a collection of abstract modern paintings. Add a couple of wicker armchairs and a rug with an ethnic pattern to bring in boho elements."
+- Get a text description of the illustration. ChatGPT will offer several description options that you can use as the basis for the illustration. This description can then be turned into an image with an image generation tool.
+- Use an image generator. Feed the description into an image generator such as DALL·E and get a finished illustration you can use in your project.
+
+</Block>
+
+<Block origin="new" lines="after L103">
+
+<UpdateNote checked="2026-12-07" source="https://openai.com/index/gpt-4o-image-generation-system-card-addendum/">
+
+Since March 2025 ChatGPT creates images itself, right in the chat: image generation is built into the GPT-4o model, so a separate tool such as DALL·E is no longer needed. The approach of this chapter still helps: the more detailed the description, the better the result.
+
+</UpdateNote>
+
+</Block>
+
+## A real-life example: visualising a bedroom
+
+<Block origin="book" lines="L105-L106">
+
+Say you are an interior designer working on a bedroom in Scandinavian minimalist style. You want a visualisation to show the client what the end result will look like. You describe it to ChatGPT: "A bright bedroom with white walls and a wooden floor. In the middle of the room is a bed with white linen and a grey throw. Next to the bed stands a small wooden side table with a minimalist lamp. A large window lets daylight pour in and light up the room."
+
+ChatGPT generates a detailed description that can be used to create a visualisation in an image generation tool. A few minutes later you have a finished illustration that meets your requirements.
+
+</Block>
+
+## A practical example: landscape design
+
+<Block origin="book" lines="L108-L109">
+
+Now imagine you are working on a landscape design project for a garden. The client wants to see a low-maintenance garden with plants that flower all year round. You describe it to ChatGPT: "A green garden with natural stone paths lined with lavender and rosemary bushes. In the centre of the garden is a small pond with water lilies, surrounded by reeds and ornamental grasses. Along the paths grow perennials that flower in different seasons."
+
+ChatGPT will give you a text description you can use to create a visualisation. You pass this description to an image generator and get an illustration that lets the client picture what the garden will look like.
+
+</Block>
+
+## Integrating illustrations into projects
+
+<Block origin="book" lines="L111-L134">
+
+Creating illustrations with ChatGPT and image generators is a powerful tool for interior and landscape designers. You can easily create visual concepts for your clients, speeding up decisions and improving communication with them. Moreover, these illustrations can be used not only in presentations but also in social media posts, on your website or in your portfolio.
+
+Illustrations play a key role in visualising ideas and creating impressive projects. With ChatGPT you can quickly and easily generate descriptions for unique images that meet your requirements. This tool lets you create beautiful, accurate visualisations that help you get your idea across to clients and bring the project to life. So don't be afraid to experiment and create — with ChatGPT the limits of your imagination expand to infinity!
+
+Here are 5 example prompts for generating illustrations on interior and landscape design, with a variety of attributes and styles:
+
+<Prompt label="A modern loft-style living room">Create an image of a spacious loft-style living room. Large panoramic windows overlooking the city, brick walls, a high ceiling with exposed beams. In the centre of the room is a dark leather sofa, and an abstract painting hangs on the wall. A dark wood floor, and in the corner a tall bookcase made of metal and wood.</Prompt>
+
+<Figure id="fig-005" caption />
+
+<Prompt label="A minimalist Japanese-style bedroom">Generate an illustration of a Japanese-style bedroom. A low bed on a wooden platform, walls finished in neutral tones. Tatami on the floor; next to the bed, shoji doors open onto a small garden with stones and bamboo. Minimal furniture in the room: only small wooden side tables and potted plants.</Prompt>
+
+<Figure id="fig-006" caption />
+
+<Figure id="fig-007" caption />
+
+<Prompt label="A Mediterranean garden with a pool">Create an image of a Mediterranean-style garden. The centrepiece of the garden is a pool with blue water, surrounded by mosaic. Around the pool stand clay pots with olive trees and lavender. The garden is decorated with terracotta statues, and patterned rugs are scattered along the natural stone paths.</Prompt>
+
+<Figure id="fig-008" caption />
+
+<Prompt>Repeat the last task once more, only without the "kitsch".</Prompt>
+
+<Figure id="fig-009" caption />
+
+<p class="ai-reply">The Mediterranean-style garden image without the excess is ready! If you need to change something or create another image, let me know.</p>
+
+<Prompt label="A country-style kitchen with an emphasis on rustic elements">Generate an image of a country-style kitchen. Light-coloured wooden cabinets, a massive wooden table in the centre of the room with a vase of flowers on it. Open shelves with ceramic dishes on the walls, copper pans hanging up. The floor is laid with patterned tiles, and through the window you can see a green garden with flowering shrubs.</Prompt>
+
+<Figure id="fig-010" caption />
+
+<Prompt>do the same, but more realistic — a photograph.</Prompt>
+
+<Figure id="fig-011" caption />
+
+<Prompt label="Landscape design for a country house with a vegetable garden and a seating area">Create an illustration of the landscape design around a country house. In the foreground is a small vegetable garden with beds of vegetables and herbs. Next to it is a seating area with a wooden gazebo, surrounded by flowering shrubs and trees. In a corner of the garden is a small pond with lilies and reeds, and mint and rosemary grow along the paths.</Prompt>
+
+<Figure id="fig-012" caption />
+
+</Block>

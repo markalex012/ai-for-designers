@@ -1,0 +1,111 @@
+---
+id: "1.2"
+section: ai-fundamentals
+title: "Working with the ChatGPT API"
+description: "How to build ChatGPT into your own site or app: steps and examples."
+sourceLines: L61-L92
+origin: book
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L62">
+
+So, you have already mastered uploading your own materials to ChatGPT and are ready to move on. It's time to step up a level and learn how to integrate ChatGPT into your own apps and projects through the API. This chapter is about turning your project into a truly "smart" system that can understand, respond and even anticipate your clients' wishes. And, of course, there will be plenty of interesting examples!
+
+</Block>
+
+## What is an API and why do you need it?
+
+<Block origin="book" lines="L64-L65">
+
+An API (Application Programming Interface) is a kind of magic bridge that connects your application to ChatGPT. Imagine you own a café and want to offer your customers a virtual assistant that helps them choose dishes to suit their tastes. The API is the tool that lets you build ChatGPT into your website or app and make it part of your business.
+
+The API lets you work with ChatGPT at a deep level and create automated solutions that improve the user experience. For example, you can set ChatGPT up to answer users' questions automatically, help with orders, suggest ways to improve an interior or even entertain them with jokes while they wait.
+
+</Block>
+
+## How do you start working with the ChatGPT API?
+
+<Block origin="book" lines="L67-L71">
+
+Getting started with the ChatGPT API is easier than it may seem. Here is a step-by-step plan:
+
+- Sign up on the OpenAI platform. This is the first step, and there is no way around it. You need to create an account and get access to the ChatGPT API.
+- Get an API key. This key is your personal identifier that you will use to access the API. It lets ChatGPT "recognise" you among other users.
+- Set up your development environment. You will need certain software, such as Python or Node.js, depending on the language you plan to work in. If that sounds scary, don't worry! For most tasks you can find ready-made libraries and examples that make the work much easier.
+- Write your first request. Example code in Python might look like this:
+
+</Block>
+
+<Block origin="book" lines="L72-L81">
+
+```python
+import openai
+openai.api_key = "your_API_key"
+response = openai.ChatCompletion.create(
+    model="gpt-3.5-turbo",
+    messages=[
+        {"role": "system", "content": "You are an experienced interior designer."},
+        {"role": "user", "content": "How should I best furnish a boho-style living room?"}
+    ]
+)
+print(response.choices[0].message['content'])
+```
+
+</Block>
+
+<Block origin="book" lines="L82-L83">
+
+- This code sends a request to ChatGPT that states the task and data, and in return you get suggestions and recommendations.
+- Integrate the API into your application. This is the final step, where you connect your code to the main system of your app so that ChatGPT starts working directly inside it.
+
+</Block>
+
+<Block origin="new" lines="after L83">
+
+<UpdateNote checked="2026-12-07" source="https://github.com/openai/openai-python">
+
+The code above was written for an old version of the `openai` library: the `openai.ChatCompletion.create` call and the gpt-3.5-turbo model are outdated. With the current Python library you create a client with `client = OpenAI()`, send a request with `client.responses.create()`, passing it the model, the instructions and the input and read the answer from `response.output_text`. Check OpenAI's current documentation for the model name. Most importantly, do not write the API key into your code. Keep it in the `OPENAI_API_KEY` environment variable and never put it in website or mobile-app code, where users could see it.
+
+</UpdateNote>
+
+</Block>
+
+## A real-life example: a smart interior consultant
+
+<Block origin="book" lines="L85">
+
+Imagine you have built a mobile app for interior design. Users upload photos of their rooms, and you want ChatGPT to suggest several design options based on the information they enter. With the API you can do this without picking recommendations by hand every time. Given the photo and the description, ChatGPT automatically suggests ideas, taking current trends and the client's preferences into account.
+
+</Block>
+
+## A practical example: kitchen design with ChatGPT
+
+<Block origin="book" lines="L87">
+
+Say you have a web app for designing kitchens. Your client fills in a form with the size of the kitchen, preferred materials, colour palette and budget. The ChatGPT API receives this data and generates several kitchen designs that meet the requirements. What's more, the AI can immediately suggest which brands or shops are best for buying the materials, based on the client's preferences and what is available in the region.
+
+</Block>
+
+## Landscape design: choosing plants and planning the garden
+
+<Block origin="book" lines="L89">
+
+Now imagine you are building a landscape design service. The client describes the kind of garden they want: for example, a low-maintenance garden that looks beautiful at any time of year. Using the API, you can integrate ChatGPT into your app so that it automatically suggests plants, taking the climate, the client's preferences and the available budget into account. This greatly speeds up project development and makes your services more accessible and personalised.
+
+</Block>
+
+## Integrating ChatGPT into your business
+
+<Block origin="book" lines="L91-L92">
+
+The ChatGPT API offers many opportunities for business. For example, you can use it to build chatbots that help clients with questions about your services, automate order processing or even create personalised marketing campaigns based on analysis of customer data. All of this can be done without diving deep into programming — basic skills and a willingness to experiment are enough.
+
+Working with the ChatGPT API opens up many possibilities for automation and a better user experience. Whether you work in interior or landscape design, integrating ChatGPT through the API lets you create unique, personalised solutions that meet your clients' requirements. Most importantly, it makes your work not only easier but much more interesting. Don't be afraid to experiment, and your business will gain completely new opportunities for growth and development!
+
+</Block>

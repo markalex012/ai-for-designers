@@ -35,7 +35,7 @@ def bul(s): return s[2:] if s.startswith('- ') else s
 PROMPT = re.compile(r'^- (?:([^"]{1,70}?): )?["«](.*)["»](?:\s*\([^"]*\))?\.?$')
 BULLET_KEYS = ['Пример использования'] + cfg.get('bulletKeys', [])
 def is_prompt(n): return n in B and bool(PROMPT.match(B[n]))
-def is_label(n): return B[n].startswith('- ') and (B[n].endswith(':') or (': ' not in B[n] and len(B[n]) < 90 and not B[n].endswith(('.', '!', '?')))) and is_prompt(n + 1)
+def is_label(n): return n in cfg.get('labels', []) or B[n].startswith('- ') and (B[n].endswith(':') or (': ' not in B[n] and len(B[n]) < 90 and not B[n].endswith(('.', '!', '?')))) and is_prompt(n + 1)
 def is_heading(n):
     s = B[n]
     if n in cfg.get('headings', []): return True
@@ -56,7 +56,7 @@ def flush():
 def add(line, n, kind):
     global mode
     if block and block[-1] != '' and (kind == 'p' or kind != mode): block.append('')
-    block.append(line); blines.append(n); mode = kind if kind in ('ul', 'ol') else None
+    block.append(line); blines.append(n); mode = kind if kind in ('ul', 'ol', 'table') else None
 
 INS = {i['after']: i for i in cfg.get('inserts', [])}
 def insert(n):
@@ -71,6 +71,32 @@ for n in range(S + 1, E + 1):
     insert(n - 1)
     if n in skip: continue
     s = B[n]
+    code = next((c for c in cfg.get('code', []) if c['start'] <= n <= c['end']), None)
+    if code:
+        if n == code['start']:
+            flush(); mode = None
+            cl = []
+            for k in range(code['start'], code['end'] + 1):
+                t = re.sub(r'^\{Normal \(Web\)\} ', '', TR.get(k, B[k]))
+                cl.append(' ' * code.get('indent', {}).get(str(k), 0) + t)
+            out.append(f'<Block origin="book" lines="L{code["start"]}-L{code["end"]}">\n\n```{code["lang"]}\n' + '\n'.join(cl) + '\n```\n\n</Block>\n')
+        continue
+    if s.startswith('<<TABLE') or s.startswith('<<END TABLE'): continue
+    if s.startswith('| '):
+        cells = [c.strip() for c in txt(n).strip().strip('|').split('|')]
+        add('| ' + ' | '.join(esc(c) for c in cells) + ' |', n, 'table')
+        if not B.get(n - 1, '').startswith('| '): add('|' + '---|' * len(cells), n, 'table')
+        continue
+    if n in cfg.get('replies', []):
+        add(f'<p class="ai-reply">{esc(txt(n))}</p>', n, 'p'); continue
+    pm = re.match(r'^(Промпт|Промт|Prompt): ', s)
+    if pm:
+        r = txt(n).split(': ', 1)[1].strip()
+        q = r.rstrip('. ')
+        if len(q) > 1 and q[0] in '"«“' and q[-1] in '"»”': r = q[1:-1].strip()
+        attr = ' ltr' if loc == 'he' and not re.search('[֐-׿]', r) else ''
+        if label: attr = f' label="{label.replace(chr(34), "&quot;")}"' + attr; label = None
+        add(f'<Prompt{attr}>{esc(r)}</Prompt>', n, 'p'); continue
     if s.startswith('[IMAGE'):
         fid = re.search(r'fig-\d+', s).group(0)
         if fid == cfg.get('hero'): continue
@@ -85,8 +111,8 @@ for n in range(S + 1, E + 1):
         flush(); mode = None
         out.append('## ' + esc(txt(n).rstrip(':').strip()) + '\n'); continue
     if is_label(n):
-        lt = bul(txt(n)).rstrip(':').strip()
-        if PROMPT.match(B[n + 1]).group(1) in ('Промпт', 'Пример', None) and n + 1 not in cfg.get('subheads', []): label = lt
+        lt = bul(txt(n)).rstrip(':').strip().rstrip('.')
+        if PROMPT.match(B[n + 1]).group(1) in ('Промпт', 'Промт', 'Prompt', 'Пример', None) and n + 1 not in cfg.get('subheads', []): label = lt
         else: add(f'**{esc(lt)}**', n, 'p')
         continue
     if s.startswith('- Результат: '):
@@ -103,7 +129,7 @@ for n in range(S + 1, E + 1):
         if rukey.startswith('Ответ'):
             if label: add(f'**{esc(label)}**', n, 'p'); label = None
             add(f'<p class="ai-reply"><strong>{esc(key)}:</strong> {esc(body)}</p>', n, 'p'); continue
-        lab = label or (None if rukey == 'Промпт' else key)
+        lab = label or (None if rukey in ('Промпт', 'Промт', 'Prompt') else key)
         attr = f' label="{lab.replace(chr(34), "&quot;")}"' if lab else ''
         if loc == 'he' and not re.search('[֐-׿]', body): attr += ' ltr'
         add(f'<Prompt{attr}>{esc(body)}</Prompt>', n, 'p'); label = None
@@ -114,7 +140,8 @@ for n in range(S + 1, E + 1):
     if s.startswith('- '):
         t = bul(t)
         k, sep, r = t.partition(': ')
-        if sep and len(k) <= 70 and ':' not in k: add(f'- **{esc(k)}:** {esc(r)}', n, 'ul')
+        if n in cfg.get('listItems', []): add('- ' + esc(t), n, 'ul')
+        elif sep and len(k) <= 70 and ':' not in k: add(f'- **{esc(k)}:** {esc(r)}', n, 'ul')
         elif t.endswith(':'): add(f'**{esc(t.rstrip(":"))}**', n, 'p')
         elif ': ' not in B[n] and not B[n].endswith(('.', '!', '?')) and len(B[n]) < 90 and B.get(n + 1, '').startswith('- '): add(f'**{esc(t)}**', n, 'p')
         else: add('- ' + esc(t), n, 'ul')
@@ -133,6 +160,7 @@ fm = ['---', f'id: "{mid}"', 'section: prompt-engineering' if not cfg.get('secti
       f'description: {json.dumps(cfg["description"][loc], ensure_ascii=False)}',
       f'sourceLines: L{S}-L{E}', 'origin: book']
 if cfg.get('hero'): fm.append(f'hero: {cfg["hero"]}')
+if 'order' in cfg: fm.append(f'order: {cfg["order"]}')
 fm.append('status: draft')
 if loc != 'ru': fm += ['translation:', '  from: ru']
 fm += ['figures: []', '---']

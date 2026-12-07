@@ -2,6 +2,14 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-07 — Part 10 complete (modules 10.11–10.20)
+### Added
+- Modules 10.11 Light, 10.12 Composition, 10.13 Colour schemes, 10.14 Camera, 10.15 Style Tuner, 10.16 Text on illustrations, 10.17 Social-media design, 10.18 Logos and brand identity, 10.19 Mascots, 10.20 Ad creatives and banners, in EN/HE/RU (draft; EN/HE translated from RU). Heroes fig-116–fig-123 with alt text in three languages.
+- Update notes (checked 2026-12-07, with sources): Midjourney Style Tuner (`/tune`) and its codes are legacy; use Style Reference (`--sref`) and personalisation (10.15). US Copyright Office, January 2025: prompts alone do not make a person the author; a fully generated image gets no copyright protection there (10.18).
+- New blocks: camera vocabulary for interior and architectural shots (10.14); generators still make mistakes in lettering, especially non-Latin scripts and Hebrew, so add exact text in an editor (10.16).
+### Tested
+- `npm run build`: locale parity (32 modules × 3 locales), publication guard, Pagefind 159 pages. Browser: RU section lists 10.1…10.20 in order; HE 10.18 RTL with update note, pager and 0 broken images; RU 10.14 and HE 10.16 at 375 px without horizontal overflow. Book mentioned only in the footer.
+
 ## 2026-12-07 — Part 10, batch 1 (modules 10.1–10.10)
 ### Added
 - Section S04 "Image generation": intro (Book, L6498–L6504, hero fig-091; "this part of the book" → "this section") and modules 10.1 Interfaces, 10.2 Text to image, 10.3 Style prompts, 10.4 Remix, 10.5 Collages, 10.6 Upscale, 10.7 Post-processing, 10.8 Midjourney parameters, 10.9 Saving and reusing a style, 10.10 Illustrations from photos, in EN/HE/RU (draft; EN/HE translated from RU). Figures fig-091–fig-115 with alt text in three languages; fig-099–fig-110 shown inline in 10.8.

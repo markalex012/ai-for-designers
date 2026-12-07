@@ -567,5 +567,229 @@
     }
    }
   ]
+ },
+ {
+  "id": "10.11",
+  "slug": "lighting",
+  "section": "image-generation",
+  "start": 6984,
+  "end": 7043,
+  "title": {
+   "ru": "Работа со светом",
+   "en": "Working with light",
+   "he": "עבודה עם אור"
+  },
+  "description": {
+   "ru": "Как описать свет в промпте: типы освещения, источник, направление, цвет и тени, с примерами для интерьера, леса, ночного города и пляжа.",
+   "en": "How to describe light in a prompt: types of lighting, source, direction, colour and shadows, with examples for an interior, a forest, a city at night and a beach.",
+   "he": "איך לתאר אור בפרומפט: סוגי תאורה, מקור, כיוון, צבע וצללים, עם דוגמאות לחלל פנים, ליער, לעיר בלילה ולחוף."
+  }
+ },
+ {
+  "id": "10.12",
+  "slug": "composition",
+  "section": "image-generation",
+  "start": 7044,
+  "end": 7088,
+  "hero": "fig-116",
+  "title": {
+   "ru": "Работа с композицией",
+   "en": "Working with composition",
+   "he": "עבודה עם קומפוזיציה"
+  },
+  "description": {
+   "ru": "Правило третей, золотое сечение, ведущие линии, симметрия и контраст: как задать композицию изображения в промпте.",
+   "en": "The rule of thirds, the golden ratio, leading lines, symmetry and contrast: how to set the composition of an image in a prompt.",
+   "he": "כלל השלישים, יחס הזהב, קווים מובילים, סימטריה וניגוד: איך לקבוע את הקומפוזיציה של תמונה בפרומפט."
+  }
+ },
+ {
+  "id": "10.13",
+  "slug": "colour-schemes",
+  "section": "image-generation",
+  "start": 7089,
+  "end": 7148,
+  "title": {
+   "ru": "Использование цветовых схем",
+   "en": "Using colour schemes",
+   "he": "שימוש בסכמות צבע"
+  },
+  "description": {
+   "ru": "Монохромная, аналоговая, комплементарная, триадная и тетрадная схемы: как выбрать палитру под настроение и описать её в промпте.",
+   "en": "Monochrome, analogous, complementary, triadic and tetradic schemes: how to choose a palette for the mood and describe it in a prompt.",
+   "he": "סכמות מונוכרומטית, אנלוגית, משלימה, טריאדית וטטרדית: איך לבחור פלטה שמתאימה למצב הרוח ולתאר אותה בפרומפט."
+  }
+ },
+ {
+  "id": "10.14",
+  "slug": "camera",
+  "section": "image-generation",
+  "start": 7149,
+  "end": 7195,
+  "hero": "fig-117",
+  "title": {
+   "ru": "Работа с камерой",
+   "en": "Working with the camera",
+   "he": "עבודה עם המצלמה"
+  },
+  "description": {
+   "ru": "Виртуальная «камера» в генерации: фокусное расстояние, глубина резкости, ракурс, эффект движения и экспозиция, с готовыми промптами.",
+   "en": "The virtual camera in image generation: focal length, depth of field, angle, motion effect and exposure, with ready prompts.",
+   "he": "המצלמה הווירטואלית ביצירת תמונות: אורך מוקד, עומק שדה, זווית צילום, אפקט תנועה וחשיפה, עם פרומפטים מוכנים."
+  },
+  "inserts": [
+   {
+    "after": 7172,
+    "text": {
+     "ru": "**Словарь для интерьерных и архитектурных кадров.** В промптах для интерьера помогают привычные фотографам термины: «wide-angle 24 mm» — широкий угол для всей комнаты; «eye level» — кадр с высоты глаз; «two-point perspective» — двухточечная перспектива; «corrected verticals» или «tilt-shift» — вертикали стен без завала; «35 mm, f/8» — естественная перспектива и резкость по всей глубине.",
+     "en": "**Vocabulary for interior and architectural shots.** In interior prompts, terms familiar to photographers help: \"wide-angle 24 mm\" for a wide view of the whole room; \"eye level\" for a shot from eye height; \"two-point perspective\"; \"corrected verticals\" or \"tilt-shift\" for straight, non-converging walls; \"35 mm, f/8\" for natural perspective and sharpness throughout.",
+     "he": "**מילון לצילומי פנים ואדריכלות.** בפרומפטים לעיצוב פנים עוזרים מונחים שמוכרים לצלמים: ‏«wide-angle 24 mm» לזווית רחבה שתופסת את כל החדר; ‏«eye level» לצילום מגובה העיניים; ‏«two-point perspective» לפרספקטיבה של שתי נקודות מגוז; ‏«corrected verticals» או ‏«tilt-shift» לקירות ישרים בלי התכנסות; ‏«35 mm, f/8» לפרספקטיבה טבעית ולחדות לכל העומק."
+    }
+   }
+  ]
+ },
+ {
+  "id": "10.15",
+  "slug": "style-tuner",
+  "section": "image-generation",
+  "start": 7196,
+  "end": 7240,
+  "hero": "fig-118",
+  "title": {
+   "ru": "Использование Style Tuner",
+   "en": "Using Style Tuner",
+   "he": "שימוש ב-Style Tuner"
+  },
+  "description": {
+   "ru": "Как тонко настроить стиль генерации: стилизация, текстуры, палитра, контраст и сохранение настроек для серии работ.",
+   "en": "How to fine-tune the style of generation: stylisation, textures, palette, contrast and saving settings for a series of works.",
+   "he": "איך לכוונן את סגנון היצירה: מידת הסגנון, מרקמים, פלטה, ניגודיות ושמירת הגדרות לסדרת עבודות."
+  },
+  "inserts": [
+   {
+    "after": 7202,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://docs.midjourney.com/docs/legacy-model-parameters",
+    "text": {
+     "ru": "В Midjourney инструмент Style Tuner (команда `/tune`) создавался для модели V5.2, а его коды стиля теперь числятся в документации среди устаревших (legacy) функций. Чтобы держать единый стиль в новых версиях, Midjourney предлагает Style Reference (`--sref`) и персонализацию. Сами принципы настройки стиля из этого раздела остаются полезными.",
+     "en": "In Midjourney, Style Tuner (the `/tune` command) was built for the V5.2 model, and its style codes are now listed in the documentation as legacy features. To keep a consistent style in newer versions, Midjourney offers Style Reference (`--sref`) and personalisation. The principles of style tuning in this section remain useful.",
+     "he": "ב-Midjourney הכלי Style Tuner (הפקודה `/tune`) נבנה עבור המודל V5.2, וקודי הסגנון שלו מופיעים כעת בתיעוד בין הפונקציות הישנות (legacy). כדי לשמור על סגנון אחיד בגרסאות החדשות, Midjourney מציעה את Style Reference (`--sref`) ואת התאמה האישית (personalization). העקרונות של כוונון סגנון בפרק הזה עדיין שימושיים."
+    }
+   }
+  ]
+ },
+ {
+  "id": "10.16",
+  "slug": "text-on-illustrations",
+  "section": "image-generation",
+  "start": 7241,
+  "end": 7285,
+  "hero": "fig-119",
+  "title": {
+   "ru": "Добавление текста на иллюстрации",
+   "en": "Adding text to illustrations",
+   "he": "הוספת טקסט לאיורים"
+  },
+  "description": {
+   "ru": "Шрифт, иерархия, цвет и контраст, расположение и эффекты: как сделать так, чтобы текст на иллюстрации читался и дополнял изображение.",
+   "en": "Typeface, hierarchy, colour and contrast, placement and effects: how to make text on an illustration readable and in tune with the image.",
+   "he": "גופן, היררכיה, צבע וניגודיות, מיקום ואפקטים: איך לגרום לטקסט על איור להיות קריא ולהשתלב בתמונה."
+  },
+  "inserts": [
+   {
+    "after": 7263,
+    "text": {
+     "ru": "**Текст, который рисует генератор.** Генераторы изображений заметно лучше справляются с надписями, чем раньше, но всё ещё ошибаются в буквах, особенно в длинных фразах и в нелатинских алфавитах. Если на иллюстрации нужен текст на иврите, русском или с точными данными (цены, даты, адрес), надёжнее сгенерировать изображение без текста и добавить надпись в графическом редакторе. Для иврита это ещё и вопрос направления письма справа налево.",
+     "en": "**Text drawn by the generator.** Image generators handle lettering much better than they used to, but they still make mistakes in letters, especially in long phrases and non-Latin scripts. If an illustration needs text in Hebrew or Russian, or exact data (prices, dates, an address), it is safer to generate the image without text and add the lettering in a graphics editor. For Hebrew, right-to-left direction is a further reason to do so.",
+     "he": "**טקסט שהמחולל מצייר.** מחוללי תמונות מתמודדים עם כיתוב הרבה יותר טוב מבעבר, אבל עדיין טועים באותיות, במיוחד במשפטים ארוכים ובאלפביתים שאינם לטיניים. אם באיור צריך טקסט בעברית, ברוסית או נתונים מדויקים (מחירים, תאריכים, כתובת), בטוח יותר ליצור את התמונה בלי טקסט ולהוסיף את הכיתוב בתוכנה גרפית. בעברית זו גם שאלה של כיוון הכתיבה מימין לשמאל."
+    }
+   }
+  ]
+ },
+ {
+  "id": "10.17",
+  "slug": "social-media-design",
+  "section": "image-generation",
+  "start": 7286,
+  "end": 7331,
+  "hero": "fig-120",
+  "title": {
+   "ru": "Оформление социальных сетей",
+   "en": "Designing social media",
+   "he": "עיצוב רשתות חברתיות"
+  },
+  "description": {
+   "ru": "Аватар, обложка, палитра, шрифты, сетка публикаций и иконки: как с помощью нейроиллюстрации создать цельный образ аккаунта.",
+   "en": "Avatar, cover, palette, fonts, post grid and icons: how to build a coherent account look with AI illustration.",
+   "he": "תמונת פרופיל, תמונת שער, פלטה, גופנים, רשת פוסטים ואייקונים: איך לבנות מראה אחיד לחשבון בעזרת איור בבינה מלאכותית."
+  }
+ },
+ {
+  "id": "10.18",
+  "slug": "logos-brand-identity",
+  "section": "image-generation",
+  "start": 7332,
+  "end": 7375,
+  "hero": "fig-121",
+  "title": {
+   "ru": "Создание логотипов и элементов фирменного стиля",
+   "en": "Creating logos and brand identity elements",
+   "he": "יצירת לוגו ואלמנטים של זהות מותג"
+  },
+  "description": {
+   "ru": "Концепция, палитра, графика, шрифты и адаптация под форматы: как разрабатывать логотип и фирменный стиль с помощью AI.",
+   "en": "Concept, palette, graphics, fonts and adapting to formats: how to develop a logo and brand identity with AI.",
+   "he": "קונספט, פלטה, גרפיקה, גופנים והתאמה לפורמטים: איך לפתח לוגו וזהות מותג בעזרת בינה מלאכותית."
+  },
+  "inserts": [
+   {
+    "after": 7353,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://www.copyright.gov/newsnet/2025/1060.html",
+    "text": {
+     "ru": "**Права на логотип из генератора.** В январе 2025 года Бюро авторского права США пришло к выводу, что одних промптов недостаточно, чтобы человек считался автором изображения: полностью сгенерированная картинка там не получает авторской защиты. Защищается вклад человека: собственный рисунок, переработка, подбор и компоновка. В других странах правила могут отличаться. Если логотип важен для бизнеса, используйте генерацию как эскиз, доработайте знак вручную и проверьте его на сходство с существующими товарными знаками.",
+     "en": "**Rights to a logo from a generator.** In January 2025 the US Copyright Office concluded that prompts alone are not enough for a person to be the author of an image: a fully generated picture gets no copyright protection there. What is protected is the human contribution: your own drawing, reworking, selection and arrangement. Rules may differ in other countries. If the logo matters for the business, treat the generation as a sketch, refine the mark by hand and check it for similarity with existing trademarks.",
+     "he": "**זכויות על לוגו ממחולל.** בינואר 2025 קבע משרד זכויות היוצרים של ארה״ב שפרומפטים לבדם אינם מספיקים כדי שאדם ייחשב ליוצר התמונה: שם תמונה שנוצרה כולה בבינה מלאכותית לא מקבלת הגנת זכויות יוצרים. מה שמוגן הוא התרומה האנושית: ציור משלכם, עיבוד, בחירה וסידור. במדינות אחרות הכללים עשויים להיות שונים. אם הלוגו חשוב לעסק, השתמשו ביצירה כסקיצה, ליטשו את הסמל ידנית ובדקו שאינו דומה לסימני מסחר קיימים."
+    }
+   }
+  ]
+ },
+ {
+  "id": "10.19",
+  "slug": "mascots",
+  "section": "image-generation",
+  "start": 7376,
+  "end": 7419,
+  "hero": "fig-122",
+  "title": {
+   "ru": "Создание маскотов",
+   "en": "Creating mascots",
+   "he": "יצירת דמויות מותג"
+  },
+  "description": {
+   "ru": "Характер, форма, палитра, эмоции и версии под разные форматы: как придумать маскота бренда с помощью AI, с примерами.",
+   "en": "Character, form, palette, emotions and versions for different formats: how to create a brand mascot with AI, with examples.",
+   "he": "אופי, צורה, פלטה, רגשות וגרסאות לפורמטים שונים: איך ליצור דמות מותג בעזרת בינה מלאכותית, עם דוגמאות."
+  }
+ },
+ {
+  "id": "10.20",
+  "slug": "ad-creatives",
+  "section": "image-generation",
+  "start": 7420,
+  "end": 7463,
+  "hero": "fig-123",
+  "title": {
+   "ru": "Создание креативов и баннеров для рекламы",
+   "en": "Creating ad creatives and banners",
+   "he": "יצירת קריאייטיב ובאנרים לפרסום"
+  },
+  "description": {
+   "ru": "Цель и аудитория, ключевые элементы, стиль, текст и призыв к действию, A/B-тесты: как делать рекламные баннеры с помощью AI.",
+   "en": "Goal and audience, key elements, style, copy and call to action, A/B tests: how to make ad banners with AI.",
+   "he": "מטרה וקהל, אלמנטים מרכזיים, סגנון, טקסט וקריאה לפעולה, בדיקות A/B: איך ליצור באנרים לפרסום בעזרת בינה מלאכותית."
+  }
  }
 ]

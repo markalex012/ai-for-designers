@@ -1,0 +1,118 @@
+---
+id: "10.15"
+section: image-generation
+title: "Using Style Tuner"
+description: "How to fine-tune the style of generation: stylisation, textures, palette, contrast and saving settings for a series of works."
+sourceLines: L7196-L7240
+origin: book
+hero: fig-118
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L7197">
+
+Style Tuner is a tool that lets you fine-tune and adapt the style of image generation, creating unique, personalised visual solutions. It is especially useful for those who want to keep a particular artistic style across a series of works or adapt an overall style to specific tasks. In this chapter we look at how to use Style Tuner effectively in AI illustration.
+
+</Block>
+
+## What is Style Tuner?
+
+<Block origin="book" lines="L7199-L7202">
+
+Style Tuner is a feature available in some AI tools that lets you fine-tune the artistic settings of generation. It lets you control aspects such as:
+
+- **Degree of stylisation:** How closely the image follows the chosen style (from realism to abstraction).
+- **Texture intensity:** Control over the detail of textures and their effect on the overall perception of the image.
+- **Colour palette:** Setting preferred colour schemes and tones so that images match a particular style.
+
+</Block>
+
+<Block origin="new" lines="after L7202">
+
+<UpdateNote checked="2026-12-07" source="https://docs.midjourney.com/docs/legacy-model-parameters">
+
+In Midjourney, Style Tuner (the `/tune` command) was built for the V5.2 model, and its style codes are now listed in the documentation as legacy features. To keep a consistent style in newer versions, Midjourney offers Style Reference (`--sref`) and personalisation. The principles of style tuning in this section remain useful.
+
+</UpdateNote>
+
+</Block>
+
+## The main Style Tuner settings
+
+<Block origin="book" lines="L7204-L7218">
+
+**Adjusting stylisation**
+
+- This setting controls how "artistic" or "realistic" the image will be. You can increase or reduce stylisation depending on the effect you need.
+
+<Prompt label="Example prompt">Create an illustration with minimal stylisation, keeping a high degree of realism.</Prompt>
+
+**Controlling textures and details**
+
+- You can set the level of texture detail, from soft and smooth to sharp and crisp. This is useful for creating different visual effects.
+
+<Prompt label="Example prompt">Set the textures of the image so that they look like brushstrokes of paint, creating an impressionist effect.</Prompt>
+
+**Setting colour schemes**
+
+- With Style Tuner you can choose or set the colour palette that will dominate the image, which is especially useful for keeping one style across all your works.
+
+<Prompt label="Example prompt">Apply a warm colour palette with soft gold and brown shades.</Prompt>
+
+**Managing contrast and light**
+
+- Adjusting contrast and lighting through Style Tuner helps you achieve the right balance between light and dark areas of the image, emphasising important elements.
+
+<Prompt label="Example prompt">Make the light soft and the contrast moderate to create a cosy, calm atmosphere.</Prompt>
+
+**Saving and reusing a style**
+
+- One of the key advantages of Style Tuner is that you can save the settings you have created and apply them to new images, which ensures consistency across a series of works.
+
+<Prompt label="Example prompt">Save the current style settings and apply them to the next image.</Prompt>
+
+</Block>
+
+## Examples of using Style Tuner
+
+<Block origin="book" lines="L7221-L7234">
+
+<Prompt label="Creating a series of minimalist illustrations">Set the image style in a minimalist spirit with an emphasis on clean lines and muted colours.</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The AI will create a series of images dominated by simple shapes and harmonious colours, keeping an overall minimalist style.</p>
+
+<Prompt label="Fine-tuning portraits in a painterly style">Set the portrait in the style of classical painting with an emphasis on soft brushstrokes and a warm colour palette.</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The image will be styled as classical art with smooth colour transitions and detailed textures.</p>
+
+<Prompt label="Detailed illustrations with scientific precision">Set the style for maximum detail and sharpness so that the image looks like a technical illustration.</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The AI will offer an image with a high level of detail and precision, suitable for scientific and technical projects.</p>
+
+<Prompt label="Experiments with abstract art">Set the style to abstraction with an emphasis on textures and bright contrasting colours.</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The image will be full of bright colours and textures, creating an impressive abstract effect.</p>
+
+<Prompt label="Keeping a brand's corporate style">Set the illustration style to the brand's colours and shapes so it can be used in advertising materials.</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The AI will create images that fit the brand's visual style perfectly, supporting its recognition.</p>
+
+</Block>
+
+## The benefits of using Style Tuner
+
+<Block origin="book" lines="L7236-L7239">
+
+- **A personal style:** Style Tuner lets you create unique styles that match your projects and preferences.
+- **Consistency across a series:** Being able to save settings and apply them to different works helps keep one visual style.
+- **Flexibility and control:** Fine style settings let you find the right balance between realism and artistic emphasis.
+
+Style Tuner is a powerful tool for those who want to create a unique style and keep it across all their projects. With flexible settings you can adapt images to any task, from ad campaigns to art series, while keeping one visual language. Experiment with the settings, find your signature style and create illustrations that catch the eye and stay in the memory for a long time.
+
+</Block>

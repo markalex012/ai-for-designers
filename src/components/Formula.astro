@@ -1,5 +1,6 @@
 ---
 // A prompt formula such as [Context] + [Action] + [Specifics]. Pass the parts in reading order.
+// Each part gets its own tone and number so the structure is visible at a glance.
 import { t } from '../i18n/locales';
 import { pageLocale } from './pageLocale';
 
@@ -14,7 +15,7 @@ const locale = pageLocale(Astro.params);
   {parts.map((p, i) => (
     <>
       {i > 0 && <span class="formula__plus" aria-hidden="true">+</span>}
-      <span class="formula__part">{p}</span>
+      <span class="formula__part"><span class="formula__n" aria-hidden="true">{i + 1}</span>{p}</span>
     </>
   ))}
 </p>

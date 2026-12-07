@@ -19,6 +19,7 @@ const sections = JSON.parse(readFileSync(new URL('../src/data/sections.json', im
 for (const s of sections) {
   for (const l of LOCALES) {
     if (!s.title?.[l]?.trim()) errors.push(`Section ${s.id} has no ${l} title`);
+    if (!s.blurb?.[l]?.trim()) errors.push(`Section ${s.id} has no ${l} blurb`);
   }
 }
 

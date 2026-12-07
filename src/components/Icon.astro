@@ -1,0 +1,16 @@
+---
+// Lucide icon by PascalCase name (ISC licence). Decorative by default (aria-hidden).
+import { icons } from '@lucide/astro';
+
+interface Props {
+  name: string;
+  size?: number;
+  class?: string;
+  strokeWidth?: number;
+}
+const { name, size = 20, class: cls, strokeWidth = 1.75 } = Astro.props;
+const Lucide = (icons as Record<string, any>)[name];
+if (!Lucide) throw new Error(`Unknown icon "${name}"`);
+---
+
+<Lucide size={size} stroke-width={strokeWidth} class:list={['icon', cls]} aria-hidden="true" focusable="false" />

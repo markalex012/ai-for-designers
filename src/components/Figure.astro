@@ -1,0 +1,30 @@
+---
+// A book figure (owner-approved 2026-12-07). Alt text and provenance live in src/data/figures.json;
+// the WebP file in src/assets/figures/ is optimised by astro:assets at build time.
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import figures from '../data/figures.json';
+import { t } from '../i18n/locales';
+import { pageLocale } from './pageLocale';
+
+interface Props {
+  id: string; // e.g. "fig-024"
+  caption?: boolean;
+  class?: string;
+  widths?: number[];
+  sizes?: string;
+  loading?: 'lazy' | 'eager';
+}
+const { id, caption = false, class: cls, widths = [480, 800, 1200], sizes = '(max-width: 800px) 100vw, 800px', loading = 'lazy' } = Astro.props;
+const locale = pageLocale(Astro.params);
+const files = import.meta.glob<{ default: ImageMetadata }>('../assets/figures/*.webp', { eager: true });
+const src = files[`../assets/figures/${id}.webp`]?.default;
+const meta = figures.find((f) => f.id === id);
+if (!src || !meta) throw new Error(`Figure ${id} is missing (file or entry in figures.json)`);
+const alt = meta.alt[locale];
+---
+
+<figure class:list={['fig', cls]}>
+  <Image src={src} alt={alt} widths={widths} sizes={sizes} loading={loading} />
+  {caption && <figcaption>{alt} · {t(locale, 'figure.ai')}</figcaption>}
+</figure>

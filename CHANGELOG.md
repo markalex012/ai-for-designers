@@ -2,6 +2,31 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-07 — Design v2 (icons, colour, figures)
+### Added
+- Lucide icons (`@lucide/astro`, ISC) via `Icon.astro`; an icon and a colour tone (clay, sage, ochre, sea, plum, olive; all AA) per section in `sections.json`.
+- All 128 book figures as WebP in `src/assets/figures/` (5.3 MB); `Figure.astro` (responsive, localised alt, "AI-generated" caption); `figures.json` with alt text for 15 figures so far.
+- Home hero with layered figures and a call to action; coloured section cards with blurbs.
+- Section pages `/<lang>/<section>/` with a page band, an optional intro (`intros` collection) and the module list.
+- Part 2 intro (Book, L448-L455, hero fig-023) in EN/HE/RU. Two phrases naming the book were changed to "this section" (site mentions the book only in the footer).
+- Module 2.1 hero fig-024; module band with breadcrumb, icon kicker; numbered formula chips; restyled prompt card and AI answer.
+### Changed
+- Dark header and footer, new tokens; `DESIGN_SYSTEM.md` updated to v2.
+### Tested
+- `npm run build`: locale parity, publication guard, 70 pages, Pagefind 66 pages. Browser: RU/HE/EN home, section and module pages at 1280 px and 375 px, HE RTL, no horizontal overflow; book mentioned only in the footer.
+
+## 2026-12-07 — Phase 3 started (owner decisions)
+- Owner: the prototype is good but plain — add icons and colour, then fill the whole site.
+- All 128 book figures approved for the site; standing approval to commit, push and deploy the noindex preview after each tested part; all chapters are transferred (B4).
+
+## 2026-12-07 — Owner review of the prototype
+### Decisions (owner)
+- Remove the home intro sentence.
+- The site mentions the book only in the footer. Book/New stays marked in the source (`data-origin`) but no label is shown on screen.
+### Changed
+- Removed `home.intro`; `site.description`, AI-answer label and the S20 title no longer mention the book; the "missing from the book" note in module 2.1 removed; `Block` no longer renders `SourceLabel`; labels removed from the design preview page.
+- `CLAUDE.md` rule on Book/New marks updated.
+
 ## 2026-12-07 — First preview deploy
 - Owner asked to publish the prototype on GitHub Pages. Pages enabled (source: GitHub Actions); `deploy.yml` run 47858974263 succeeded from `phase1/astro-skeleton` (f402cee).
 - Live: https://markalex012.github.io/ai-for-designers/ — root redirects to `/en/`; HE module RTL, fonts, RU/EN pages and Pagefind files return 200. Pages are public to anyone with the link.

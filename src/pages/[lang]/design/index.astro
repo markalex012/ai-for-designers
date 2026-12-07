@@ -1,7 +1,6 @@
 ---
 // Internal design-system preview (not linked from navigation, not indexed).
 import Base from '../../../layouts/Base.astro';
-import SourceLabel from '../../../components/SourceLabel.astro';
 import UpdateNote from '../../../components/UpdateNote.astro';
 import { LOCALES, t, type Locale } from '../../../i18n/locales';
 
@@ -14,6 +13,7 @@ const swatches = ['paper', 'surface', 'ink', 'stone', 'rule', 'clay', 'sage', 's
 ---
 
 <Base locale={locale} title={t(locale, 'design.title')} noindex>
+  <div class="container">
   <div data-pagefind-ignore>
     <h1>{t(locale, 'design.title')}</h1>
     <p class="lead">{t(locale, 'design.sample')}</p>
@@ -35,8 +35,6 @@ const swatches = ['paper', 'surface', 'ink', 'stone', 'rule', 'clay', 'sage', 's
     <p>{t(locale, 'site.description')}</p>
     <p class="type-sm">{t(locale, 'site.tagline')}</p>
 
-    <h2>{t(locale, 'design.labels')}</h2>
-    <p><SourceLabel locale={locale} origin="book" /> <SourceLabel locale={locale} origin="new" /></p>
     <UpdateNote locale={locale} checked="2026-12-07">
       <p>{t(locale, 'design.update')}</p>
     </UpdateNote>
@@ -45,5 +43,6 @@ const swatches = ['paper', 'surface', 'ink', 'stone', 'rule', 'clay', 'sage', 's
       <figcaption>{t(locale, 'design.prompt')}</figcaption>
       <pre dir="ltr" lang="en"><code>A cozy Scandinavian living room, soft morning light, light oak, linen textiles --ar 16:9</code></pre>
     </figure>
+  </div>
   </div>
 </Base>

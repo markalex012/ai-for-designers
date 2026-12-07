@@ -1,6 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import Figure from '../../components/Figure.astro';
+import Icon from '../../components/Icon.astro';
 import sections from '../../data/sections.json';
 import { LOCALES, href, t, type Locale } from '../../i18n/locales';
 
@@ -12,32 +14,45 @@ const locale = Astro.params.lang as Locale;
 const modules = (await getCollection('modules')).filter((m) => m.id.startsWith(`${locale}/`));
 const list = sections
   .filter((s) => s.slug !== '')
-  .map((s) => ({ ...s, modules: modules.filter((m) => m.data.section === s.slug) }));
+  .map((s) => ({ ...s, count: modules.filter((m) => m.data.section === s.slug).length }));
+const first = modules.find((m) => m.data.id === '2.1');
 ---
 
 <Base locale={locale}>
-  <h1>{t(locale, 'site.title')}</h1>
-  <p class="lead">{t(locale, 'site.tagline')}</p>
-  <p class="lead">{t(locale, 'home.intro')}</p>
-
-  <h2>{t(locale, 'home.sections')}</h2>
-  <ul class="section-grid">
-    {list.map((s) => (
-      <li class:list={['section-card', { 'section-card--open': s.modules.length > 0 }]}>
-        <h3>{s.title[locale]}</h3>
-        {s.modules.length > 0 ? (
-          <>
-            <span class="badge badge--open">{t(locale, 'status.available')}</span>
-            <ul class="module-links">
-              {s.modules.map((m) => (
-                <li><a href={href(locale, m.id.split('/').slice(1).join('/'))}>{m.data.id} · {m.data.title}</a></li>
-              ))}
-            </ul>
-          </>
-        ) : (
-          <span class="badge">{t(locale, 'status.planned')}</span>
+  <div class="container">
+    <section class="hero">
+      <div>
+        <span class="hero__eyebrow"><Icon name="WandSparkles" size={16} />{t(locale, 'home.eyebrow')}</span>
+        <h1>{t(locale, 'site.title')}</h1>
+        <p class="lead">{t(locale, 'site.tagline')}</p>
+        {first && (
+          <a class="btn" href={href(locale, first.id.split('/').slice(1).join('/'))}>
+            {t(locale, 'home.cta')}<Icon name="ArrowRight" size={18} />
+          </a>
         )}
-      </li>
-    ))}
-  </ul>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <span class="hero__chip"><Icon name="Sparkles" size={16} />Midjourney · ChatGPT</span>
+        <Figure id="fig-020" class="a" loading="eager" sizes="(max-width: 860px) 70vw, 420px" widths={[400, 800]} />
+        <Figure id="fig-008" class="b" loading="eager" sizes="(max-width: 860px) 50vw, 300px" widths={[300, 600]} />
+        <Figure id="fig-121" class="c" loading="eager" sizes="(max-width: 860px) 40vw, 220px" widths={[240, 480]} />
+      </div>
+    </section>
+
+    <div class="section-head"><h2>{t(locale, 'home.sections')}</h2></div>
+    <ul class="section-grid">
+      {list.map((s) => (
+        <li class:list={['section-card', `tone-${s.tone}`, { 'section-card--open': s.count > 0 }]}>
+          <span class="section-card__icon"><Icon name={s.icon} size={24} /></span>
+          <h3><a href={href(locale, s.slug)}>{s.title[locale]}</a></h3>
+          <p>{s.blurb[locale]}</p>
+          {s.count > 0 ? (
+            <span class="badge"><Icon name="Check" size={14} />{t(locale, 'status.available')} · {s.count}</span>
+          ) : (
+            <span class="badge">{t(locale, 'status.planned')}</span>
+          )}
+        </li>
+      ))}
+    </ul>
+  </div>
 </Base>

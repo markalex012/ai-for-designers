@@ -1,13 +1,12 @@
 {
   "site.title": "AI for Designers",
   "site.tagline": "A practical course in artificial intelligence for interior, landscape and visual designers",
-  "site.description": "Learn to use AI in design practice: prompt engineering, image generation, marketing, content and GPT agents. Based on the book by Mark Taslitski.",
+  "site.description": "Learn to use AI in design practice: prompt engineering, image generation, marketing, content and GPT agents.",
   "nav.skip": "Skip to content",
   "nav.main": "Main navigation",
   "nav.home": "Home",
   "nav.sections": "Sections",
   "lang.switch": "Language",
-  "home.intro": "This site turns Mark Taslitski's book into a structured learning platform. It is under construction: the first module is open, the other sections are planned.",
   "home.sections": "Sections",
   "status.planned": "Planned",
   "label.book": "From the book",
@@ -30,8 +29,14 @@
   "module.prompt": "Prompt",
   "module.copy": "Copy",
   "module.copied": "Copied",
-  "module.aiAnswer": "AI answer from the book",
+  "module.aiAnswer": "AI answer",
   "module.formula": "Prompt formula",
   "status.available": "Available",
-  "home.modules": "Modules"
+  "home.modules": "Modules",
+  "figure.ai": "AI-generated image",
+  "home.cta": "Start with the prompt formula",
+  "home.eyebrow": "Practical course",
+  "module.answerHint": "Show the full answer",
+  "section.modules": "Modules in this section",
+  "section.soon": "Modules are being prepared."
 }

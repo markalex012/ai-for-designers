@@ -6,6 +6,8 @@ CONTENT_MAP.md
 PROJECT_STATUS.md
 PHASE0_REPORT.md
 PROJECT_HANDOVER.md
+# Design exploration (local only, owner picks a direction)
+design-options/
 # Local tool settings
 .claude/
 

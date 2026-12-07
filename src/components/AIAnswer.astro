@@ -2,6 +2,7 @@
 // A full AI answer, collapsed by default (owner decision 2026-12-07: show in full, folded).
 import { t } from '../i18n/locales';
 import { pageLocale } from './pageLocale';
+import Icon from './Icon.astro';
 
 interface Props {
   label?: string;
@@ -11,6 +12,6 @@ const { label } = Astro.props;
 ---
 
 <details class="ai-answer">
-  <summary>{label ?? t(locale, 'module.aiAnswer')}</summary>
+  <summary><Icon name="Sparkles" size={18} />{label ?? t(locale, 'module.aiAnswer')}<Icon name="ChevronDown" size={18} class="chev" /></summary>
   <div class="ai-answer__body"><slot /></div>
 </details>

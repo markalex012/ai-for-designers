@@ -1,18 +1,15 @@
 ---
-// A content block with a visible origin label: original book text or content added for the site.
-// `lines` points to the private book extract (L-numbers) and is kept as a data attribute for audits.
-import SourceLabel from './SourceLabel.astro';
-import { pageLocale } from './pageLocale';
+// A content block that records its origin: original text or content added for the site.
+// Owner decision 2026-12-07: the origin is not shown on screen; it stays in data-origin / data-source
+// (L-numbers of the private extract) for audits and the content-completeness check.
 
 interface Props {
   origin: 'book' | 'new';
   lines?: string;
 }
 const { origin, lines } = Astro.props;
-const locale = pageLocale(Astro.params);
 ---
 
 <section class:list={['block', `block--${origin}`]} data-origin={origin} data-source={lines}>
-  <SourceLabel locale={locale} origin={origin} />
   <slot />
 </section>

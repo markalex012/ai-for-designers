@@ -1,5 +1,6 @@
 ---
 import { PREVIEW } from '../config';
+import Icon from '../components/Icon.astro';
 import '../styles/fonts.css';
 import '../styles/global.css';
 import { LOCALES, LOCALE_META, t, href, switchLocale, type Locale } from '../i18n/locales';
@@ -40,7 +41,7 @@ const pathname = Astro.url.pathname;
     <a class="skip-link" href="#main">{t(locale, 'nav.skip')}</a>
     <header class="site-header">
       <div class="container">
-        <a class="brand" href={href(locale)}>{siteTitle}</a>
+        <a class="brand" href={href(locale)}><span class="brand__mark"><Icon name="Sparkles" size={20} /></span>{siteTitle}</a>
         <nav class="lang-switch" aria-label={t(locale, 'lang.switch')}>
           <ul>
             {LOCALES.map((l) => (
@@ -54,7 +55,7 @@ const pathname = Astro.url.pathname;
         </nav>
       </div>
     </header>
-    <main id="main" class="container" data-pagefind-body>
+    <main id="main" data-pagefind-body>
       <slot />
     </main>
     <footer class="site-footer">

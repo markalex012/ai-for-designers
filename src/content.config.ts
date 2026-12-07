@@ -21,11 +21,28 @@ const modules = defineCollection({
     translation: z
       .object({ from: z.string(), reviewedBy: z.string().optional(), date: z.string().optional() })
       .optional(),
-    figures: z.array(z.string()).default([]), // owner-approved figure ids only
+    hero: z.string().optional(), // figure id shown at the top of the module
+    order: z.number().optional(), // position inside the section (defaults to id order)
+    figures: z.array(z.string()).default([]), // figure ids used in the module
     outdated: z
       .array(z.object({ claim: z.string(), correction: z.string(), source: z.string().url(), checked: z.string() }))
       .default([]),
   }),
 });
 
-export const collections = { modules };
+/**
+ * Section introductions (book part intros + section hero). One file per section per locale:
+ *   src/content/intros/<locale>/<section>.mdx
+ */
+const intros = defineCollection({
+  loader: glob({ base: './src/content/intros', pattern: '**/*.{md,mdx}' }),
+  schema: z.object({
+    section: z.string(),
+    hero: z.string().optional(),
+    sourceLines: z.string().optional(),
+    origin: z.enum(['book', 'new', 'mixed']),
+    status: z.enum(['draft', 'reviewed', 'approved']),
+  }),
+});
+
+export const collections = { modules, intros };

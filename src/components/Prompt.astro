@@ -3,6 +3,7 @@
 // (English image prompts stay LTR inside Hebrew pages).
 import { t } from '../i18n/locales';
 import { pageLocale } from './pageLocale';
+import Icon from './Icon.astro';
 
 interface Props {
   ltr?: boolean;
@@ -14,8 +15,8 @@ const locale = pageLocale(Astro.params);
 
 <figure class="prompt">
   <figcaption>
-    <span>{label ?? t(locale, 'module.prompt')}</span>
-    <button type="button" class="copy-btn" data-copy data-label-done={t(locale, 'module.copied')}>{t(locale, 'module.copy')}</button>
+    <span><Icon name="MessageSquareText" size={18} />{label ?? t(locale, 'module.prompt')}</span>
+    <button type="button" class="copy-btn" data-copy data-label-done={t(locale, 'module.copied')}><Icon name="Copy" size={16} /><span class="copy-btn__label">{t(locale, 'module.copy')}</span></button>
   </figcaption>
   <div class="prompt__text" dir={ltr ? 'ltr' : undefined}><slot /></div>
 </figure>

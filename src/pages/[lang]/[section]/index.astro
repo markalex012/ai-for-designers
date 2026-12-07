@@ -1,0 +1,61 @@
+---
+// Section landing page: book part introduction (if any) + list of modules in this section.
+import { getCollection, render } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import Figure from '../../../components/Figure.astro';
+import Icon from '../../../components/Icon.astro';
+import sections from '../../../data/sections.json';
+import { LOCALES, href, t, type Locale } from '../../../i18n/locales';
+
+export async function getStaticPaths() {
+  return LOCALES.flatMap((lang) =>
+    sections.filter((s) => s.slug !== '').map((s) => ({ params: { lang, section: s.slug } })),
+  );
+}
+
+const locale = Astro.params.lang as Locale;
+const section = sections.find((s) => s.slug === Astro.params.section)!;
+const byOrder = (a: string, b: string) => a.localeCompare(b, 'en', { numeric: true });
+const modules = (await getCollection('modules'))
+  .filter((m) => m.id.startsWith(`${locale}/${section.slug}/`))
+  .sort((a, b) => (a.data.order ?? 0) - (b.data.order ?? 0) || byOrder(a.data.id, b.data.id));
+const intro = (await getCollection('intros')).find((i) => i.id === `${locale}/${section.slug}`);
+const Intro = intro ? (await render(intro)).Content : null;
+---
+
+<Base locale={locale} title={section.title[locale]} description={section.blurb[locale]}>
+  <div class:list={['page-band', 'module-band', `tone-${section.tone}`]}>
+    <div class="container">
+      <div>
+        <nav class="breadcrumb" aria-label={t(locale, 'nav.breadcrumb')}>
+          <ol><li><a href={href(locale)}>{t(locale, 'nav.home')}</a></li></ol>
+        </nav>
+        <span class="page-band__icon"><Icon name={section.icon} size={28} /></span>
+        <h1>{section.title[locale]}</h1>
+        <p class="lead">{section.blurb[locale]}</p>
+      </div>
+      {intro?.data.hero && <Figure id={intro.data.hero} loading="eager" sizes="(max-width: 860px) 100vw, 480px" />}
+    </div>
+  </div>
+  <div class:list={['container', `tone-${section.tone}`]}>
+    <div class="module">
+      {Intro && <Intro />}
+      <h2>{t(locale, 'section.modules')}</h2>
+      {modules.length > 0 ? (
+        <ul class="module-list">
+          {modules.map((m) => (
+            <li>
+              <a href={href(locale, m.id.split('/').slice(1).join('/'))}>
+                <span class="num">{m.data.id}</span>
+                <span class="ttl">{m.data.title}</span>
+                <Icon name="ArrowRight" size={18} />
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="lead">{t(locale, 'section.soon')}</p>
+      )}
+    </div>
+  </div>
+</Base>

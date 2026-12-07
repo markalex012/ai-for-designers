@@ -49,7 +49,7 @@ frontmatter:
 ```
 
 Body components (implemented in Phase 2, `src/components/`):
-- `<Block origin="book|new" lines="L…">` — every content block, with the visible label "From the book" / "Added for this site"; `lines` is kept as `data-source` for audits.
+- `<Block origin="book|new" lines="L…">` — every content block. The origin and `lines` are kept as `data-origin` / `data-source` for audits; no label is shown on screen (owner decision 2026-12-07). `SourceLabel` is no longer rendered.
 - `<Formula parts={[…]} />` — a prompt formula shown as chips.
 - `<Prompt [ltr]>` — a ready-to-use prompt with a Copy button (Clipboard API, then `execCommand`, then text left selected). `ltr` keeps English image prompts left-to-right inside Hebrew pages.
 - `<AIAnswer>` — a full AI answer from the book, folded in `<details>` (owner decision 2026-12-07).

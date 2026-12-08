@@ -10,22 +10,31 @@ import json, re, sys, os
 sys.stdout.reconfigure(encoding='utf-8')
 book, cfgp, mid, loc, root = sys.argv[1:6]
 HERE = os.environ.get('TR_ROOT', os.path.dirname(os.path.abspath(__file__)))
-B = {}
+B, CONT, last = {}, {}, None
 for l in open(book, encoding='utf-8'):
     m = re.match(r'^(\d{5})  (.*)$', l.rstrip('\n'))
-    if m: B[int(m.group(1))] = m.group(2)
+    if m: B[int(m.group(1))] = m.group(2); last = int(m.group(1))
+    elif l.strip() and last is not None: CONT.setdefault(last, []).append(l.strip())  # soft-break continuation of the previous numbered line
 cfg = next(m for m in json.load(open(cfgp, encoding='utf-8')) if m['id'] == mid)
 for k, (a, b) in cfg.get('fixes', {}).items(): B[int(k)] = B[int(k)].replace(a, b)
 S, E = cfg['start'], cfg['end']
-TR = {}
+TR, TRC = {}, {}
 trp = os.path.join(HERE, 'tr', loc, mid + '.txt')
 if os.path.exists(trp):
     for l in open(trp, encoding='utf-8'):
         l = l.rstrip('\n')
         if not l.strip() or l.startswith('#'): continue
         n, t = l.split('\t', 1)
-        TR[int(n)] = t
+        if '.' in n: TRC[(int(n.split('.')[0]), int(n.split('.')[1]))] = t
+        else: TR[int(n)] = t
 skip = set(cfg.get('skip', []))
+# Continuation lines must be handled explicitly (contList), never dropped silently.
+for n in range(S + 1, E + 1):
+    if n in CONT and n not in cfg.get('contList', []) and n not in skip:
+        raise SystemExit(f'{mid}: line {n} has {len(CONT[n])} soft-break continuation line(s); add it to contList')
+def ctxt(n, i):
+    if loc != 'ru' and (n, i) not in TRC: raise SystemExit(f'{loc} {mid}: missing translation for line {n}.{i}')
+    return TRC.get((n, i), CONT[n][i - 1])
 
 # '--' is written as entities so the Markdown typographer (smartypants) keeps Midjourney flags like --v intact.
 def esc(s): return s.replace('{', '&#123;').replace('}', '&#125;').replace('<', '&lt;').replace('>', '&gt;').replace('--', '&#45;&#45;')
@@ -81,6 +90,10 @@ for n in range(S + 1, E + 1):
                 t = re.sub(r'^\{Normal \(Web\)\} ', '', TR.get(k, B[k]))
                 cl.append(' ' * code.get('indent', {}).get(str(k), 0) + t)
             out.append(f'<Block origin="book" lines="L{code["start"]}-L{code["end"]}">\n\n```{code["lang"]}\n' + '\n'.join(cl) + '\n```\n\n</Block>\n')
+        continue
+    if n in cfg.get('contList', []):
+        add('- ' + esc(txt(n)), n, 'ul')
+        for i in range(1, len(CONT[n]) + 1): add('- ' + esc(ctxt(n, i)), n, 'ul')
         continue
     if s.startswith('<<TABLE') or s.startswith('<<END TABLE'): continue
     if s.startswith('| '):

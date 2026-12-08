@@ -35,7 +35,9 @@ import AIAnswer from '../../../../components/AIAnswer.astro';
 
 </Block>
 
-<Block origin="new" lines="L465">
+{/* L465: the formula line is a soft-break continuation in the DOCX; it was first missed by the extract reader and marked New, now restored as Book (2026-12-08). L628: signature placeholders restored for the same reason. */}
+
+<Block origin="book" lines="L465">
 
 **Пример простой формулы:**
 
@@ -381,7 +383,10 @@ import AIAnswer from '../../../../components/AIAnswer.astro';
 
 Спасибо за ваше время, и я с нетерпением жду возможности работать с вами над этим проектом!
 
-С уважением,
+С уважением,\
+\[Ваше имя\]\
+\[Ваша должность\]\
+\[Контактная информация\]
 
 Это письмо подчеркивает профессионализм, дружелюбие и ориентацию на клиентские потребности, что поможет вам наладить хорошие отношения и успешно предложить новый проект.
 

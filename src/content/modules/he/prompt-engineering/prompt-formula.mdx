@@ -37,7 +37,9 @@ import AIAnswer from '../../../../components/AIAnswer.astro';
 
 </Block>
 
-<Block origin="new" lines="L465">
+{/* L465: the formula line is a soft-break continuation in the DOCX; it was first missed by the extract reader and marked New, now restored as Book (2026-12-08). L628: signature placeholders restored for the same reason. */}
+
+<Block origin="book" lines="L465">
 
 **דוגמה לנוסחה פשוטה:**
 
@@ -383,7 +385,10 @@ import AIAnswer from '../../../../components/AIAnswer.astro';
 
 תודה על הזמן שהקדשת, ואני מצפה להזדמנות לעבוד איתך על הפרויקט!
 
-בברכה,
+בברכה,\
+\[השם שלך\]\
+\[התפקיד שלך\]\
+\[פרטי התקשרות\]
 
 המייל מדגיש מקצועיות, ידידותיות והתמקדות בצורכי הלקוח, ויעזור לך לבנות קשר טוב ולהציע בהצלחה פרויקט חדש.
 

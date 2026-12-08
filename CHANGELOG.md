@@ -2,6 +2,17 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-08 — Part 7, batch 1 (Content Studio, modules 7.1–7.9)
+### Added
+- Section S10 "Content Studio": intro (Book, L4547–L4556, hero fig-070; phrases naming the book replaced by "this section", recorded in a source comment) and modules 7.1 Texts for different platforms, 7.2 Content planning, 7.3 Storytelling, 7.4 Video scripts, 7.5 Warm-up sequences, 7.6 Presentations, 7.7 Multi-format content, 7.8 Lead magnets, 7.9 Writing a book with ChatGPT, in EN/HE/RU (draft; EN/HE translated from RU, hashtags localised). Alt text for fig-070–fig-078.
+- New blocks: put the current year into trend prompts and check trends against recent sources (7.1, 7.2, 7.8); the "30%" result is a model-invented figure, do not present generated stories as real projects (7.3); no false urgency or invented limits, check consumer law (7.5); consent, purpose and unsubscribe for contacts collected by lead magnets (7.8); label fictional cases and fact-check (7.9).
+- Update note (checked 2026-12-08, source: Amazon KDP content guidelines): KDP requires disclosing AI-generated text, images and translations when publishing or republishing; AI-assisted content need not be disclosed (7.9).
+- Source fix recorded in a source comment: L4911–L4912 "5." / "6." inside a bulleted list changed to bullets (7.5).
+- Generator: `keyItems` (a "Key: text" list item with a bold key that is never taken as a prompt).
+### Tested
+- `npm run build`: locale parity (77 modules × 3 locales), publication guard (419 files), Pagefind 294 pages. Coverage script: every source line of 7.1–7.9 present in RU. Browser: S10 shows the intro image and lists 7.1…7.9; HE 7.4 and 7.9 at 375 px without horizontal overflow; the 7.9 update note links to the KDP page. Book mentioned only in the footer (other hits: the chapter's own topic of writing books, e-books and mini books).
+- Not verified: the EU Unfair Commercial Practices Directive text (EUR-Lex returned empty pages), so the 7.5 block names no specific law.
+
 ## 2026-12-08 — Appendices A6–A8
 ### Added
 - A6 How an agent learns design, A7 Setting up an agent for learning, A8 How an agent updates its knowledge, in S14 after A5 (`order: 202–204`), EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-126, fig-127.

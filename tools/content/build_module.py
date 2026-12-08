@@ -110,6 +110,9 @@ for n in range(S + 1, E + 1):
         r = r.strip()
         if r[:1] in '"«“' and r[-1:] in '"»”': r = r[1:-1]
         add(f'<p class="ai-reply"><strong>{esc(k)}:</strong> {esc(r)}</p>', n, 'p'); continue
+    if n in cfg.get('keyItems', []):
+        k, _, r = bul(txt(n)).partition(': ')
+        add(f'- **{esc(k.strip())}:** {esc(r.strip())}', n, 'ul'); continue
     if n in cfg.get('keyPrompts', []):
         k, _, r = bul(txt(n)).partition(': ')
         r = r.strip().rstrip('.').strip()

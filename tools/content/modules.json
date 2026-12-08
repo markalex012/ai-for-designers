@@ -2496,5 +2496,301 @@
     }
    }
   ]
+ },
+ {
+  "id": "7.1",
+  "slug": "platform-texts",
+  "section": "content-studio",
+  "start": 4558,
+  "end": 4608,
+  "title": {
+   "ru": "Генерация текстов различной стилистики под разные платформы",
+   "en": "Texts in different styles for different platforms",
+   "he": "טקסטים בסגנונות שונים לפלטפורמות שונות"
+  },
+  "description": {
+   "ru": "Тон и стиль под аудиторию, SEO, реклама, LinkedIn и адаптация одного текста под разные форматы.",
+   "en": "Tone and style for the audience, SEO, ads, LinkedIn and adapting one text to different formats.",
+   "he": "טון וסגנון לפי הקהל, SEO, מודעות, לינקדאין והתאמת טקסט אחד לפורמטים שונים."
+  },
+  "hero": "fig-071",
+  "keyReplies": [
+   4583,
+   4584
+  ],
+  "inserts": [
+   {
+    "after": 4570,
+    "text": {
+     "ru": "В примере стоит 2024 год. Подставляйте в такие промпты текущий год и проверяйте «тренды» по свежим источникам: модель может выдать общие или устаревшие тенденции за актуальные.",
+     "en": "The example says 2024. Put the current year into such prompts and check \"trends\" against recent sources: a model may present generic or outdated trends as current ones.",
+     "he": "בדוגמה כתובה השנה 2024. הכניסו לפרומפטים כאלה את השנה הנוכחית ובדקו „מגמות” מול מקורות עדכניים: מודל עלול להציג מגמות כלליות או מיושנות כעדכניות."
+    }
+   }
+  ]
+ },
+ {
+  "id": "7.2",
+  "slug": "content-planning",
+  "section": "content-studio",
+  "start": 4609,
+  "end": 4686,
+  "title": {
+   "ru": "Контент-планирование",
+   "en": "Content planning",
+   "he": "תכנון תוכן"
+  },
+  "description": {
+   "ru": "Цели, аудитория и платформы, контент-календарь, стратегия по каналам и анализ результатов.",
+   "en": "Goals, audience and platforms, a content calendar, a strategy per channel and analysing results.",
+   "he": "מטרות, קהל ופלטפורמות, לוח שנה לתוכן, אסטרטגיה לכל ערוץ וניתוח תוצאות."
+  },
+  "hero": "fig-072",
+  "keyItems": [
+   4647,
+   4648,
+   4649,
+   4650,
+   4654,
+   4655,
+   4656,
+   4657,
+   4661,
+   4662,
+   4663,
+   4664,
+   4668,
+   4669,
+   4670,
+   4671,
+   4675,
+   4676,
+   4677,
+   4678
+  ],
+  "inserts": [
+   {
+    "after": 4634,
+    "text": {
+     "ru": "В примере стоит 2024 год. Подставляйте в такие промпты текущий год и проверяйте «тренды» по свежим источникам: модель может выдать общие или устаревшие тенденции за актуальные.",
+     "en": "The example says 2024. Put the current year into such prompts and check \"trends\" against recent sources: a model may present generic or outdated trends as current ones.",
+     "he": "בדוגמה כתובה השנה 2024. הכניסו לפרומפטים כאלה את השנה הנוכחית ובדקו „מגמות” מול מקורות עדכניים: מודל עלול להציג מגמות כלליות או מיושנות כעדכניות."
+    }
+   }
+  ]
+ },
+ {
+  "id": "7.3",
+  "slug": "storytelling",
+  "section": "content-studio",
+  "start": 4687,
+  "end": 4745,
+  "title": {
+   "ru": "Техники сторителлинга в генерациях",
+   "en": "Storytelling techniques in generation",
+   "he": "טכניקות סטוריטלינג ביצירת תוכן"
+  },
+  "description": {
+   "ru": "Герои, конфликт, эмоциональные крючки, атмосфера и адаптация истории под формат.",
+   "en": "Characters, conflict, emotional hooks, atmosphere and adapting a story to the format.",
+   "he": "דמויות, קונפליקט, ווים רגשיים, אווירה והתאמת הסיפור לפורמט."
+  },
+  "hero": "fig-073",
+  "keyItems": [
+   4718,
+   4732,
+   4733,
+   4734
+  ],
+  "inserts": [
+   {
+    "after": 4725,
+    "text": {
+     "ru": "Цифра «на 30 %» в этом ответе придумана моделью: AI легко выдаёт правдоподобные числа без всякого источника. В настоящем кейсе называйте только результаты, которые вы измерили сами, и не выдавайте сгенерированную историю за реальный проект.",
+     "en": "The \"30%\" figure in this answer was made up by the model: AI easily produces plausible numbers with no source at all. In a real case study, state only results you have measured yourself, and do not present a generated story as a real project.",
+     "he": "המספר „30%” בתשובה הזאת הומצא על ידי המודל: AI מייצר בקלות מספרים שנשמעים אמינים בלי שום מקור. במקרה בוחן אמיתי ציינו רק תוצאות שמדדתם בעצמכם, ואל תציגו סיפור שנוצר על ידי AI כפרויקט אמיתי."
+    }
+   }
+  ]
+ },
+ {
+  "id": "7.4",
+  "slug": "video-scripts",
+  "section": "content-studio",
+  "start": 4746,
+  "end": 4832,
+  "title": {
+   "ru": "Сценарии для различных форматов видео",
+   "en": "Scripts for different video formats",
+   "he": "תסריטים לפורמטים שונים של וידאו"
+  },
+  "description": {
+   "ru": "Короткие ролики, уроки, реклама, видеопрезентации и отзывы: структура сцен и хронометраж.",
+   "en": "Short clips, lessons, ads, video presentations and testimonials: scene structure and timing.",
+   "he": "סרטונים קצרים, שיעורים, פרסומות, מצגות וידאו והמלצות: מבנה הסצנות והתזמון."
+  },
+  "hero": "fig-074",
+  "keyItems": [
+   4776,
+   4810,
+   4811
+  ]
+ },
+ {
+  "id": "7.5",
+  "slug": "warm-up-sequences",
+  "section": "content-studio",
+  "start": 4833,
+  "end": 4919,
+  "title": {
+   "ru": "Сценарии прогревов",
+   "en": "Warm-up sequences",
+   "he": "תרחישי חימום"
+  },
+  "description": {
+   "ru": "Как мягко подвести аудиторию к покупке: этапы, сторителлинг, платформы и примеры прогревов.",
+   "en": "How to lead an audience gently to a purchase: stages, storytelling, platforms and example sequences.",
+   "he": "איך להוביל קהל בעדינות לרכישה: שלבים, סטוריטלינג, פלטפורמות ודוגמאות לחימום."
+  },
+  "hero": "fig-075",
+  "keyItems": [
+   4883,
+   4884
+  ],
+  "fixes": {
+   "4911": [
+    "5.  Этап 5",
+    "- Этап 5"
+   ],
+   "4912": [
+    "6. Этап 6",
+    "- Этап 6"
+   ]
+  },
+  "note": {
+   "ru": "L4911–L4912: в книге пункты «Этап 5» и «Этап 6» пронумерованы «5.» и «6.» внутри маркированного списка; приведены к маркерам, как у этапов 1–4.",
+   "en": "L4911–L4912: in the source, \"Stage 5\" and \"Stage 6\" are numbered \"5.\" and \"6.\" inside a bulleted list; changed to bullets like stages 1–4.",
+   "he": "L4911–L4912: in the source, \"Stage 5\" and \"Stage 6\" are numbered \"5.\" and \"6.\" inside a bulleted list; changed to bullets like stages 1–4."
+  },
+  "inserts": [
+   {
+    "after": 4912,
+    "text": {
+     "ru": "Срочность и «ограниченные места» работают, только если это правда. Не придумывайте дедлайны, которые потом продлеваете, и лимиты, которых нет: это обман клиента, он подрывает доверие к бренду. Перед запуском проверьте, что требует закон о защите прав потребителей в вашей стране.",
+     "en": "Urgency and \"limited places\" work only if they are true. Do not invent deadlines you later extend or limits that do not exist: that misleads clients and undermines trust in the brand. Before launching, check what your country's consumer protection law requires.",
+     "he": "דחיפות ו„מקומות מוגבלים” עובדים רק אם הם נכונים. אל תמציאו מועדים שאחר כך תאריכו או מגבלות שלא קיימות: זו הטעיה של הלקוח, והיא פוגעת באמון במותג. לפני ההשקה בדקו מה דורש חוק הגנת הצרכן במדינה שלכם."
+    }
+   }
+  ]
+ },
+ {
+  "id": "7.6",
+  "slug": "presentations",
+  "section": "content-studio",
+  "start": 4920,
+  "end": 5000,
+  "title": {
+   "ru": "Создание презентаций",
+   "en": "Creating presentations",
+   "he": "יצירת מצגות"
+  },
+  "description": {
+   "ru": "Цель и аудитория, структура, оформление, анимации и адаптация презентации под формат.",
+   "en": "Goal and audience, structure, design, animations and adapting a presentation to the format.",
+   "he": "מטרה וקהל, מבנה, עיצוב, אנימציות והתאמת המצגת לפורמט."
+  }
+ },
+ {
+  "id": "7.7",
+  "slug": "multi-format-content",
+  "section": "content-studio",
+  "start": 5001,
+  "end": 5072,
+  "title": {
+   "ru": "Мультиформатный контент",
+   "en": "Multi-format content",
+   "he": "תוכן רב-פורמטי"
+  },
+  "description": {
+   "ru": "Одно ключевое послание для блога, соцсетей, видео и презентаций: адаптация, календарь и анализ.",
+   "en": "One key message for the blog, social media, video and presentations: adaptation, calendar and analysis.",
+   "he": "מסר מרכזי אחד לבלוג, לרשתות החברתיות, לווידאו ולמצגות: התאמה, לוח שנה וניתוח."
+  },
+  "hero": "fig-076"
+ },
+ {
+  "id": "7.8",
+  "slug": "lead-magnets",
+  "section": "content-studio",
+  "start": 5073,
+  "end": 5164,
+  "title": {
+   "ru": "Создание лид-магнитов",
+   "en": "Creating lead magnets",
+   "he": "יצירת מגנטים ללידים"
+  },
+  "description": {
+   "ru": "Чек-листы, видеоуроки, шаблоны, мини-книги и кейсы: создание, страница захвата и продвижение.",
+   "en": "Checklists, video lessons, templates, mini books and case studies: creation, capture page and promotion.",
+   "he": "צ'ק-ליסטים, שיעורי וידאו, תבניות, ספרונים ומקרי בוחן: יצירה, דף נחיתה וקידום."
+  },
+  "hero": "fig-077",
+  "inserts": [
+   {
+    "after": 5111,
+    "text": {
+     "ru": "В примере стоит 2024 год. Подставляйте в такие промпты текущий год и проверяйте «тренды» по свежим источникам: модель может выдать общие или устаревшие тенденции за актуальные.",
+     "en": "The example says 2024. Put the current year into such prompts and check \"trends\" against recent sources: a model may present generic or outdated trends as current ones.",
+     "he": "בדוגמה כתובה השנה 2024. הכניסו לפרומפטים כאלה את השנה הנוכחית ובדקו „מגמות” מול מקורות עדכניים: מודל עלול להציג מגמות כלליות או מיושנות כעדכניות."
+    }
+   },
+   {
+    "after": 5115,
+    "text": {
+     "ru": "Контакты в обмен на лид-магнит — это персональные данные. Прямо на странице напишите, кто их получает, зачем и что вы будете присылать; для рассылки получите явное согласие (во многих странах, например в ЕС, этого требует закон), дайте простой способ отписаться и не передавайте контакты третьим лицам без согласия.",
+     "en": "Contacts given in exchange for a lead magnet are personal data. State right on the page who receives them, why and what you will send; get explicit consent for the newsletter (many countries, the EU among them, require it by law), offer an easy way to unsubscribe and do not pass contacts to third parties without consent.",
+     "he": "פרטי קשר שניתנים בתמורה למגנט לידים הם מידע אישי. כתבו בדף עצמו מי מקבל אותם, לשם מה ומה תשלחו; קבלו הסכמה מפורשת לדיוור (במדינות רבות, ובהן מדינות האיחוד האירופי, זו דרישה בחוק), תנו דרך פשוטה להסיר את עצמכם מהרשימה ואל תעבירו פרטי קשר לצד שלישי בלי הסכמה."
+    }
+   }
+  ]
+ },
+ {
+  "id": "7.9",
+  "slug": "writing-a-book",
+  "section": "content-studio",
+  "start": 5165,
+  "end": 5226,
+  "title": {
+   "ru": "Написание книги с помощью ChatGPT",
+   "en": "Writing a book with ChatGPT",
+   "he": "כתיבת ספר בעזרת ChatGPT"
+  },
+  "description": {
+   "ru": "Концепция и структура, текст глав, кейсы, редактура, иллюстрации и подготовка к публикации.",
+   "en": "Concept and structure, chapter text, case studies, editing, illustrations and preparing for publication.",
+   "he": "קונספט ומבנה, טקסט הפרקים, מקרי בוחן, עריכה, איורים והכנה לפרסום."
+  },
+  "hero": "fig-078",
+  "inserts": [
+   {
+    "after": 5190,
+    "text": {
+     "ru": "Вымышленный пример помечайте как вымышленный и не выдавайте его за реальный проект. Всё, что модель пишет о фактах, нормах, материалах и ценах, проверяйте по надёжным источникам: AI уверенно пишет и неверные утверждения.",
+     "en": "Label a fictional example as fictional and do not present it as a real project. Check everything the model writes about facts, standards, materials and prices against reliable sources: AI writes wrong statements just as confidently.",
+     "he": "סמנו דוגמה בדויה כבדויה ואל תציגו אותה כפרויקט אמיתי. בדקו מול מקורות אמינים כל מה שהמודל כותב על עובדות, תקנים, חומרים ומחירים: AI כותב בביטחון גם טענות שגויות."
+    }
+   },
+   {
+    "after": 5202,
+    "kind": "update",
+    "checked": "2026-12-08",
+    "source": "https://kdp.amazon.com/en_US/help/topic/G200672390",
+    "text": {
+     "ru": "Если публикуете книгу через Amazon KDP, сообщите о контенте, созданном AI (текст, изображения, переводы), — этого требуют правила KDP при публикации новой книги и повторной публикации отредактированной. Контент, который вы написали сами и лишь улучшили с помощью AI, раскрывать не нужно. На других площадках правила свои — проверьте их до публикации.",
+     "en": "If you publish through Amazon KDP, disclose AI-generated content (text, images, translations): KDP rules require it when you publish a new book or republish an edited one. Content you wrote yourself and only improved with AI does not need to be disclosed. Other platforms have their own rules — check them before publishing.",
+     "he": "אם אתם מפרסמים דרך Amazon KDP, דווחו על תוכן שנוצר על ידי AI (טקסט, תמונות, תרגומים): הכללים של KDP דורשים זאת כשמפרסמים ספר חדש או מפרסמים מחדש ספר ערוך. תוכן שכתבתם בעצמכם ורק שיפרתם בעזרת AI לא צריך לדווח. בפלטפורמות אחרות יש כללים משלהן — בדקו אותם לפני הפרסום."
+    }
+   }
+  ]
  }
 ]

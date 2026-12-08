@@ -3398,5 +3398,338 @@
     }
    }
   ]
+ },
+ {
+  "id": "3.7",
+  "slug": "customer-journey-map",
+  "section": "marketing",
+  "start": 1825,
+  "end": 1893,
+  "title": {
+   "ru": "Создание Customer Journey Map",
+   "en": "Creating a Customer Journey Map",
+   "he": "יצירת Customer Journey Map"
+  },
+  "description": {
+   "ru": "Пять этапов пути клиента и пять примеров CJM для интерьеров, ландшафта, мебели, ремонта и балкона.",
+   "en": "The five stages of the customer journey and five example CJMs for interiors, landscape, furniture, renovation and a balcony.",
+   "he": "חמשת שלבי מסע הלקוח וחמש דוגמאות ל-CJM לעיצוב פנים, נוף, רהיטים, שיפוץ ומרפסת."
+  },
+  "hero": "fig-038",
+  "subheads": [
+   1842,
+   1850,
+   1858,
+   1866,
+   1874
+  ],
+  "inserts": [
+   {
+    "after": 1881,
+    "text": {
+     "ru": "Карта, которую написал ChatGPT, описывает «среднего» клиента из общих представлений модели. Чтобы она стала рабочей, сверьте каждый этап с реальностью: откуда к вам приходят заявки, на каком шаге клиенты пропадают, о чём спрашивают в переписке и что пишут в отзывах.",
+     "en": "A map written by ChatGPT describes an \"average\" client based on the model's general notions. To make it useful, check each stage against reality: where your enquiries come from, at which step clients drop out, what they ask about in messages and what they write in reviews.",
+     "he": "מפה ש-ChatGPT כתב מתארת לקוח „ממוצע” על סמך התפיסות הכלליות של המודל. כדי שהיא תהיה שימושית, השוו כל שלב למציאות: מאיפה מגיעות הפניות, באיזה שלב לקוחות נעלמים, על מה הם שואלים בהתכתבות ומה הם כותבים בביקורות."
+    }
+   }
+  ]
+ },
+ {
+  "id": "3.8",
+  "slug": "targeting-retargeting",
+  "section": "marketing",
+  "start": 1894,
+  "end": 1977,
+  "title": {
+   "ru": "Создание стратегий таргетинга и ретаргетинга",
+   "en": "Targeting and retargeting strategies",
+   "he": "אסטרטגיות טרגוט ורימרקטינג"
+  },
+  "description": {
+   "ru": "Аудитория, каналы, сообщения, настройка ретаргетинга и оптимизация кампаний, с пятью примерами стратегий.",
+   "en": "Audience, channels, messages, setting up retargeting and optimising campaigns, with five example strategies.",
+   "he": "קהל, ערוצים, מסרים, הגדרת רימרקטינג וייעול קמפיינים, עם חמש דוגמאות לאסטרטגיות."
+  },
+  "hero": "fig-039",
+  "keyItems": [
+   1926,
+   1927,
+   1932,
+   1933,
+   1947,
+   1959,
+   1964,
+   1971
+  ],
+  "subheads": [
+   1942,
+   1948,
+   1954,
+   1960,
+   1966
+  ],
+  "inserts": [
+   {
+    "after": 1929,
+    "text": {
+     "ru": "Ретаргетинг работает через пиксели и cookies, которые отслеживают посетителей сайта, — а это персональные данные. Во многих странах, в том числе в ЕС и Великобритании, рекламные cookies можно ставить только после согласия посетителя, поэтому на сайте нужен баннер согласия, который действительно блокирует пиксели до ответа, и понятная политика конфиденциальности. Кроме того, у каждой рекламной платформы свои правила для таргетинга; проверьте их и требования закона вашей страны до запуска.",
+     "en": "Retargeting works through pixels and cookies that track website visitors, and that is personal data. In many countries, including the EU and the UK, advertising cookies may be set only after the visitor consents, so your website needs a consent banner that really blocks the pixels until the visitor answers, and a clear privacy policy. Each ad platform also has its own targeting rules; check them and the requirements of your country's law before launching.",
+     "he": "רימרקטינג עובד באמצעות פיקסלים ועוגיות (cookies) שעוקבים אחרי מבקרי האתר, וזה מידע אישי. במדינות רבות, ובהן מדינות האיחוד האירופי ובריטניה, מותר להציב עוגיות פרסום רק אחרי שהמבקר הסכים, ולכן האתר צריך באנר הסכמה שבאמת חוסם את הפיקסלים עד לתשובה, ומדיניות פרטיות ברורה. בנוסף, לכל פלטפורמת פרסום יש כללי טרגוט משלה; בדקו אותם ואת דרישות החוק במדינה שלכם לפני ההשקה."
+    }
+   }
+  ]
+ },
+ {
+  "id": "3.9",
+  "slug": "swot-analysis",
+  "section": "marketing",
+  "start": 1978,
+  "end": 2128,
+  "title": {
+   "ru": "Проведение SWOT-анализа",
+   "en": "SWOT analysis",
+   "he": "ניתוח SWOT"
+  },
+  "description": {
+   "ru": "Цели, сильные и слабые стороны, возможности и угрозы, с пятью готовыми SWOT-анализами для дизайн-бизнеса.",
+   "en": "Goals, strengths, weaknesses, opportunities and threats, with five ready-made SWOT analyses for a design business.",
+   "he": "מטרות, חוזקות, חולשות, הזדמנויות ואיומים, עם חמישה ניתוחי SWOT מוכנים לעסק עיצוב."
+  },
+  "hero": "fig-040",
+  "boldLines": [
+   2031,
+   2035,
+   2039,
+   2043,
+   2049,
+   2053,
+   2057,
+   2061,
+   2068,
+   2072,
+   2076,
+   2080,
+   2087,
+   2091,
+   2095,
+   2099,
+   2106,
+   2110,
+   2114,
+   2118
+  ],
+  "subheads": [
+   2028,
+   2046,
+   2065,
+   2084,
+   2103
+  ],
+  "fixes": {
+   "2097": [
+    "Расширение клиентской базы",
+    "Расширение клиентской базы."
+   ],
+   "2098": [
+    "цифровизация процессов",
+    "цифровизация процессов."
+   ],
+   "2099": [
+    "Угрозы",
+    "Угрозы:"
+   ],
+   "2100": [
+    "-  Высокая",
+    "- Высокая"
+   ],
+   "2103": [
+    "5. SWOT-анализ",
+    "- SWOT-анализ"
+   ]
+  },
+  "note": {
+   "ru": "L2097–L2099: missing full stops and the colon after «Угрозы» added, as in the other SWOT examples; L2100 double space after the bullet removed; L2103 the stray number «5.» before the fifth example removed (the other four have none).",
+   "en": "L2097–L2099: missing full stops and the colon after «Угрозы» added, as in the other SWOT examples; L2100 double space after the bullet removed; L2103 the stray number «5.» before the fifth example removed (the other four have none).",
+   "he": "L2097–L2099: missing full stops and the colon after «Угрозы» added, as in the other SWOT examples; L2100 double space after the bullet removed; L2103 the stray number «5.» before the fifth example removed (the other four have none)."
+  }
+ },
+ {
+  "id": "3.10",
+  "slug": "semantic-core",
+  "section": "marketing",
+  "start": 2129,
+  "end": 2222,
+  "title": {
+   "ru": "Работа с семантическим ядром",
+   "en": "Working with a semantic core",
+   "he": "עבודה עם ליבה סמנטית"
+  },
+  "description": {
+   "ru": "Типы запросов, сбор и кластеризация ключевых слов, анализ конкурентов, оптимизация текстов и обновление ядра.",
+   "en": "Query types, collecting and clustering keywords, competitor analysis, optimising copy and updating the core.",
+   "he": "סוגי חיפושים, איסוף וקיבוץ מילות מפתח, ניתוח מתחרים, ייעול טקסטים ועדכון הליבה."
+  },
+  "hero": "fig-041",
+  "listItems": [
+   2147,
+   2148,
+   2149,
+   2150,
+   2151,
+   2157,
+   2158,
+   2159,
+   2161,
+   2162,
+   2163,
+   2183,
+   2184,
+   2185,
+   2186,
+   2187,
+   2191,
+   2192,
+   2193,
+   2194,
+   2195,
+   2204,
+   2205,
+   2206,
+   2208,
+   2209,
+   2210
+  ],
+  "boldLines": [
+   2156,
+   2160,
+   2203,
+   2207,
+   2173,
+   2198
+  ],
+  "keyItems": [
+   2168,
+   2169,
+   2214,
+   2215
+  ],
+  "replies": [
+   2174,
+   2199
+  ],
+  "subheads": [
+   2180,
+   2188,
+   2196,
+   2200,
+   2211
+  ],
+  "note": {
+   "ru": "L2163: «10 соток» оставлено как в книге.",
+   "en": "L2163: «10 соток» (a Russian land unit, 1 сотка = 100 m²) is given as \"1,000 m²\".",
+   "he": "L2163: «10 соток» (a Russian land unit, 1 сотка = 100 m²) is given as \"a dunam\" (1,000 m²)."
+  },
+  "inserts": [
+   {
+    "after": 2169,
+    "text": {
+     "ru": "В примере стоит 2024 год. Подставляйте в такие промпты текущий год и проверяйте «тренды» по свежим источникам: модель может выдать общие или устаревшие тенденции за актуальные.",
+     "en": "The example says 2024. Put the current year into such prompts and check \"trends\" against recent sources: a model may present generic or outdated trends as current ones.",
+     "he": "בדוגמה כתובה השנה 2024. הכניסו לפרומפטים כאלה את השנה הנוכחית ובדקו „מגמות” מול מקורות עדכניים: מודל עלול להציג מגמות כלליות או מיושנות כעדכניות."
+    }
+   },
+   {
+    "after": 2178,
+    "text": {
+     "ru": "ChatGPT не видит реальную частотность запросов: он предлагает правдоподобные фразы, но не знает, сколько людей их ищут и есть ли спрос вообще. Проверяйте ключевые слова в инструментах с данными о поиске — например, в Планировщике ключевых слов Google Ads, в Google Search Console для своего сайта, а для русскоязычного рынка в Яндекс Вордстате. Примеры в этом разделе — русскоязычные запросы с привязкой к Москве; собирайте ядро на языке и для города своих клиентов.",
+     "en": "ChatGPT cannot see real search volumes: it suggests plausible phrases but does not know how many people search for them or whether there is any demand at all. Check keywords in tools that have search data, for example the Google Ads Keyword Planner, Google Search Console for your own website, and Yandex Wordstat for the Russian-language market. The examples in this section are Russian-language queries tied to Moscow; build your core in your clients' language and for their city.",
+     "he": "ChatGPT לא רואה את נפחי החיפוש האמיתיים: הוא מציע ביטויים שנשמעים סבירים, אבל לא יודע כמה אנשים מחפשים אותם ואם יש להם ביקוש בכלל. בדקו את מילות המפתח בכלים שיש בהם נתוני חיפוש — למשל, מתכנן מילות המפתח של Google Ads ו-Google Search Console לאתר שלכם. הדוגמאות בחלק הזה הן חיפושים ברוסית שקשורים למוסקבה; בנו את הליבה בשפה של הלקוחות שלכם ועבור העיר שלהם."
+    }
+   }
+  ]
+ },
+ {
+  "id": "3.11",
+  "slug": "blogger-pitch",
+  "section": "marketing",
+  "start": 2223,
+  "end": 2290,
+  "title": {
+   "ru": "Создание подачи для блогеров",
+   "en": "Writing a pitch to bloggers",
+   "he": "כתיבת פנייה לבלוגרים"
+  },
+  "description": {
+   "ru": "Изучение блогера, персональное обращение, предложение, выгоды и призыв к действию, с пятью готовыми подачами.",
+   "en": "Studying the blogger, a personal opening, the offer, the benefits and a call to action, with five ready-made pitches.",
+   "he": "לימוד הבלוגר, פתיח אישי, ההצעה, התועלת וקריאה לפעולה, עם חמש פניות מוכנות."
+  },
+  "hero": "fig-042",
+  "replies": [
+   2237,
+   2242,
+   2247,
+   2252,
+   2257,
+   2258,
+   2259,
+   2263,
+   2264,
+   2265,
+   2269,
+   2270,
+   2271,
+   2275,
+   2276,
+   2277,
+   2281,
+   2282,
+   2283
+  ],
+  "boldLines": [
+   2236,
+   2241,
+   2246,
+   2251
+  ],
+  "subheads": [
+   2254,
+   2260,
+   2266,
+   2272,
+   2278
+  ],
+  "fixes": {
+   "2224": [
+    "заинтересуетесь ли вы блогера",
+    "заинтересуете ли вы блогера"
+   ]
+  },
+  "note": {
+   "ru": "L2224: typo «заинтересуетесь ли вы блогера» → «заинтересуете ли вы блогера».",
+   "en": "L2224: typo «заинтересуетесь ли вы блогера» → «заинтересуете ли вы блогера».",
+   "he": "L2224: typo «заинтересуетесь ли вы блогера» → «заинтересуете ли вы блогера»."
+  },
+  "inserts": [
+   {
+    "after": 2237,
+    "text": {
+     "ru": "В примере стоит 2024 год. Подставляйте в такие промпты текущий год и проверяйте «тренды» по свежим источникам: модель может выдать общие или устаревшие тенденции за актуальные.",
+     "en": "The example says 2024. Put the current year into such prompts and check \"trends\" against recent sources: a model may present generic or outdated trends as current ones.",
+     "he": "בדוגמה כתובה השנה 2024. הכניסו לפרומפטים כאלה את השנה הנוכחית ובדקו „מגמות” מול מקורות עדכניים: מודל עלול להציג מגמות כלליות או מיושנות כעדכניות."
+    }
+   },
+   {
+    "after": 2283,
+    "kind": "update",
+    "checked": "2026-12-08",
+    "source": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+    "text": {
+     "ru": "Если блогер получает от вас деньги, бесплатные услуги, скидку или другую выгоду, его публикация — это реклама, и её нужно ясно обозначить. Американская FTC, например, требует раскрывать связь с брендом прямо в самой публикации так, чтобы её было трудно не заметить, — не только в профиле, не под «ещё» и не среди хештегов; встроенной метки платформы самой по себе недостаточно. Обговорите маркировку в подаче и в договоре и проверьте правила своей страны.",
+     "en": "If a blogger gets money, free services, a discount or any other benefit from you, their post is advertising and must be clearly labelled. The US FTC, for example, requires the relationship with the brand to be disclosed in the post itself, where it is hard to miss: not only in the profile, not behind \"more\" and not among hashtags; a platform's built-in label alone is not enough. Agree on the labelling in your pitch and in the contract, and check the rules in your country.",
+     "he": "אם בלוגר מקבל מכם כסף, שירותים בחינם, הנחה או כל תועלת אחרת, הפוסט שלו הוא פרסומת וצריך לסמן אותו בבירור. ה-FTC האמריקאית, למשל, דורשת לחשוף את הקשר עם המותג בתוך הפוסט עצמו, במקום שקשה לפספס — לא רק בפרופיל, לא מאחורי „עוד” ולא בין ההאשטגים; התווית המובנית של הפלטפורמה לבדה לא מספיקה. סכמו את הסימון כבר בפנייה ובחוזה, ובדקו את הכללים במדינה שלכם."
+    }
+   }
+  ]
  }
 ]

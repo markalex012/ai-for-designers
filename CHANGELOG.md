@@ -2,6 +2,15 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-08 — Part 3 complete (modules 3.7–3.11)
+### Added
+- Modules 3.7 Customer Journey Map, 3.8 Targeting and retargeting, 3.9 SWOT analysis, 3.10 Semantic core, 3.11 Blogger pitch, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-038–fig-042.
+- Update note (checked 2026-12-08, source: FTC "Disclosures 101 for Social Media Influencers"): paid or gifted posts must disclose the brand relationship in the post itself, hard to miss; a platform label alone is not enough (3.11).
+- New blocks: check an AI-made CJM against real enquiries, drop-off points and reviews (3.7); retargeting pixels and cookies are personal data, consent banner that blocks them, platform rules (3.8); ChatGPT has no real search volumes, use keyword tools, build the core for your clients' language and city (3.10); current year in trend examples (3.10, 3.11).
+- Source fixes recorded in source comments: L2097–L2100 missing punctuation and double space, L2103 stray "5." (3.9); L2224 typo «заинтересуетесь» → «заинтересуете» (3.11). EN/HE give «10 соток» (L2163) as 1,000 m² / a dunam.
+### Tested
+- `npm run build`: locale parity (97 modules × 3 locales), publication guard (482 files), Pagefind 354 pages. Coverage script: every source line of 3.7–3.11 present in RU. Browser: S09 lists 3.1…3.11 in order; EN 3.11 update note with source link; HE 3.9 at 375 px without horizontal overflow. Book mentioned only in the footer (other hits: the verb "book").
+
 ## 2026-12-08 — Part 3, batch 1 (Marketing, modules 3.1–3.6)
 ### Added
 - Section S09 "Marketing for Designers": intro (Book, L1444–L1452, no figure; phrases naming the book replaced by "this section", recorded in a source comment) and modules 3.1 Building a marketing strategy, 3.2 Running CustDev, 3.3 Creating a USP, 3.4 Creating ads, 3.5 Audience segmentation, 3.6 Creating buyer personas, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-034–fig-037.

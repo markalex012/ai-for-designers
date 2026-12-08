@@ -385,6 +385,61 @@
   "approved": "2026-12-07"
  },
  {
+  "id": "fig-038",
+  "alt": {
+   "en": "Dark loft kitchen with brick walls, black cabinets, a long wooden-topped island with bar stools and industrial pendant lamps",
+   "he": "מטבח לופט כהה עם קירות לבנים, ארונות שחורים, אי ארוך עם משטח עץ וכיסאות בר ומנורות תלייה תעשייתיות",
+   "ru": "Тёмная кухня-лофт с кирпичными стенами, чёрными шкафами, длинным островом с деревянной столешницей, барными стульями и промышленными подвесными лампами"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-039",
+  "alt": {
+   "en": "Loft kitchen with brick walls, open metal shelving, a wooden island with stools and tall windows onto greenery",
+   "he": "מטבח לופט עם קירות לבנים, מדפי מתכת פתוחים, אי מעץ עם שרפרפים וחלונות גבוהים אל ירק",
+   "ru": "Кухня-лофт с кирпичными стенами, открытыми металлическими стеллажами, деревянным островом со стульями и высокими окнами в зелень"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-040",
+  "alt": {
+   "en": "Kitchen with blue cabinets, white subway tiles, a row of metal pendant lamps and a long wooden dining table",
+   "he": "מטבח עם ארונות כחולים, אריחי מטרו לבנים, שורת מנורות תלייה ממתכת ושולחן אוכל ארוך מעץ",
+   "ru": "Кухня с синими шкафами, белой плиткой «кабанчик», рядом металлических подвесных ламп и длинным деревянным обеденным столом"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-041",
+  "alt": {
+   "en": "Bright kitchen with blue cabinets, open wooden shelves with jars, industrial pendant lamps and a wooden table with chairs",
+   "he": "מטבח בהיר עם ארונות כחולים, מדפי עץ פתוחים עם צנצנות, מנורות תלייה תעשייתיות ושולחן עץ עם כיסאות",
+   "ru": "Светлая кухня с синими шкафами, открытыми деревянными полками с банками, промышленными подвесными лампами и деревянным столом со стульями"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-042",
+  "alt": {
+   "en": "Living room corner with a charcoal wall and a mustard-yellow panel, a grey sofa with yellow cushions and a round black coffee table",
+   "he": "פינת סלון עם קיר בצבע פחם ופס בצבע חרדל, ספה אפורה עם כריות צהובות ושולחן קפה עגול שחור",
+   "ru": "Уголок гостиной с графитовой стеной и горчично-жёлтой панелью, серым диваном с жёлтыми подушками и круглым чёрным столиком"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
   "id": "fig-055",
   "alt": {
    "en": "Pop-art style living room with an orange leather sofa and bold, colourful decor",

@@ -1,0 +1,150 @@
+---
+id: "A8"
+section: gpt-agents
+title: "How an agent updates its knowledge"
+description: "Ten mechanisms: database, fine-tuning, APIs, feedback, trends, monitoring and manual tuning."
+sourceLines: L7954-L7997
+origin: book
+hero: fig-127
+order: 204
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L7955">
+
+Updating an agent's knowledge is a key process that keeps it current and useful in a constantly changing environment. Let's look at several approaches and mechanisms that can be used to update a GPT agent's knowledge regularly.
+
+</Block>
+
+## 1. Periodic database updates
+
+<Block origin="book" lines="L7957-L7959">
+
+The simplest way to update knowledge is to regularly add new data to the database the agent uses to generate answers.
+
+- **Adding new articles, blogs and books:** Regularly loading and processing new text materials keeps the agent aware of the latest trends and recommendations.
+- **Adding data on products and materials:** Updating catalogues of furniture, materials and decor lets the agent recommend current offers and solutions.
+
+</Block>
+
+## 2. Fine-tuning the model
+
+<Block origin="book" lines="L7961-L7963">
+
+Fine-tuning the model on new data helps the agent understand specific topics and updated knowledge better.
+
+- **Regular training on new datasets:** For example, the agent can be periodically fine-tuned on fresh data containing information about current styles and trends in design.
+- **Using data on interactions with users:** Analysing successful scenarios and updating models based on real conversations with users.
+
+</Block>
+
+<Block origin="new" lines="after L7963">
+
+<UpdateNote checked="2026-12-08" source="https://developers.openai.com/api/docs/guides/supervised-fine-tuning">
+
+OpenAI is winding down fine-tuning: the platform is closed to new users, and existing customers can create training jobs until 15 December 2026. For design knowledge and your projects, knowledge files and search over them are usually enough — see [module 6.14](../training-on-your-data/).
+
+</UpdateNote>
+
+</Block>
+
+## 3. Integration with external data sources and APIs
+
+<Block origin="book" lines="L7965-L7967">
+
+The agent can be integrated with data sources that update automatically:
+
+- **Connecting to design platforms and services:** For example, integration with Pinterest, Houzz or other platforms that contain current design examples and trends.
+- **Integration with catalogues of materials and products:** The agent can connect to the APIs of furniture and materials suppliers to get information about new products.
+
+</Block>
+
+## 4. Machine learning and self-learning
+
+<Block origin="book" lines="L7969-L7971">
+
+Modern models can independently analyse and "study" new data coming from external sources:
+
+- **Learning from user requests:** The agent can analyse new user requests to understand their needs and take this into account later.
+- **Self-learning from experience:** The agent can automatically adjust its recommendations based on which of them users accepted and which they rejected.
+
+</Block>
+
+<Block origin="new" lines="after L7971">
+
+Important: an agent does not remember feedback or learn by itself. The model does not change from conversations — "learning from feedback" means that you collect ratings and use them to edit the instructions, examples and knowledge files. More in [module 6.6](../learning-from-real-data/).
+
+</Block>
+
+## 5. User feedback
+
+<Block origin="book" lines="L7973-L7975">
+
+User feedback helps the agent improve its recommendations and answers:
+
+- **Rating answers:** Users can leave feedback on the quality of the agent's suggestions (for example, "Useful advice" or "Outdated information"). These ratings can be used to adjust the agent's work.
+- **Analysing reviews:** If many users point out that certain scenarios or knowledge need improvement, these aspects can be refined.
+
+</Block>
+
+## 6. Analysing trends and news
+
+<Block origin="book" lines="L7977-L7979">
+
+The agent can connect to news sources and analytics platforms to track trends:
+
+- **Analysing news feeds and trends:** For example, the agent can track changes in interior design, new technologies and materials through news aggregators and analytical reports.
+- **Regular trend reports:** Automated reports that aggregate fresh data and update the agent's internal knowledge base.
+
+</Block>
+
+## 7. Setting up constant monitoring and automatic updates
+
+<Block origin="book" lines="L7981-L7983">
+
+You can set up an automatic process that regularly updates the knowledge base:
+
+- **Data monitoring scripts and programs:** Using automatic scripts that load new data from specified sources.
+- **Automatic data loading through APIs:** Regular requests to data sources followed by knowledge base updates.
+
+</Block>
+
+## 8. Learning from the company's own data
+
+<Block origin="book" lines="L7985-L7987">
+
+If the agent works in a company, it is important that it knows the internal processes and approaches:
+
+- **Updating internal data:** For example, the company's instructions, standards and processes, which may change over time.
+- **Analysing successful projects and cases:** Training on data from real projects the company has completed, so that the agent can suggest proven solutions.
+
+</Block>
+
+## 9. Setting up personalised learning
+
+<Block origin="book" lines="L7989-L7991">
+
+The agent can adapt to specific clients or tasks:
+
+- **Taking client preferences into account:** The agent can update its knowledge of specific clients' preferences (for example, favourite styles and materials) and offer personalised solutions.
+- **Studying specific requests:** If the company launches new services or products, the agent can learn the specifics of using and implementing them.
+
+</Block>
+
+## 10. Manual adjustment and scenario tuning
+
+<Block origin="book" lines="L7993-L7996">
+
+Periodic review and adjustment of scenarios also matter:
+
+- **Updating answers based on feedback:** Adding new answer templates and recommendations based on an analysis of interactions with users.
+- **Adjusting or adding scenarios:** Including new scenarios as client needs or industry trends change.
+
+Updating a GPT agent's knowledge is a multi-stage process that includes both automatic and manual approaches. Constantly adding new data, fine-tuning on fresh datasets, analysing user preferences and integrating with current sources keep the agent as useful and relevant as possible.
+
+</Block>

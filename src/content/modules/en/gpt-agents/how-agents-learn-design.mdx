@@ -1,0 +1,124 @@
+---
+id: "A6"
+section: gpt-agents
+title: "How an agent can learn design"
+description: "Seven approaches: materials, fine-tuning, feedback, external sources, client data and case studies."
+sourceLines: L7867-L7899
+origin: book
+order: 202
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L7868">
+
+A GPT agent can learn design through various methods and approaches. Learning happens by giving the agent data that includes text descriptions, project examples, expert recommendations and information about trends. Here is how you can organise an agent's learning in design:
+
+</Block>
+
+## 1. Using training data and text materials
+
+<Block origin="book" lines="L7870-L7873">
+
+The main way a GPT agent learns is by loading and processing large amounts of text data:
+
+- **Design knowledge bases:** The agent can learn from articles, blogs, textbooks and books on interior design. These can be materials on styles, colour palettes, zoning principles and choosing materials.
+- **Descriptions of successful projects:** Examples of real projects with descriptions of how they were done, their difficulty and approaches help the agent understand how to apply theory in practice.
+- **Trends and news:** Regularly updating the data with the latest trends and new furniture and materials will help the agent stay current.
+
+</Block>
+
+## 2. Fine-tuning the model on specific data
+
+<Block origin="book" lines="L7875-L7878">
+
+For more specialised knowledge, the agent can be fine-tuned on specific data:
+
+- **Client projects:** Uploading descriptions of completed projects, design briefs and client feedback will help the agent understand real needs better.
+- **Topic knowledge bases:** You can give the agent specific data on particular styles (Scandinavian, loft, etc.) so that it better understands the features of each.
+- **Guidance on materials and colours:** Information about the properties of materials, how they combine and how they are used in different conditions lets the agent give more precise recommendations.
+
+</Block>
+
+<Block origin="new" lines="after L7878">
+
+<UpdateNote checked="2026-12-08" source="https://developers.openai.com/api/docs/guides/supervised-fine-tuning">
+
+OpenAI is winding down fine-tuning: the platform is closed to new users, and existing customers can create training jobs until 15 December 2026. For design knowledge and your projects, knowledge files and search over them are usually enough — see [module 6.14](../training-on-your-data/).
+
+</UpdateNote>
+
+</Block>
+
+## 3. Interactive learning through feedback
+
+<Block origin="book" lines="L7880-L7882">
+
+A GPT agent can improve its knowledge and skills by analysing feedback and interactions with users:
+
+- **User feedback:** The agent can remember successful solutions and adjust its recommendations based on the feedback it receives. If users say the agent's advice was useful, this helps the agent understand which approaches work.
+- **Analysing client preferences:** The agent can take clients' preferences into account, such as favourite styles, colours and preferred materials, and adapt its recommendations to the specific request.
+
+</Block>
+
+<Block origin="new" lines="after L7882">
+
+Important: an agent does not remember feedback or learn by itself. The model does not change from conversations — "learning from feedback" means that you collect ratings and use them to edit the instructions, examples and knowledge files. More in [module 6.6](../learning-from-real-data/).
+
+</Block>
+
+## 4. Integration with external data sources
+
+<Block origin="book" lines="L7884-L7886">
+
+The agent can be integrated with external databases and platforms that contain current design data:
+
+- **Design platform APIs:** Integration with platforms such as Pinterest, Houzz or specialised design sites lets the agent use images and project examples for learning.
+- **Connecting to databases of materials and furniture:** The agent can analyse catalogues of current products and suggest them as recommendations.
+
+</Block>
+
+<Block origin="new" lines="after L7886">
+
+Images and projects on Pinterest, Houzz and other sites belong to their authors. Before connecting such services or giving their materials to an agent, check the service's terms of use and the rights to the images.
+
+</Block>
+
+## 5. Using data about clients and their preferences
+
+<Block origin="book" lines="L7888-L7890">
+
+The agent can learn from working with real clients:
+
+- **Personalised learning:** Knowing which styles and solutions clients choose most often helps the agent adapt its suggestions. For example, if most clients prefer minimalism, the agent can suggest solutions in that style more often.
+- **Collecting and analysing preferences:** The agent can ask clients clarifying questions and remember their answers in order to offer more precise and relevant options in the future.
+
+</Block>
+
+## 6. Machine learning and data analysis algorithms
+
+<Block origin="book" lines="L7892-L7894">
+
+Advanced approaches use machine learning algorithms:
+
+- **Classifying styles and design elements:** The agent can learn to recognise styles and design elements in images and text descriptions, which helps it understand which components belong to a particular style.
+- **Analysing successful projects:** Machine learning lets the agent analyse successful design solutions and find common features that can be used to create new projects.
+
+</Block>
+
+## 7. Examples and case studies for learning
+
+<Block origin="book" lines="L7896-L7899">
+
+The agent can "break down" real cases and suggest solutions:
+
+- **Virtual master classes:** Create scenarios in which the agent analyses a project and gives advice on how to improve it. This approach improves its ability to analyse and think creatively.
+- **Solving design problems:** The agent can be trained on tasks that require solving specific problems (for example, how to make a small space cosy and functional).
+
+For an agent to become a competent designer, it is important to combine different learning methods: from loading theoretical data to interactive analysis and feedback. Regularly updating the knowledge base and adding data on current trends and materials will make its advice more accurate and useful.
+
+</Block>

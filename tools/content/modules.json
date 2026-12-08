@@ -2313,5 +2313,188 @@
     }
    }
   ]
+ },
+ {
+  "id": "A6",
+  "slug": "how-agents-learn-design",
+  "section": "gpt-agents",
+  "order": 202,
+  "start": 7867,
+  "end": 7899,
+  "title": {
+   "ru": "Как агент может обучаться дизайну",
+   "en": "How an agent can learn design",
+   "he": "איך סוכן יכול ללמוד עיצוב"
+  },
+  "description": {
+   "ru": "Семь подходов: материалы, дообучение, обратная связь, внешние источники, данные клиентов и кейсы.",
+   "en": "Seven approaches: materials, fine-tuning, feedback, external sources, client data and case studies.",
+   "he": "שבע גישות: חומרים, אימון נוסף, משוב, מקורות חיצוניים, נתוני לקוחות ומקרי בוחן."
+  },
+  "headings": [
+   7869,
+   7874,
+   7879,
+   7883,
+   7887,
+   7891,
+   7895
+  ],
+  "inserts": [
+   {
+    "after": 7878,
+    "kind": "update",
+    "checked": "2026-12-08",
+    "source": "https://developers.openai.com/api/docs/guides/supervised-fine-tuning",
+    "text": {
+     "ru": "Дообучение (fine-tuning) у OpenAI сворачивается: платформа закрыта для новых пользователей, а действующие клиенты могут создавать задачи обучения до 15 декабря 2026 года. Для знаний о дизайне и ваших проектах обычно хватает файлов знаний и поиска по ним — см. [модуль 6.14](../training-on-your-data/).",
+     "en": "OpenAI is winding down fine-tuning: the platform is closed to new users, and existing customers can create training jobs until 15 December 2026. For design knowledge and your projects, knowledge files and search over them are usually enough — see [module 6.14](../training-on-your-data/).",
+     "he": "OpenAI מצמצמת את ה-fine-tuning: הפלטפורמה סגורה למשתמשים חדשים, ולקוחות קיימים יכולים ליצור משימות אימון עד 15 בדצמבר 2026. לידע על עיצוב ועל הפרויקטים שלכם בדרך כלל מספיקים קבצי ידע וחיפוש בהם — ראו [מודול 6.14](../training-on-your-data/)."
+    }
+   },
+   {
+    "after": 7882,
+    "text": {
+     "ru": "Важно: агент не запоминает отзывы и не учится сам по себе. Модель не меняется от разговоров — «обучение на обратной связи» означает, что вы собираете оценки и по ним правите инструкции, примеры и файлы знаний. Подробнее — в [модуле 6.6](../learning-from-real-data/).",
+     "en": "Important: an agent does not remember feedback or learn by itself. The model does not change from conversations — \"learning from feedback\" means that you collect ratings and use them to edit the instructions, examples and knowledge files. More in [module 6.6](../learning-from-real-data/).",
+     "he": "חשוב: הסוכן לא זוכר משוב ולא לומד מעצמו. המודל לא משתנה משיחות — „למידה ממשוב” פירושה שאתם אוספים דירוגים ולפיהם מעדכנים את ההוראות, הדוגמאות וקבצי הידע. עוד ב[מודול 6.6](../learning-from-real-data/)."
+    }
+   },
+   {
+    "after": 7886,
+    "text": {
+     "ru": "Изображения и проекты с Pinterest, Houzz и других сайтов принадлежат их авторам. Прежде чем подключать такие сервисы или загружать их материалы агенту, проверьте условия использования сервиса и права на изображения.",
+     "en": "Images and projects on Pinterest, Houzz and other sites belong to their authors. Before connecting such services or giving their materials to an agent, check the service's terms of use and the rights to the images.",
+     "he": "תמונות ופרויקטים ב-Pinterest, ב-Houzz ובאתרים אחרים שייכים ליוצרים שלהם. לפני שמחברים שירותים כאלה או מעלים לסוכן חומרים מהם, בדקו את תנאי השימוש של השירות ואת הזכויות בתמונות."
+    }
+   }
+  ]
+ },
+ {
+  "id": "A7",
+  "slug": "agent-learning-setup",
+  "section": "gpt-agents",
+  "order": 203,
+  "start": 7900,
+  "end": 7953,
+  "title": {
+   "ru": "Как настроить агента для обучения",
+   "en": "Setting up an agent for learning",
+   "he": "איך להגדיר סוכן ללמידה"
+  },
+  "description": {
+   "ru": "Десять шагов: цели, данные, fine-tuning, сценарии, источники, обратная связь, тесты и запуск.",
+   "en": "Ten steps: goals, data, fine-tuning, scenarios, sources, feedback, testing and launch.",
+   "he": "עשרה שלבים: מטרות, נתונים, fine-tuning, תרחישים, מקורות, משוב, בדיקות והשקה."
+  },
+  "headings": [
+   7902,
+   7908,
+   7914,
+   7926,
+   7930,
+   7934,
+   7938,
+   7942,
+   7946,
+   7950
+  ],
+  "hero": "fig-126",
+  "skip": [
+   7920,
+   7921
+  ],
+  "boldLines": [
+   7919
+  ],
+  "code": [
+   {
+    "start": 7922,
+    "end": 7925,
+    "lang": "json",
+    "indent": {
+     "7923": 2,
+     "7924": 2
+    }
+   }
+  ],
+  "note": {
+   "ru": "Copy-paste artefacts \"json\" and \"Copy code\" (L7920–L7921) are dropped; the JSON block itself is kept as in the source.",
+   "en": "Copy-paste artefacts \"json\" and \"Copy code\" (L7920–L7921) are dropped.",
+   "he": "Copy-paste artefacts \"json\" and \"Copy code\" (L7920–L7921) are dropped."
+  },
+  "inserts": [
+   {
+    "after": 7925,
+    "kind": "update",
+    "checked": "2026-12-08",
+    "source": "https://developers.openai.com/api/docs/guides/supervised-fine-tuning",
+    "text": {
+     "ru": "Формат «prompt / completion» из этого примера устарел: в текущей документации OpenAI обучающие примеры записываются в формате чата — массив messages с репликами пользователя и ассистента, по одному примеру на строку JSONL. Само дообучение OpenAI сворачивает: новые задачи действующие клиенты могут создавать до 15 декабря 2026 года. Для советов по стилям и материалам обычно хватает файлов знаний — см. [модуль 6.14](../training-on-your-data/).",
+     "en": "The \"prompt / completion\" format in this example is outdated: in OpenAI's current documentation, training examples use the chat format — a messages array with user and assistant turns, one example per JSONL line. OpenAI is also winding down fine-tuning itself: existing customers can create new jobs until 15 December 2026. For advice on styles and materials, knowledge files are usually enough — see [module 6.14](../training-on-your-data/).",
+     "he": "הפורמט „prompt / completion” בדוגמה הזאת מיושן: בתיעוד העדכני של OpenAI דוגמאות האימון נכתבות בפורמט צ'אט — מערך messages עם תורות של המשתמש והעוזר, דוגמה אחת בכל שורת JSONL. את ה-fine-tuning עצמו OpenAI מצמצמת: לקוחות קיימים יכולים ליצור משימות חדשות עד 15 בדצמבר 2026. לעצות על סגנונות וחומרים בדרך כלל מספיקים קבצי ידע — ראו [מודול 6.14](../training-on-your-data/)."
+    }
+   },
+   {
+    "after": 7941,
+    "text": {
+     "ru": "Важно: агент не запоминает отзывы и не учится сам по себе. Модель не меняется от разговоров — «обучение на обратной связи» означает, что вы собираете оценки и по ним правите инструкции, примеры и файлы знаний. Подробнее — в [модуле 6.6](../learning-from-real-data/).",
+     "en": "Important: an agent does not remember feedback or learn by itself. The model does not change from conversations — \"learning from feedback\" means that you collect ratings and use them to edit the instructions, examples and knowledge files. More in [module 6.6](../learning-from-real-data/).",
+     "he": "חשוב: הסוכן לא זוכר משוב ולא לומד מעצמו. המודל לא משתנה משיחות — „למידה ממשוב” פירושה שאתם אוספים דירוגים ולפיהם מעדכנים את ההוראות, הדוגמאות וקבצי הידע. עוד ב[מודול 6.6](../learning-from-real-data/)."
+    }
+   }
+  ]
+ },
+ {
+  "id": "A8",
+  "slug": "agent-knowledge-updates",
+  "section": "gpt-agents",
+  "order": 204,
+  "start": 7954,
+  "end": 7997,
+  "title": {
+   "ru": "Как агент обновляет свои знания",
+   "en": "How an agent updates its knowledge",
+   "he": "איך סוכן מעדכן את הידע שלו"
+  },
+  "description": {
+   "ru": "Десять механизмов: база данных, дообучение, API, обратная связь, тренды, мониторинг и ручная настройка.",
+   "en": "Ten mechanisms: database, fine-tuning, APIs, feedback, trends, monitoring and manual tuning.",
+   "he": "עשרה מנגנונים: מאגר נתונים, אימון נוסף, API, משוב, מגמות, ניטור וכוונון ידני."
+  },
+  "headings": [
+   7956,
+   7960,
+   7964,
+   7968,
+   7972,
+   7976,
+   7980,
+   7984,
+   7988,
+   7992
+  ],
+  "hero": "fig-127",
+  "inserts": [
+   {
+    "after": 7963,
+    "kind": "update",
+    "checked": "2026-12-08",
+    "source": "https://developers.openai.com/api/docs/guides/supervised-fine-tuning",
+    "text": {
+     "ru": "Дообучение (fine-tuning) у OpenAI сворачивается: платформа закрыта для новых пользователей, а действующие клиенты могут создавать задачи обучения до 15 декабря 2026 года. Для знаний о дизайне и ваших проектах обычно хватает файлов знаний и поиска по ним — см. [модуль 6.14](../training-on-your-data/).",
+     "en": "OpenAI is winding down fine-tuning: the platform is closed to new users, and existing customers can create training jobs until 15 December 2026. For design knowledge and your projects, knowledge files and search over them are usually enough — see [module 6.14](../training-on-your-data/).",
+     "he": "OpenAI מצמצמת את ה-fine-tuning: הפלטפורמה סגורה למשתמשים חדשים, ולקוחות קיימים יכולים ליצור משימות אימון עד 15 בדצמבר 2026. לידע על עיצוב ועל הפרויקטים שלכם בדרך כלל מספיקים קבצי ידע וחיפוש בהם — ראו [מודול 6.14](../training-on-your-data/)."
+    }
+   },
+   {
+    "after": 7971,
+    "text": {
+     "ru": "Важно: агент не запоминает отзывы и не учится сам по себе. Модель не меняется от разговоров — «обучение на обратной связи» означает, что вы собираете оценки и по ним правите инструкции, примеры и файлы знаний. Подробнее — в [модуле 6.6](../learning-from-real-data/).",
+     "en": "Important: an agent does not remember feedback or learn by itself. The model does not change from conversations — \"learning from feedback\" means that you collect ratings and use them to edit the instructions, examples and knowledge files. More in [module 6.6](../learning-from-real-data/).",
+     "he": "חשוב: הסוכן לא זוכר משוב ולא לומד מעצמו. המודל לא משתנה משיחות — „למידה ממשוב” פירושה שאתם אוספים דירוגים ולפיהם מעדכנים את ההוראות, הדוגמאות וקבצי הידע. עוד ב[מודול 6.6](../learning-from-real-data/)."
+    }
+   }
+  ]
  }
 ]

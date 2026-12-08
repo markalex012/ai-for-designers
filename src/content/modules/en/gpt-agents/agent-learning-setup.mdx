@@ -1,0 +1,169 @@
+---
+id: "A7"
+section: gpt-agents
+title: "Setting up an agent for learning"
+description: "Ten steps: goals, data, fine-tuning, scenarios, sources, feedback, testing and launch."
+sourceLines: L7900-L7953
+origin: book
+hero: fig-126
+order: 203
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+{/* Copy-paste artefacts "json" and "Copy code" (L7920–L7921) are dropped. */}
+
+<Block origin="book" lines="L7901">
+
+Setting up an agent for learning involves several stages, from preparing data to configuring interaction algorithms. Here is a step-by-step process for creating and configuring a GPT agent that will learn and adapt to design tasks:
+
+</Block>
+
+## 1. Defining the learning goal and tasks
+
+<Block origin="book" lines="L7903-L7907">
+
+Before starting the setup, it is important to define:
+
+- What knowledge and skills should the agent acquire?
+- What information should it study (theory, examples, case studies)?
+- **What role will the agent play:** consultant, mentor, creative idea generator, etc.?
+
+For example, the goal might be: "The agent should help clients choose an interior style, materials and furniture, taking into account their preferences and the latest trends."
+
+</Block>
+
+## 2. Preparing training data
+
+<Block origin="book" lines="L7909-L7913">
+
+To train the agent you will need text and visual data. Here are some examples:
+
+- **Text data:** design books, articles, blogs, knowledge bases, project descriptions.
+- **Examples of successful cases:** information about completed projects, including a description of the style, materials and other elements.
+- **Current data:** databases of materials and furniture, current design trends.
+
+This data can be collected as texts or integrated through the APIs of external resources.
+
+</Block>
+
+## 3. Setting up the training process (fine-tuning)
+
+<Block origin="book" lines="L7915-L7919">
+
+To adapt the agent to your needs, fine-tuning is used (additional training of the model on specific data). This requires:
+
+- Preparing data in a format the model supports (JSONL, text files, etc.).
+- Labelling the data with examples of correct answers, recommendations and interaction scenarios.
+- Running the model training on this data, followed by testing.
+
+**Example data structure**
+
+</Block>
+
+<Block origin="book" lines="L7922-L7925">
+
+```json
+{
+  "prompt": "Which materials are best for a Scandinavian-style interior?",
+  "completion": "For the Scandinavian style, natural materials work best: light-coloured wood, cotton and linen for textiles, glass and ceramics. These materials create a feeling of warmth and cosiness."
+}
+```
+
+</Block>
+
+<Block origin="new" lines="after L7925">
+
+<UpdateNote checked="2026-12-08" source="https://developers.openai.com/api/docs/guides/supervised-fine-tuning">
+
+The "prompt / completion" format in this example is outdated: in OpenAI's current documentation, training examples use the chat format — a messages array with user and assistant turns, one example per JSONL line. OpenAI is also winding down fine-tuning itself: existing customers can create new jobs until 15 December 2026. For advice on styles and materials, knowledge files are usually enough — see [module 6.14](../training-on-your-data/).
+
+</UpdateNote>
+
+</Block>
+
+## 4. Setting up interaction scenarios
+
+<Block origin="book" lines="L7927-L7929">
+
+After training, it is important to set up the scenarios the agent will use when talking to users:
+
+- **Conversation scenarios:** a sequence of questions and answers that clarifies the client's wishes and leads to recommendations.
+- **Conditional scenarios:** logic in which the agent changes its behaviour depending on the user's answers. For example, if the client chooses a certain style, the agent adapts its recommendations to that choice.
+
+</Block>
+
+## 5. Integrating data sources for constant updates
+
+<Block origin="book" lines="L7931-L7933">
+
+To keep the agent current, you need to set up integration with external sources:
+
+- **Furniture and materials catalogue APIs:** the agent can use current data on available products and materials.
+- **Analysing trends and news:** regularly updating the agent's knowledge base with new trends and technologies in design.
+
+</Block>
+
+## 6. Adding feedback mechanisms
+
+<Block origin="book" lines="L7935-L7937">
+
+For the agent to keep learning and improving, it is important to set up feedback collection:
+
+- **Rating interactions:** clients can leave reviews of the agent's work, which are taken into account in its further training.
+- **Analysing mistakes and adjusting scenarios:** if the agent gives wrong or irrelevant advice, this can be fixed by correcting its database and scenarios.
+
+</Block>
+
+## 7. Setting up adaptive learning
+
+<Block origin="book" lines="L7939-L7941">
+
+After the initial setup, the agent can improve its knowledge as it works:
+
+- **Analysing user preferences:** based on how often certain scenarios or requests are used, the agent can automatically adjust to typical requests.
+- **Automatic knowledge base updates:** periodic loading of new data or training based on user requests.
+
+</Block>
+
+<Block origin="new" lines="after L7941">
+
+Important: an agent does not remember feedback or learn by itself. The model does not change from conversations — "learning from feedback" means that you collect ratings and use them to edit the instructions, examples and knowledge files. More in [module 6.6](../learning-from-real-data/).
+
+</Block>
+
+## 8. Testing and adjusting
+
+<Block origin="book" lines="L7943-L7945">
+
+Constant testing and analysis of the agent's results will help improve it:
+
+- **A/B testing:** checking which scenarios or approaches work better for achieving the goals.
+- **Testing with real users:** collecting data on how useful the agent's recommendations and advice are.
+
+</Block>
+
+## 9. Integration with analytics systems
+
+<Block origin="book" lines="L7947-L7949">
+
+Connecting analytics tools lets you track how effective the agent is:
+
+- **Performance metrics:** the number of successful interactions, the number of returning clients, etc.
+- **Content analysis:** tracking the requests to which the agent most often gives useful answers.
+
+</Block>
+
+## 10. Launch and regular updates
+
+<Block origin="book" lines="L7951-L7952">
+
+After setup and testing, the agent is ready to work. But remember that a successful agent is one that is constantly updated and keeps learning. Regularly adding new data, adapting to changing trends and analysing results are the key to its effectiveness.
+
+Creating a role-play designer agent is a multi-stage process that requires not only loading knowledge but also constantly updating and analysing the agent's work. A well-configured learning process, current data and a flexible approach to setting up scenarios will make your agent a valuable design assistant.
+
+</Block>

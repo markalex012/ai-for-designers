@@ -2,6 +2,15 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-08 — Appendices A6–A8
+### Added
+- A6 How an agent learns design, A7 Setting up an agent for learning, A8 How an agent updates its knowledge, in S14 after A5 (`order: 202–204`), EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-126, fig-127.
+- Update notes (checked 2026-12-08, source: OpenAI supervised fine-tuning guide): the `prompt/completion` example is the legacy format, current training data is chat `messages` JSONL; OpenAI is winding down fine-tuning, existing customers can create jobs until 2026-12-15; links to 6.14 (A6, A7, A8).
+- New blocks: an agent does not learn by itself from conversations, link to 6.6 (A6, A7, A8); site terms and image rights when collecting from Pinterest/Houzz (A6).
+- Source artefact removed and recorded in a source comment: "json" / "Copy code" lines before the JSON example (A7).
+### Tested
+- `npm run build`: locale parity (68 modules × 3 locales), publication guard (389 files), Pagefind 271 pages. Coverage script: every source line of A6–A8 present in RU. Browser: S14 lists 6.1…6.20, A4…A8; HE A7 at 375 px without horizontal overflow, JSON block LTR, links to 6.6/6.14 return 200. Book mentioned only in the footer (other hits: generic "books on design" in the source text).
+
 ## 2026-12-08 — Part 6 complete (modules 6.11–6.20)
 ### Added
 - Modules 6.11 Creating a virtual twin, 6.12 Virtual twin integration, 6.13 GPT agents with quizzes, 6.14 Training an agent on your own data, 6.15 Chains of GPT agents, 6.16 A GPT agent in Telegram, 6.17 Coze, 6.18 Working with the GPT Store, 6.19 Monetising agents, 6.20 Ads in agents, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-061–fig-069.

@@ -2,6 +2,14 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-08 — Part 3, batch 1 (Marketing, modules 3.1–3.6)
+### Added
+- Section S09 "Marketing for Designers": intro (Book, L1444–L1452, no figure; phrases naming the book replaced by "this section", recorded in a source comment) and modules 3.1 Building a marketing strategy, 3.2 Running CustDev, 3.3 Creating a USP, 3.4 Creating ads, 3.5 Audience segmentation, 3.6 Creating buyer personas, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-034–fig-037.
+- Update note (checked 2026-12-08, source: Google Ads Help "About responsive search ads"): headlines up to 30 characters, descriptions up to 90, up to 15 headlines and 4 descriptions; the example ad does not fit (3.4).
+- New blocks: current year in trend prompts (3.1); interviews are personal data: consent, anonymise before pasting into ChatGPT, check data-training settings and local law (3.2); an AI-written persona is a hypothesis to check against real clients, and the examples are tied to the Russian market (3.6).
+### Tested
+- `npm run build`: locale parity (92 modules × 3 locales), publication guard (467 files), Pagefind 339 pages. Coverage script: every source line of 3.1–3.6 present in RU (the only flags were short persona lines split by the bold key, checked by hand). Browser: HE 3.4 update note with source link; RU 3.6 at 375 px without horizontal overflow. Book mentioned only in the footer (other hits: "book a consultation").
+
 ## 2026-12-08 — Part 7 complete (modules 7.10–7.18)
 ### Added
 - Modules 7.10 Creative techniques, 7.11 Marketplace content, 7.12 Email chains, 7.13 Headlines, 7.14 Naming, 7.15 Editing and proofreading, 7.16 Translation, 7.17 SEO texts, 7.18 Website copy, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-079–fig-083.

@@ -341,6 +341,50 @@
   "approved": "2026-12-07"
  },
  {
+  "id": "fig-034",
+  "alt": {
+   "en": "Warm living room with wood-panelled walls and shelves, a white corner sofa, a chunky wooden coffee table and a fireplace",
+   "he": "סלון חם עם קירות וחיפוי עץ ומדפים, ספה פינתית לבנה, שולחן קפה מעץ מסיבי ואח",
+   "ru": "Тёплая гостиная со стенами и полками из дерева, белым угловым диваном, массивным деревянным столиком и камином"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-035",
+  "alt": {
+   "en": "Light living room with oak panelling, a white sofa and ottoman, a wooden coffee table and a large abstract print",
+   "he": "סלון בהיר עם חיפוי אלון, ספה לבנה והדום, שולחן קפה מעץ והדפס מופשט גדול",
+   "ru": "Светлая гостиная с дубовыми панелями, белым диваном и пуфом, деревянным столиком и большой абстрактной картиной"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-036",
+  "alt": {
+   "en": "Loft living room with a brick wall, tall black-framed windows, wooden bookcases, white sofas and a potted tree",
+   "he": "סלון בסגנון לופט עם קיר לבנים, חלונות גבוהים במסגרת שחורה, כונניות עץ, ספות לבנות ועץ בעציץ",
+   "ru": "Гостиная-лофт с кирпичной стеной, высокими окнами в чёрных рамах, деревянными стеллажами, белыми диванами и деревом в кадке"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-037",
+  "alt": {
+   "en": "Loft kitchen with white cabinets, open metal shelves, industrial pendant lamps and a wooden dining table with bar stools",
+   "he": "מטבח בסגנון לופט עם ארונות לבנים, מדפי מתכת פתוחים, מנורות תלייה תעשייתיות ושולחן אוכל מעץ עם כיסאות בר",
+   "ru": "Кухня-лофт с белыми шкафами, открытыми металлическими полками, промышленными подвесными лампами и деревянным столом с барными стульями"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
   "id": "fig-055",
   "alt": {
    "en": "Pop-art style living room with an orange leather sofa and bold, colourful decor",

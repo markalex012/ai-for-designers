@@ -3083,5 +3083,320 @@
     }
    }
   ]
+ },
+ {
+  "id": "3.1",
+  "slug": "marketing-strategy",
+  "section": "marketing",
+  "start": 1453,
+  "end": 1495,
+  "title": {
+   "ru": "Создание маркетинговой стратегии",
+   "en": "Building a marketing strategy",
+   "he": "בניית אסטרטגיה שיווקית"
+  },
+  "description": {
+   "ru": "Аудитория, конкуренты, УТП, каналы, контент и бюджет: шаги стратегии для дизайн-студии с помощью ChatGPT.",
+   "en": "Audience, competitors, USP, channels, content and budget: strategy steps for a design studio with ChatGPT.",
+   "he": "קהל, מתחרים, USP, ערוצים, תוכן ותקציב: שלבי האסטרטגיה לסטודיו לעיצוב בעזרת ChatGPT."
+  },
+  "hero": "fig-034",
+  "keyItems": [
+   1487
+  ],
+  "inserts": [
+   {
+    "after": 1478,
+    "text": {
+     "ru": "В примере стоит 2024 год. Подставляйте в такие промпты текущий год и проверяйте «тренды» по свежим источникам: модель может выдать общие или устаревшие тенденции за актуальные.",
+     "en": "The example says 2024. Put the current year into such prompts and check \"trends\" against recent sources: a model may present generic or outdated trends as current ones.",
+     "he": "בדוגמה כתובה השנה 2024. הכניסו לפרומפטים כאלה את השנה הנוכחית ובדקו „מגמות” מול מקורות עדכניים: מודל עלול להציג מגמות כלליות או מיושנות כעדכניות."
+    }
+   }
+  ]
+ },
+ {
+  "id": "3.2",
+  "slug": "custdev",
+  "section": "marketing",
+  "start": 1496,
+  "end": 1553,
+  "title": {
+   "ru": "Проведение CustDev",
+   "en": "Running CustDev",
+   "he": "ביצוע CustDev"
+  },
+  "description": {
+   "ru": "Вопросы для интервью, анализ ответов, гипотезы и итерации: исследование клиентов с помощью AI.",
+   "en": "Interview questions, analysing answers, hypotheses and iterations: customer research with AI.",
+   "he": "שאלות לראיון, ניתוח תשובות, השערות ואיטרציות: מחקר לקוחות בעזרת AI."
+  },
+  "hero": "fig-035",
+  "replies": [
+   1512,
+   1513,
+   1514,
+   1526,
+   1527,
+   1538,
+   1539,
+   1540
+  ],
+  "keyReplies": [
+   1511,
+   1525,
+   1537
+  ],
+  "keyItems": [
+   1544,
+   1545
+  ],
+  "boldLines": [
+   1535,
+   1541,
+   1543,
+   1546
+  ],
+  "inserts": [
+   {
+    "after": 1517,
+    "text": {
+     "ru": "Интервью — это персональные данные. Перед разговором объясните респонденту, зачем он нужен и как будут использованы ответы, и спросите согласия на запись. Прежде чем вставлять ответы в ChatGPT, уберите имена, телефоны, адреса и другие детали, по которым можно узнать человека, и проверьте настройки сервиса: используются ли ваши данные для обучения модели. Требования к таким данным задаёт закон вашей страны (например, GDPR в ЕС).",
+     "en": "Interviews are personal data. Before the conversation, explain to the respondent why you are asking and how the answers will be used, and ask for consent to record. Before pasting answers into ChatGPT, remove names, phone numbers, addresses and any other details that could identify the person, and check the service settings to see whether your data is used to train the model. The rules for such data are set by the law of your country (for example, the GDPR in the EU).",
+     "he": "ראיונות הם מידע אישי. לפני השיחה הסבירו למשיב למה אתם שואלים ואיך ישתמשו בתשובות, ובקשו הסכמה להקלטה. לפני שמדביקים תשובות ב-ChatGPT, הסירו שמות, מספרי טלפון, כתובות וכל פרט אחר שמאפשר לזהות את האדם, ובדקו בהגדרות השירות אם הנתונים שלכם משמשים לאימון המודל. הכללים לגבי מידע כזה נקבעים בחוק של המדינה שלכם (למשל, חוק הגנת הפרטיות בישראל או ה-GDPR באיחוד האירופי)."
+    }
+   }
+  ]
+ },
+ {
+  "id": "3.3",
+  "slug": "usp",
+  "section": "marketing",
+  "start": 1554,
+  "end": 1604,
+  "title": {
+   "ru": "Создание УТП",
+   "en": "Creating a USP",
+   "he": "יצירת USP"
+  },
+  "description": {
+   "ru": "Потребности аудитории, анализ конкурентов, варианты формулировок, тестирование и финальная версия УТП.",
+   "en": "Audience needs, competitor analysis, wording options, testing and the final version of a USP.",
+   "he": "צורכי הקהל, ניתוח מתחרים, אפשרויות ניסוח, בדיקה והגרסה הסופית של ה-USP."
+  },
+  "keyReplies": [
+   1577
+  ],
+  "replies": [
+   1578,
+   1579,
+   1580,
+   1594,
+   1595,
+   1596
+  ],
+  "boldLines": [
+   1593
+  ],
+  "listItems": [
+   1598
+  ],
+  "keyItems": [
+   1599
+  ]
+ },
+ {
+  "id": "3.4",
+  "slug": "ad-copy",
+  "section": "marketing",
+  "start": 1605,
+  "end": 1662,
+  "title": {
+   "ru": "Создание рекламных объявлений",
+   "en": "Creating ads",
+   "he": "יצירת מודעות פרסום"
+  },
+  "description": {
+   "ru": "Заголовок, текст и призыв к действию: объявления для Instagram, Google Ads, Facebook, Pinterest и баннеров.",
+   "en": "Headline, text and call to action: ads for Instagram, Google Ads, Facebook, Pinterest and banners.",
+   "he": "כותרת, טקסט וקריאה לפעולה: מודעות לאינסטגרם, Google Ads, פייסבוק, פינטרסט ובאנרים."
+  },
+  "hero": "fig-036",
+  "keyItems": [
+   1616,
+   1617,
+   1618,
+   1623,
+   1624,
+   1625,
+   1630,
+   1631,
+   1632,
+   1637,
+   1638,
+   1639,
+   1644,
+   1645,
+   1646
+  ],
+  "replies": [
+   1621,
+   1628,
+   1635,
+   1642,
+   1649
+  ],
+  "boldLines": [
+   1620,
+   1627,
+   1634,
+   1641,
+   1648
+  ],
+  "inserts": [
+   {
+    "after": 1628,
+    "kind": "update",
+    "checked": "2026-12-08",
+    "source": "https://support.google.com/google-ads/answer/7684791",
+    "text": {
+     "ru": "В адаптивных поисковых объявлениях Google Ads заголовок — до 30 символов, описание — до 90; в одно объявление можно добавить до 15 заголовков и до 4 описаний. Заголовок «Идеальный сад без лишних хлопот!» (32 символа) и текст объявления из примера в эти рамки не помещаются. Указывайте лимиты прямо в промпте («5 заголовков до 30 символов, 2 описания до 90») и проверяйте длину сами: модели плохо считают символы.",
+     "en": "In Google Ads responsive search ads, a headline can be up to 30 characters and a description up to 90; one ad can have up to 15 headlines and up to 4 descriptions. The headline and ad text in the example above do not fit these limits. State the limits right in the prompt (\"5 headlines up to 30 characters, 2 descriptions up to 90\") and check the length yourself: models are bad at counting characters.",
+     "he": "במודעות חיפוש רספונסיביות של Google Ads כותרת יכולה להכיל עד 30 תווים ותיאור עד 90; במודעה אחת אפשר לכלול עד 15 כותרות ועד 4 תיאורים. טקסט המודעה בדוגמה שלמעלה ארוך מ-90 תווים. ציינו את המגבלות ישירות בפרומפט („5 כותרות עד 30 תווים, 2 תיאורים עד 90”) ובדקו את האורך בעצמכם: מודלים לא טובים בספירת תווים."
+    }
+   }
+  ]
+ },
+ {
+  "id": "3.5",
+  "slug": "audience-segmentation",
+  "section": "marketing",
+  "start": 1663,
+  "end": 1719,
+  "title": {
+   "ru": "Сегментация аудитории",
+   "en": "Audience segmentation",
+   "he": "פילוח קהל"
+  },
+  "description": {
+   "ru": "Демографическая, географическая, психографическая, поведенческая и комбинированная сегментация с промптами.",
+   "en": "Demographic, geographic, psychographic, behavioural and combined segmentation, with prompts.",
+   "he": "פילוח דמוגרפי, גאוגרפי, פסיכוגרפי, התנהגותי ומשולב, עם פרומפטים."
+  },
+  "hero": "fig-037",
+  "keyItems": [
+   1668,
+   1670,
+   1672,
+   1674
+  ],
+  "boldLines": [
+   1680,
+   1686,
+   1692,
+   1698,
+   1704
+  ],
+  "keyReplies": [
+   1681,
+   1682,
+   1683,
+   1687,
+   1688,
+   1689,
+   1693,
+   1694,
+   1695,
+   1699,
+   1700,
+   1701,
+   1705,
+   1706,
+   1707
+  ]
+ },
+ {
+  "id": "3.6",
+  "slug": "buyer-persona",
+  "section": "marketing",
+  "start": 1720,
+  "end": 1824,
+  "title": {
+   "ru": "Создание Buyer Persona",
+   "en": "Creating buyer personas",
+   "he": "יצירת Buyer Persona"
+  },
+  "description": {
+   "ru": "Данные, боли, цели и возражения клиента: этапы и шесть примеров профилей Buyer Persona.",
+   "en": "Client data, pain points, goals and objections: the stages and six example buyer persona profiles.",
+   "he": "נתונים, כאבים, מטרות והתנגדויות של הלקוח: השלבים ושש דוגמאות לפרופילי Buyer Persona."
+  },
+  "keyReplies": [
+   1751,
+   1752,
+   1753,
+   1754,
+   1755,
+   1756,
+   1757,
+   1758,
+   1767,
+   1768,
+   1769,
+   1770,
+   1771,
+   1772,
+   1773,
+   1774,
+   1778,
+   1779,
+   1780,
+   1781,
+   1782,
+   1783,
+   1784,
+   1785,
+   1789,
+   1790,
+   1791,
+   1792,
+   1793,
+   1794,
+   1795,
+   1796,
+   1800,
+   1801,
+   1802,
+   1803,
+   1804,
+   1805,
+   1806,
+   1807,
+   1811,
+   1812,
+   1813,
+   1814,
+   1815,
+   1816,
+   1817,
+   1818
+  ],
+  "subheads": [
+   1764,
+   1775,
+   1786,
+   1797,
+   1808
+  ],
+  "inserts": [
+   {
+    "after": 1818,
+    "text": {
+     "ru": "Профиль, который написал ChatGPT, — это гипотеза, а не данные: модель собирает правдоподобный образ из общих представлений и легко скатывается в стереотипы. Проверяйте персону на реальных клиентах — интервью (см. CustDev), заявках, аналитике сайта и соцсетей. Примеры здесь привязаны к российскому рынку (Москва, Санкт-Петербург, Екатеринбург): подставляйте в промпт свой город, рынок и валюту.",
+     "en": "A profile written by ChatGPT is a hypothesis, not data: the model assembles a plausible image from general notions and slips easily into stereotypes. Check the persona against real clients: interviews (see CustDev), enquiries, website and social media analytics. The examples here are tied to the Russian market (Moscow, Saint Petersburg, Yekaterinburg): put your own city, market and currency into the prompt.",
+     "he": "פרופיל ש-ChatGPT כתב הוא השערה, לא נתונים: המודל מרכיב דמות אמינה למראה מתפיסות כלליות ונגרר בקלות לסטריאוטיפים. בדקו את הפרסונה מול לקוחות אמיתיים — ראיונות (ראו CustDev), פניות, נתוני האתר והרשתות החברתיות. הדוגמאות כאן קשורות לשוק הרוסי (מוסקבה, סנקט פטרבורג, יקטרינבורג): הכניסו לפרומפט את העיר, השוק והמטבע שלכם."
+    }
+   }
+  ]
  }
 ]

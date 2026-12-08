@@ -2,6 +2,15 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-08 — Part 5, batch 1 (Business automation, modules 5.1–5.4)
+### Added
+- Section S13 "Business automation": intro (Book, L2932–L2942, no figure; phrases naming the book replaced by "this section", recorded in a source comment) and modules 5.1 Sales scripts, 5.2 Evaluating sales calls, 5.3 Job interviews, 5.4 Regulations and SOPs, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-048–fig-051.
+- Update notes (checked 2026-12-08, source: EU AI Act Service Desk): AI that infers emotions in the workplace is prohibited under Article 5(1)(f) except for medical or safety reasons, from 2 February 2025 (5.2); AI for recruitment and candidate evaluation is high-risk under Annex III point 4; a human decides, candidates are informed (5.3).
+- New blocks: no false "special offer" urgency in scripts (5.1); call recordings need consent and should be anonymised before pasting into ChatGPT (5.2); an AI-written SOP is a draft, check norms and tell employees about any monitoring (5.4).
+- Source notes: L3029 stray code fence skipped (5.1); L3282 truncated sentence kept as in the source (5.4).
+### Tested
+- `npm run build`: locale parity (101 modules × 3 locales), publication guard (497 files), Pagefind 366 pages. Coverage script: every source line of 5.1–5.4 present in RU. Browser: S13 lists 5.1…5.4 in order; HE 5.2 at 375 px without horizontal overflow, "5(1)(f)" kept left-to-right in the RTL note (Unicode isolates, checked by glyph position). Book mentioned only in the footer.
+
 ## 2026-12-08 — Part 3 complete (modules 3.7–3.11)
 ### Added
 - Modules 3.7 Customer Journey Map, 3.8 Targeting and retargeting, 3.9 SWOT analysis, 3.10 Semantic core, 3.11 Blogger pitch, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-038–fig-042.

@@ -3731,5 +3731,231 @@
     }
    }
   ]
+ },
+ {
+  "id": "5.1",
+  "slug": "sales-scripts",
+  "section": "business-automation",
+  "start": 2943,
+  "end": 3062,
+  "title": {
+   "ru": "Разработка скриптов продаж",
+   "en": "Developing sales scripts",
+   "he": "פיתוח תסריטי מכירה"
+  },
+  "description": {
+   "ru": "Структура скрипта, приветствие, выявление потребностей, презентация, возражения и закрытие сделки, с пятью готовыми скриптами.",
+   "en": "Script structure, greeting, identifying needs, presentation, objections and closing, with five ready-made scripts.",
+   "he": "מבנה התסריט, ברכה, זיהוי צרכים, הצגה, התנגדויות וסגירה, עם חמישה תסריטים מוכנים."
+  },
+  "hero": "fig-048",
+  "replies": [
+   2973,
+   2974,
+   2975,
+   2976,
+   2994,
+   2996,
+   2998,
+   3000,
+   3002,
+   3007,
+   3009,
+   3011,
+   3013,
+   3015,
+   3020,
+   3022,
+   3024,
+   3026,
+   3028,
+   3034,
+   3036,
+   3038,
+   3040,
+   3042,
+   3047,
+   3049,
+   3051,
+   3053,
+   3055
+  ],
+  "boldLines": [
+   2972,
+   2993,
+   2995,
+   2997,
+   2999,
+   3001,
+   3006,
+   3008,
+   3010,
+   3012,
+   3014,
+   3019,
+   3021,
+   3023,
+   3025,
+   3027,
+   3033,
+   3035,
+   3037,
+   3039,
+   3041,
+   3046,
+   3048,
+   3050,
+   3052,
+   3054
+  ],
+  "subheads": [
+   2990,
+   3003,
+   3016,
+   3030,
+   3043
+  ],
+  "skip": [
+   3029
+  ],
+  "note": {
+   "ru": "L3029: a stray code fence (```) in the source is skipped; L3030: the number «4.» before the fourth example is dropped, as the other examples have none.",
+   "en": "L3029: a stray code fence (```) in the source is skipped; L3030: the number «4.» before the fourth example is dropped, as the other examples have none.",
+   "he": "L3029: a stray code fence (```) in the source is skipped; L3030: the number «4.» before the fourth example is dropped, as the other examples have none."
+  },
+  "inserts": [
+   {
+    "after": 3055,
+    "text": {
+     "ru": "Фраза про «специальное предложение» уместна, только если оно действительно есть и действительно ограничено. Не вставляйте в скрипт выдуманную срочность: клиент, который это заметит, перестанет доверять и менеджеру, и студии.",
+     "en": "The line about a \"special offer\" fits only if there really is one and it really is limited. Do not put invented urgency into a script: a client who notices it will stop trusting both the manager and the studio.",
+     "he": "המשפט על „מבצע מיוחד” מתאים רק אם באמת יש מבצע והוא באמת מוגבל. אל תכניסו לתסריט דחיפות מומצאת: לקוח שישים לב לזה יפסיק לסמוך גם על איש המכירות וגם על הסטודיו."
+    }
+   }
+  ]
+ },
+ {
+  "id": "5.2",
+  "slug": "sales-call-review",
+  "section": "business-automation",
+  "start": 3063,
+  "end": 3122,
+  "title": {
+   "ru": "Оценка разговоров менеджеров по продажам",
+   "en": "Evaluating sales conversations",
+   "he": "הערכת שיחות מכירה"
+  },
+  "description": {
+   "ru": "Следование скрипту, тон, возражения, презентация и закрытие сделки: как анализировать звонки и чаты с помощью AI.",
+   "en": "Following the script, tone, objections, presentation and closing: how to analyse calls and chats with AI.",
+   "he": "עמידה בתסריט, טון, התנגדויות, הצגה וסגירה: איך לנתח שיחות וצ'אטים בעזרת AI."
+  },
+  "hero": "fig-049",
+  "subheads": [
+   3101,
+   3104,
+   3107,
+   3110,
+   3113
+  ],
+  "inserts": [
+   {
+    "after": 3077,
+    "text": {
+     "ru": "Запись разговоров — это персональные данные и клиентов, и сотрудников. Предупреждайте клиента о записи в начале звонка, а сотрудников — о том, что их разговоры записываются и анализируются, и проверьте, что требует закон вашей страны: в некоторых странах и штатах на запись нужно согласие всех участников. Перед загрузкой расшифровок в ChatGPT убирайте имена, телефоны и адреса.",
+     "en": "Call recordings are personal data of both clients and employees. Tell the client at the start of the call that it is being recorded, tell employees that their conversations are recorded and analysed, and check what the law in your country requires: in some countries and states every participant must consent to recording. Before uploading transcripts to ChatGPT, remove names, phone numbers and addresses.",
+     "he": "הקלטות שיחה הן מידע אישי של הלקוחות וגם של העובדים. הודיעו ללקוח בתחילת השיחה שהיא מוקלטת, הודיעו לעובדים שהשיחות שלהם מוקלטות ומנותחות, ובדקו מה דורש החוק במדינה שלכם: בחלק מהמדינות נדרשת הסכמה של כל המשתתפים להקלטה. לפני שמעלים תמלולים ל-ChatGPT, הסירו שמות, מספרי טלפון וכתובות."
+    }
+   },
+   {
+    "after": 3087,
+    "kind": "update",
+    "checked": "2026-12-08",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5",
+    "text": {
+     "ru": "В ЕС с 2 февраля 2025 года запрещено использовать AI-системы, которые распознают эмоции людей на рабочем месте (статья 5(1)(f) Регламента ЕС об AI; исключение — медицинские цели и безопасность). «Анализ эмоций в голосе» менеджеров попадает именно сюда, поэтому в ЕС оценивайте содержание разговора — этапы, аргументы, ответы на возражения, — а не эмоции сотрудника. И учтите: сам ChatGPT работает с текстом расшифровки, интонацию он не слышит.",
+     "en": "In the EU, since 2 February 2025 it has been prohibited to use AI systems that infer people's emotions in the workplace (Article 5(1)(f) of the EU AI Act; the exception is medical or safety reasons). \"Analysing emotions in the voice\" of sales managers falls exactly here, so in the EU assess the content of the conversation (stages, arguments, answers to objections), not the employee's emotions. Also note that ChatGPT itself works with the text of a transcript; it does not hear intonation.",
+     "he": "באיחוד האירופי, מאז 2 בפברואר 2025 אסור להשתמש במערכות AI שמסיקות את הרגשות של אנשים במקום העבודה (סעיף ⁦5(1)(f)⁩ של חוק ה-AI האירופי; החריג הוא מטרות רפואיות או בטיחות). „ניתוח רגשות בקול” של אנשי מכירות נכנס בדיוק לכאן, ולכן באיחוד האירופי העריכו את תוכן השיחה — שלבים, טיעונים, תשובות להתנגדויות — ולא את הרגשות של העובד. ושימו לב: ChatGPT עצמו עובד עם הטקסט של התמלול; הוא לא שומע אינטונציה."
+    }
+   }
+  ]
+ },
+ {
+  "id": "5.3",
+  "slug": "job-interviews",
+  "section": "business-automation",
+  "start": 3123,
+  "end": 3198,
+  "title": {
+   "ru": "Проведение собеседований",
+   "en": "Running job interviews",
+   "he": "עריכת ראיונות עבודה"
+  },
+  "description": {
+   "ru": "Вопросы, оценка портфолио и soft skills, культурное соответствие и обратная связь кандидату, с примерами для разных должностей.",
+   "en": "Questions, assessing the portfolio and soft skills, cultural fit and feedback to the candidate, with examples for different positions.",
+   "he": "שאלות, הערכת תיק עבודות וכישורים רכים, התאמה תרבותית ומשוב למועמד, עם דוגמאות לתפקידים שונים."
+  },
+  "hero": "fig-050",
+  "subheads": [
+   3162,
+   3168,
+   3174,
+   3180,
+   3186
+  ],
+  "inserts": [
+   {
+    "after": 3152,
+    "kind": "update",
+    "checked": "2026-12-08",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3",
+    "text": {
+     "ru": "AI не объективен: он повторяет перекосы данных, на которых учился, и может отсеивать людей по возрасту, полу, акценту или «неправильным» формулировкам. Поэтому решение о найме всегда принимает человек, а AI только помогает готовить вопросы и структурировать заметки. В ЕС AI-системы для подбора персонала — анализа и фильтрации откликов и оценки кандидатов — отнесены к высокорисковым (Регламент ЕС об AI, приложение III, пункт 4), с особыми требованиями к прозрачности и контролю человеком. Не загружайте резюме и ответы кандидатов в ChatGPT без их согласия и проверьте антидискриминационное законодательство своей страны.",
+     "en": "AI is not objective: it repeats the biases of the data it learned from and can screen people out by age, gender, accent or \"wrong\" wording. So a person always makes the hiring decision, and AI only helps prepare questions and structure notes. In the EU, AI systems for recruitment (analysing and filtering job applications and evaluating candidates) are classified as high-risk (EU AI Act, Annex III, point 4), with special requirements for transparency and human oversight. Do not upload candidates' CVs and answers to ChatGPT without their consent, and check your country's anti-discrimination law.",
+     "he": "AI אינו אובייקטיבי: הוא חוזר על ההטיות של הנתונים שעליהם למד, ועלול לסנן אנשים לפי גיל, מגדר, מבטא או ניסוחים „לא נכונים”. לכן ההחלטה על גיוס תמיד מתקבלת על ידי אדם, ו-AI רק עוזר להכין שאלות ולארגן הערות. באיחוד האירופי מערכות AI לגיוס עובדים — ניתוח וסינון מועמדויות והערכת מועמדים — מסווגות כמערכות בסיכון גבוה (חוק ה-AI האירופי, נספח III, סעיף 4), עם דרישות מיוחדות לשקיפות ולפיקוח אנושי. אל תעלו קורות חיים ותשובות של מועמדים ל-ChatGPT בלי הסכמתם, ובדקו את חוקי איסור ההפליה במדינה שלכם."
+    }
+   }
+  ]
+ },
+ {
+  "id": "5.4",
+  "slug": "regulations",
+  "section": "business-automation",
+  "start": 3199,
+  "end": 3283,
+  "title": {
+   "ru": "Разработка регламентов",
+   "en": "Developing regulations",
+   "he": "פיתוח נהלים"
+  },
+  "description": {
+   "ru": "Цели, структура, стандарты, контроль и пересмотр регламентов, с пятью примерами для дизайн-студии.",
+   "en": "Goals, structure, standards, monitoring and review of regulations, with five examples for a design studio.",
+   "he": "מטרות, מבנה, סטנדרטים, פיקוח ובחינה של נהלים, עם חמש דוגמאות לסטודיו לעיצוב."
+  },
+  "hero": "fig-051",
+  "subheads": [
+   3242,
+   3249,
+   3256,
+   3263,
+   3270
+  ],
+  "note": {
+   "ru": "L3282: the last sentence ends abruptly («в условиях.»); kept as in the source.",
+   "en": "L3282: the last sentence ends abruptly («в условиях.»); kept as in the source.",
+   "he": "L3282: the last sentence ends abruptly («в условиях.»); kept as in the source."
+  },
+  "inserts": [
+   {
+    "after": 3236,
+    "text": {
+     "ru": "Регламент от ChatGPT — это черновик. Всё, что касается строительных норм, охраны труда, трудового права и договоров, сверяйте с действующими официальными документами и со специалистом: модель может сослаться на устаревший или несуществующий стандарт. Если AI будет проверять работу сотрудников, заранее сообщите им, что именно и как отслеживается.",
+     "en": "A regulation from ChatGPT is a draft. Check everything that concerns building codes, health and safety, employment law and contracts against the current official documents and with a specialist: the model may cite an outdated or non-existent standard. If AI is going to check employees' work, tell them in advance what exactly is tracked and how.",
+     "he": "נוהל מ-ChatGPT הוא טיוטה. כל מה שנוגע לתקני בנייה, לבטיחות בעבודה, לדיני עבודה ולחוזים — בדקו מול המסמכים הרשמיים העדכניים ועם איש מקצוע: המודל עלול להפנות לתקן מיושן או לא קיים. אם AI יבדוק את העבודה של העובדים, הודיעו להם מראש מה בדיוק נבדק ואיך."
+    }
+   }
+  ]
  }
 ]

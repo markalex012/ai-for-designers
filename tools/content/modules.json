@@ -4121,5 +4121,177 @@
     }
    }
   ]
+ },
+ {
+  "id": "4.1",
+  "slug": "public-speaking",
+  "section": "teaching",
+  "start": 2300,
+  "end": 2434,
+  "title": {
+   "ru": "Подготовка публичных выступлений",
+   "en": "Preparing public talks",
+   "he": "הכנת הרצאות בפני קהל"
+  },
+  "description": {
+   "ru": "Цель и аудитория, структура, текст, слайды, репетиция и интерактив, с полным примером выступления и викториной.",
+   "en": "Goal and audience, structure, text, slides, rehearsal and interactivity, with a full example talk and a quiz.",
+   "he": "מטרה וקהל, מבנה, טקסט, שקפים, חזרות ואינטראקטיביות, עם דוגמה מלאה להרצאה וחידון."
+  },
+  "hero": "fig-043",
+  "headings": [
+   2302,
+   2310,
+   2318,
+   2326,
+   2334,
+   2342
+  ],
+  "labelLines": [
+   2304,
+   2312,
+   2323,
+   2328,
+   2336,
+   2344
+  ],
+  "promptLines": [
+   2305,
+   2313,
+   2324,
+   2329,
+   2337,
+   2345
+  ],
+  "boldLines": [
+   2350,
+   2352,
+   2371,
+   2384,
+   2410,
+   2411,
+   2412,
+   2415,
+   2418,
+   2421,
+   2424,
+   2427,
+   2430
+  ],
+  "keyParas": [
+   2414,
+   2417,
+   2420,
+   2423,
+   2426,
+   2429,
+   2432
+  ],
+  "contList": [
+   2413,
+   2416,
+   2419,
+   2422,
+   2425,
+   2428,
+   2431
+  ],
+  "subheads": [
+   2385,
+   2389,
+   2393,
+   2397,
+   2401,
+   2405
+  ],
+  "note": {
+   "ru": "L2394: «Эйфелев мост» (an AI-written joke) is kept as in the source; EN/HE keep the same image. L2413–L2431: quiz options b–d are soft-break continuation lines in the DOCX (contList); HE uses Hebrew option letters א–ד.",
+   "en": "L2394: «Эйфелев мост» (an AI-written joke) is kept as in the source; EN/HE keep the same image. L2413–L2431: quiz options b–d are soft-break continuation lines in the DOCX (contList); HE uses Hebrew option letters א–ד.",
+   "he": "L2394: «Эйфелев мост» (an AI-written joke) is kept as in the source; EN/HE keep the same image. L2413–L2431: quiz options b–d are soft-break continuation lines in the DOCX (contList); HE uses Hebrew option letters א–ד."
+  },
+  "inserts": [
+   {
+    "after": 2325,
+    "text": {
+     "ru": "Если просите статистику, цитаты или примеры из практики, проверяйте каждую цифру и каждую ссылку по первоисточнику: ChatGPT может уверенно выдумать исследование, процент или цитату известного человека. Одна неверная цифра на слайде может стоить спикеру доверия аудитории.",
+     "en": "If you ask for statistics, quotes or examples from practice, check every figure and every reference against the original source: ChatGPT can confidently invent a study, a percentage or a quote from a well-known person. One wrong figure on a slide can cost a speaker the audience's trust.",
+     "he": "אם אתם מבקשים סטטיסטיקה, ציטוטים או דוגמאות מהשטח, בדקו כל מספר וכל הפניה מול המקור: ChatGPT עלול להמציא בביטחון מחקר, אחוז או ציטוט של אדם מפורסם. מספר שגוי אחד בשקף יכול לעלות לדובר באמון של הקהל."
+    }
+   }
+  ]
+ },
+ {
+  "id": "4.2",
+  "slug": "course-structure",
+  "section": "teaching",
+  "start": 2435,
+  "end": 2555,
+  "title": {
+   "ru": "Разработка структуры курса",
+   "en": "Developing a course structure",
+   "he": "פיתוח מבנה קורס"
+  },
+  "description": {
+   "ru": "Цели, модули и уроки, форматы, последовательность, практика и оценка, с пятью примерами структуры курса.",
+   "en": "Goals, modules and lessons, formats, sequence, practice and assessment, with five example course structures.",
+   "he": "מטרות, מודולים ושיעורים, פורמטים, רצף, תרגול והערכה, עם חמש דוגמאות למבנה קורס."
+  },
+  "subheads": [
+   2490,
+   2502,
+   2514,
+   2526,
+   2538
+  ],
+  "boldLines": [
+   2450,
+   2453,
+   2456,
+   2493,
+   2496,
+   2499,
+   2505,
+   2508,
+   2511,
+   2517,
+   2520,
+   2523,
+   2529,
+   2532,
+   2535,
+   2541,
+   2544,
+   2547
+  ]
+ },
+ {
+  "id": "4.3",
+  "slug": "product-line",
+  "section": "teaching",
+  "start": 2556,
+  "end": 2641,
+  "title": {
+   "ru": "Создание линейки продуктов",
+   "en": "Creating a product line",
+   "he": "יצירת סל מוצרים"
+  },
+  "description": {
+   "ru": "Потребности аудитории, основные и дополнительные услуги, пакеты по уровням цен, дифференциация и позиционирование, с пятью примерами.",
+   "en": "Audience needs, core and additional services, price-tier packages, differentiation and positioning, with five examples.",
+   "he": "צורכי הקהל, שירות מרכזי ושירותים נלווים, חבילות לפי רמות מחיר, בידול ומיצוב, עם חמש דוגמאות."
+  },
+  "hero": "fig-044",
+  "subheads": [
+   2600,
+   2607,
+   2614,
+   2621,
+   2628
+  ],
+  "note": {
+   "ru": "L2640: «помогая AI специалистам» kept as in the source (the «AI» looks stray); EN/HE give \"specialists\".",
+   "en": "L2640: «помогая AI специалистам» kept as in the source (the «AI» looks stray); EN/HE give \"specialists\".",
+   "he": "L2640: «помогая AI специалистам» kept as in the source (the «AI» looks stray); EN/HE give \"specialists\"."
+  }
  }
 ]

@@ -2,6 +2,15 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-08 — Part 4, batch 1 (Teaching, modules 4.1–4.3)
+### Added
+- Section S12 "Teaching and Online Courses": intro (Book, L2291–L2299, no figure; phrases naming the book replaced by "this section", recorded in a source comment) and modules 4.1 Preparing public talks, 4.2 Developing a course structure, 4.3 Creating a product line, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-043 and fig-044 (4.2 has no figure).
+- 4.1 quiz: all four options per question, read from the soft-break continuation lines (generator `contList`); HE uses Hebrew option letters א–ד.
+- New block: ChatGPT can invent statistics, studies and quotes; check every figure against the original source (4.1).
+- Source notes: L2394 «Эйфелев мост» kept as in the source (4.1); L2640 stray «AI» kept, EN/HE give "specialists" (4.3).
+### Tested
+- `npm run build`: locale parity (108 modules × 3 locales), publication guard (521 files), Pagefind 387 pages. Coverage script: every source line of 4.1–4.3 present in RU; 28 quiz options in RU 4.1. Browser: S12 lists 4.1…4.3 in order with the intro; HE 4.1 quiz at 375 px without horizontal overflow. Book mentioned only in the footer.
+
 ## 2026-12-08 — Fix: soft-break lines in the book extract
 ### Fixed
 - The book extract keeps text after a soft line break (Shift+Enter in the DOCX) as unnumbered continuation lines. The module generator read only numbered lines, so such text could be dropped silently. The whole book has 25 such lines: L465 (1), L628 (3) and the quiz options of 4.1 (L2413–L2431, 21).

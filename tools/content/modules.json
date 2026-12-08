@@ -3957,5 +3957,169 @@
     }
    }
   ]
+ },
+ {
+  "id": "5.5",
+  "slug": "report-templates",
+  "section": "business-automation",
+  "start": 3284,
+  "end": 3369,
+  "title": {
+   "ru": "Создание шаблонов отчетов",
+   "en": "Creating report templates",
+   "he": "יצירת תבניות דוחות"
+  },
+  "description": {
+   "ru": "Цели, структура, визуализация, форматы для разных аудиторий и автоматическое заполнение, с пятью готовыми шаблонами.",
+   "en": "Goals, structure, visualisation, formats for different audiences and automatic filling, with five ready-made templates.",
+   "he": "מטרות, מבנה, הצגה חזותית, פורמטים לקהלים שונים ומילוי אוטומטי, עם חמש תבניות מוכנות."
+  },
+  "hero": "fig-052",
+  "subheads": [
+   3324,
+   3332,
+   3340,
+   3347,
+   3355
+  ],
+  "inserts": [
+   {
+    "after": 3318,
+    "text": {
+     "ru": "Сам ChatGPT не видит вашу CRM: чтобы данные попадали в отчет автоматически, нужна интеграция — встроенная функция CRM или сервис автоматизации. Если вы вставляете данные вручную, уберите из них личную информацию клиентов, а цифры в готовом отчете сверьте с исходными перед отправкой.",
+     "en": "ChatGPT itself cannot see your CRM: for data to reach a report automatically you need an integration, either a built-in CRM feature or an automation service. If you paste data in by hand, remove clients' personal information first, and check the figures in the finished report against the source before sending it.",
+     "he": "ChatGPT עצמו לא רואה את ה-CRM שלכם: כדי שהנתונים ייכנסו לדוח אוטומטית צריך אינטגרציה — פונקציה מובנית של ה-CRM או שירות אוטומציה. אם אתם מדביקים נתונים ידנית, הסירו מהם קודם מידע אישי של לקוחות, ובדקו את המספרים בדוח המוכן מול המקור לפני שליחה."
+    }
+   }
+  ]
+ },
+ {
+  "id": "5.6",
+  "slug": "business-plans",
+  "section": "business-automation",
+  "start": 3370,
+  "end": 3463,
+  "title": {
+   "ru": "Создание бизнес-планов",
+   "en": "Creating business plans",
+   "he": "יצירת תוכניות עסקיות"
+  },
+  "description": {
+   "ru": "Цели, анализ рынка, маркетинг, операции, финансы и риски, с пятью примерами бизнес-планов для дизайн-студий.",
+   "en": "Goals, market analysis, marketing, operations, finances and risks, with five example business plans for design studios.",
+   "he": "מטרות, ניתוח שוק, שיווק, תפעול, כספים וסיכונים, עם חמש דוגמאות לתוכניות עסקיות לסטודיו לעיצוב."
+  },
+  "hero": "fig-053",
+  "subheads": [
+   3412,
+   3421,
+   3430,
+   3439,
+   3448
+  ],
+  "fixes": {
+   "3453": [
+    "партнерства с строительными",
+    "партнерства со строительными"
+   ]
+  },
+  "note": {
+   "ru": "L3453: «с строительными» → «со строительными».",
+   "en": "L3453: «с строительными» → «со строительными».",
+   "he": "L3453: «с строительными» → «со строительными»."
+  },
+  "inserts": [
+   {
+    "after": 3406,
+    "text": {
+     "ru": "Цифры, которые предлагает ChatGPT, — это гипотезы, а не данные: модель может уверенно назвать размер рынка, цены или налоговую ставку, которых нет в реальности. Считайте финансовую модель в таблице на своих ценах, ставках и налогах, а план для инвестора или банка покажите бухгалтеру.",
+     "en": "The figures ChatGPT offers are hypotheses, not data: the model can confidently state a market size, prices or a tax rate that do not exist. Build the financial model in a spreadsheet with your own prices, rates and taxes, and show a plan meant for an investor or a bank to an accountant.",
+     "he": "המספרים ש-ChatGPT מציע הם השערות, לא נתונים: המודל יכול לציין בביטחון גודל שוק, מחירים או שיעור מס שלא קיימים במציאות. בנו את המודל הכספי בגיליון אלקטרוני עם המחירים, התעריפים והמסים שלכם, ותוכנית שמיועדת למשקיע או לבנק הראו לרואה חשבון."
+    }
+   }
+  ]
+ },
+ {
+  "id": "5.7",
+  "slug": "market-research",
+  "section": "business-automation",
+  "start": 3464,
+  "end": 3538,
+  "title": {
+   "ru": "Проведение исследований рынка",
+   "en": "Conducting market research",
+   "he": "עריכת מחקר שוק"
+  },
+  "description": {
+   "ru": "Цели, аудитория, конкуренты, тренды, сбор данных и выводы, с пятью примерами исследований.",
+   "en": "Goals, audience, competitors, trends, data collection and conclusions, with five example studies.",
+   "he": "מטרות, קהל, מתחרים, טרנדים, איסוף נתונים ומסקנות, עם חמש דוגמאות למחקרים."
+  },
+  "subheads": [
+   3498,
+   3505,
+   3512,
+   3519,
+   3526
+  ],
+  "inserts": [
+   {
+    "after": 3488,
+    "text": {
+     "ru": "ChatGPT не проводит исследование сам: без поиска в интернете он опирается на данные, на которых обучался, и «тренды на сегодня» могут оказаться трендами прошлых лет. Указывайте в промпте текущий год и свой город, включайте поиск, просите ссылки на источники и проверяйте их. Настоящие данные о ваших клиентах дают опросы, интервью, аналитика сайта и заявки.",
+     "en": "ChatGPT does not do research by itself: without web search it relies on the data it was trained on, and \"today's trends\" may turn out to be those of past years. Put the current year and your city in the prompt, turn on search, ask for links to sources and check them. Real data about your clients comes from surveys, interviews, website analytics and enquiries.",
+     "he": "ChatGPT לא עורך מחקר בעצמו: בלי חיפוש באינטרנט הוא נשען על הנתונים שעליהם אומן, ו„הטרנדים של היום” עלולים להתברר כטרנדים של שנים קודמות. ציינו בפרומפט את השנה הנוכחית ואת העיר שלכם, הפעילו חיפוש, בקשו קישורים למקורות ובדקו אותם. נתונים אמיתיים על הלקוחות שלכם מגיעים מסקרים, מראיונות, מניתוח האתר ומהפניות."
+    }
+   }
+  ]
+ },
+ {
+  "id": "5.8",
+  "slug": "corporate-music",
+  "section": "business-automation",
+  "start": 3539,
+  "end": 3606,
+  "title": {
+   "ru": "Сбор треков для корпоративных клиентов",
+   "en": "Selecting music tracks for corporate clients",
+   "he": "בחירת מוזיקה ללקוחות עסקיים"
+  },
+  "description": {
+   "ru": "Цели, аудитория, плейлисты по времени суток, права на музыку и автоматизация воспроизведения, с пятью примерами плейлистов.",
+   "en": "Goals, audience, playlists by time of day, music rights and automated playback, with five example playlists.",
+   "he": "מטרות, קהל, פלייליסטים לפי שעות היום, זכויות על מוזיקה ואוטומציה של ההשמעה, עם חמש דוגמאות לפלייליסטים."
+  },
+  "hero": "fig-054",
+  "subheads": [
+   3564,
+   3571,
+   3578,
+   3585,
+   3592
+  ],
+  "fixes": {
+   "3592": [
+    "для фоново сопровождения",
+    "для фонового сопровождения"
+   ]
+  },
+  "note": {
+   "ru": "L3592: «фоново» → «фонового». L3574: «Энергоемкие» kept as in the source (meaning \"high-energy\"; EN/HE translate the meaning).",
+   "en": "L3592: «фоново» → «фонового». L3574: «Энергоемкие» kept as in the source (meaning \"high-energy\"; EN/HE translate the meaning).",
+   "he": "L3592: «фоново» → «фонового». L3574: «Энергоемкие» kept as in the source (meaning \"high-energy\"; EN/HE translate the meaning)."
+  },
+  "inserts": [
+   {
+    "after": 3558,
+    "kind": "update",
+    "checked": "2026-12-08",
+    "source": "https://www.spotify.com/us/legal/end-user-agreement/",
+    "text": {
+     "ru": "Личный аккаунт стримингового сервиса не дает права включать музыку в бизнесе: например, условия Spotify разрешают только личное некоммерческое использование. Для музыки в офисе, магазине, ресторане или на мероприятии нужен сервис фоновой музыки для бизнеса, библиотека с коммерческой лицензией или лицензия местной организации по управлению авторскими правами, — уточните, что требуется в вашей стране. ChatGPT может придумать несуществующие треки или ошибиться в лицензии, поэтому проверяйте условия лицензии на сайте библиотеки.",
+     "en": "A personal streaming account does not give you the right to play music in a business: Spotify's terms, for example, allow only personal, non-commercial use. For music in an office, shop, restaurant or at an event you need a business background music service, a library with a commercial licence, or a licence from your local collecting society; check what your country requires. ChatGPT can invent tracks that do not exist or get a licence wrong, so check the licence terms on the library's website.",
+     "he": "חשבון אישי בשירות סטרימינג לא נותן זכות להשמיע מוזיקה בעסק: למשל, תנאי השימוש של Spotify מתירים רק שימוש אישי ולא מסחרי. למוזיקה במשרד, בחנות, במסעדה או באירוע צריך שירות מוזיקת רקע לעסקים, מאגר עם רישיון מסחרי או רישיון מארגון הניהול של זכויות היוצרים במדינה שלכם — בדקו מה נדרש אצלכם. ChatGPT עלול להמציא רצועות שלא קיימות או לטעות ברישיון, לכן בדקו את תנאי הרישיון באתר המאגר."
+    }
+   }
+  ]
  }
 ]

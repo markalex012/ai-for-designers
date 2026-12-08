@@ -2,6 +2,15 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-08 — Part 5 complete (modules 5.5–5.8)
+### Added
+- Modules 5.5 Report templates, 5.6 Business plans, 5.7 Market research, 5.8 Music for corporate clients, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-052–fig-054 (5.7 has no figure).
+- Update note (checked 2026-12-08, source: Spotify Terms of Use): a personal streaming account allows only personal, non-commercial use; music in an office, shop, restaurant or event needs a business music service, a commercially licensed library or a collecting-society licence; ChatGPT can invent tracks or get licences wrong (5.8).
+- New blocks: ChatGPT cannot see a CRM without an integration, remove client data, check figures (5.5); AI figures are hypotheses, build the financial model yourself and show investor plans to an accountant (5.6); current year, web search and checked sources for trends, real data from surveys, interviews and analytics (5.7).
+- Source fixes recorded in source comments: L3453 «с строительными» → «со строительными» (5.6); L3592 «фоново» → «фонового» (5.8); L3574 «Энергоемкие» kept, EN/HE translate the meaning ("high-energy").
+### Tested
+- `npm run build`: locale parity (105 modules × 3 locales), publication guard (509 files), Pagefind 378 pages. Coverage script: every source line of 5.5–5.8 present in RU. Browser: S13 lists 5.1…5.8 in order; HE 5.8 at 375 px without horizontal overflow, update note with source link. Book mentioned only in the footer.
+
 ## 2026-12-08 — Part 5, batch 1 (Business automation, modules 5.1–5.4)
 ### Added
 - Section S13 "Business automation": intro (Book, L2932–L2942, no figure; phrases naming the book replaced by "this section", recorded in a source comment) and modules 5.1 Sales scripts, 5.2 Evaluating sales calls, 5.3 Job interviews, 5.4 Regulations and SOPs, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-048–fig-051.

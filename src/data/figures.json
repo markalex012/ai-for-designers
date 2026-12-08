@@ -484,6 +484,39 @@
   "approved": "2026-12-07"
  },
  {
+  "id": "fig-052",
+  "alt": {
+   "en": "Kitchen with white lower cabinets, a dark green tiled wall, bright abstract murals, a red range hood, open shelves, a wooden table with fruit and a multicoloured herringbone floor.",
+   "he": "מטבח עם ארונות תחתונים לבנים, קיר אריחים ירוק כהה, ציורי קיר מופשטים צבעוניים, קולט אדים אדום, מדפים פתוחים, שולחן עץ עם פירות ורצפת אדרה צבעונית.",
+   "ru": "Кухня с белыми нижними шкафами, темно-зеленой плиточной стеной, яркими абстрактными росписями, красной вытяжкой, открытыми полками, деревянным столом с фруктами и разноцветным полом «елочкой»."
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-053",
+  "alt": {
+   "en": "Large kitchen with arched windows, colourful swirling murals, a long dark island with velvet bar stools, red and navy cabinets, a marble countertop and a red sofa in the background.",
+   "he": "מטבח גדול עם חלונות מקושתים, ציורי קיר צבעוניים מסתלסלים, אי ארוך כהה עם כיסאות בר מקטיפה, ארונות באדום ובכחול כהה, משטח שיש וספה אדומה ברקע.",
+   "ru": "Большая кухня с арочными окнами, яркими росписями с завитками, длинным темным островом с бархатными барными стульями, красными и темно-синими шкафами, мраморной столешницей и красным диваном на заднем плане."
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
+  "id": "fig-054",
+  "alt": {
+   "en": "Black-and-white kitchen with a chequered floor, white and black cabinets, an island with wrought-iron chairs, glass-front cabinets, pendant lights and tall windows with dark curtains.",
+   "he": "מטבח בשחור־לבן עם רצפה משובצת, ארונות לבנים ושחורים, אי עם כיסאות ברזל מחושל, ארונות עם חזית זכוכית, מנורות תלויות וחלונות גבוהים עם וילונות כהים.",
+   "ru": "Черно-белая кухня с шахматным полом, белыми и черными шкафами, островом с коваными стульями, застекленными шкафами, подвесными светильниками и высокими окнами с темными шторами."
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
   "id": "fig-055",
   "alt": {
    "en": "Pop-art style living room with an orange leather sofa and bold, colourful decor",

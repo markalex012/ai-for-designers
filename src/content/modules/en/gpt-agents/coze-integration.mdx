@@ -1,0 +1,141 @@
+---
+id: "6.17"
+section: gpt-agents
+title: "Using Coze to integrate agents into other apps"
+description: "Creating an agent, API, embedding on a website, scenarios and triggers, analytics and use cases."
+sourceLines: L4375-L4423
+origin: book
+hero: fig-066
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L4376">
+
+Coze.com is a service that makes it easy to integrate GPT agents into various applications, simplifying deployment and providing powerful tools for configuring and managing agents. In this chapter we will look at how to use Coze.com to integrate your GPT agents into third-party applications such as CRM systems, messengers, websites and other platforms.
+
+</Block>
+
+## 17.1. What is Coze.com and how does it work?
+
+<Block origin="book" lines="L4378-L4381">
+
+Coze.com provides a platform for creating, managing and integrating GPT agents. The service's main features include:
+
+- **Creating and configuring agents:** A simple interface for creating agents with various functions and scenarios.
+- **API integration:** Coze.com makes it easy to connect agents to various systems through ready-made APIs.
+- **Managing interactions:** The ability to track the agents' work, analyse their effectiveness and configure the answer logic.
+
+</Block>
+
+## 17.2. Registration and initial setup
+
+<Block origin="book" lines="L4383-L4386">
+
+To start working with Coze.com:
+
+- **Registering on the platform:** Register on Coze.com and create an account.
+- **Creating your first GPT agent:** In your account, choose the option to create a new agent. The system will offer templates or let you create an agent from scratch.
+- **Setting up conversation scenarios:** Configure the conversations by specifying the types of questions the agent should handle and possible answers.
+
+</Block>
+
+## 17.3. Integrating agents through the API
+
+<Block origin="book" lines="L4388-L4390">
+
+One of Coze.com's key advantages is how easy it is to integrate agents into third-party applications:
+
+- **Getting an API key:** To start the integration, get an API key in your agent's settings.
+- **Connecting to applications:** Use the Coze.com documentation to integrate agents into your applications, whether websites, CRMs or messengers. For example, integration with a website can be done by inserting JavaScript code that connects the agent to the page.
+
+</Block>
+
+## Example code for website integration
+
+<Block origin="book" lines="L4392-L4401">
+
+```html
+<script src="https://api.coze.com/agent.js"></script>
+<script>
+  const agent = new CozeAgent('your-api-key');
+  agent.init({
+    welcomeMessage: "Hello! How can I help?",
+    onMessage: (message) => {
+      // Logic for handling messages from the user
+    }
+  });
+</script>
+```
+
+</Block>
+
+<Block origin="new" lines="after L4401">
+
+<UpdateNote checked="2026-12-07" source="https://www.coze.com/open/docs">
+
+This snippet is an illustration, not working code: we found no api.coze.com/agent.js script or CozeAgent class in Coze materials. Take the embedding code from the Coze documentation and the agent's publishing page. Check the current Coze documentation.
+
+</UpdateNote>
+
+</Block>
+
+## 17.4. Setting up custom scenarios and logic
+
+<Block origin="book" lines="L4403-L4405">
+
+Coze.com lets you configure conversation scenarios and interaction logic flexibly:
+
+- **Conversation scenarios:** Set up the message sequences the agent should use depending on the user's questions.
+- **Conditions and triggers:** Set triggers that launch certain scenarios. For example, if a user asks about prices, the agent automatically moves to giving product information.
+
+</Block>
+
+## 17.5. Managing and monitoring agents
+
+<Block origin="book" lines="L4407-L4409">
+
+After integration, it is important to keep an eye on how effectively the agents work:
+
+- **Analytics and reports:** In the Coze.com dashboard you can track metrics such as the number of interactions, user satisfaction and conversions.
+- **Feedback and adjustment:** Collect data on how users interact with the agent and adjust the scenarios to make it more effective.
+
+</Block>
+
+## 17.6. Examples of using Coze.com for different tasks
+
+<Block origin="book" lines="L4411-L4413">
+
+- **CRM integration:** Agents can automatically collect client data and pass it to your CRM system.
+- **Customer support:** Use agents to automate answers to frequent questions or to filter requests before passing them to the support team.
+- **Sales and consultations:** Agents can work in messengers and on websites, helping users choose products and place orders.
+
+</Block>
+
+## 17.7. Testing and optimising agents
+
+<Block origin="book" lines="L4415-L4417">
+
+Before a full launch, it is important to test the agents:
+
+- **Checking scenarios:** Test all possible conversation scenarios to make sure the agent responds to requests correctly.
+- **Optimising logic:** Based on the tests, improve the scenarios, add new conditions and refine the answers.
+
+</Block>
+
+## 17.8. Support and regular updates
+
+<Block origin="book" lines="L4419-L4422">
+
+For the agent to work well, it is important to update its data and scenarios regularly:
+
+- **Keeping information current:** Update product and service data so that the agent always knows about the latest changes.
+- **Adding new scenarios:** As the business grows, add new scenarios and capabilities to your agent.
+
+Coze.com is a powerful tool for integrating GPT agents into various applications and platforms. Proper configuration, flexible scenario building and a convenient interface make this service a great choice for businesses that want to automate and improve interaction with clients.
+
+</Block>

@@ -1,0 +1,113 @@
+---
+id: "6.12"
+section: gpt-agents
+title: "Setting up a virtual twin integration"
+description: "Platforms, API and webhooks, conversation logic, CRM, testing and support after launch."
+sourceLines: L4132-L4168
+origin: book
+hero: fig-062
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+
+<Block origin="book" lines="L4133">
+
+Integrating a virtual twin requires a well-thought-out approach and the right tools to ensure high-quality interaction with users across different channels. In this guide we will go through the main stages of setting up a virtual twin integration.
+
+</Block>
+
+## 1. Choosing the platform and integration tools
+
+<Block origin="book" lines="L4135-L4142">
+
+Before setting up the integration, it is important to choose suitable platforms and tools:
+
+- **Messengers (Telegram, WhatsApp, Facebook Messenger):** These platforms are ideal for quick interaction with users.
+- **Websites and apps:** Built-in chat widgets on a website or in mobile apps keep the virtual twin constantly available.
+- **CRM and task management systems:** If you need to automate data collection and manage interactions, it is useful to integrate the virtual twin with a CRM (for example, HubSpot, Salesforce) or task managers (Trello, Asana).
+
+**Recommended tools**
+
+- **Dialogflow (Google):** Suitable for integration with messengers and websites.
+- **Microsoft Bot Framework:** A universal platform for creating virtual agents and integrating them into different channels.
+- **OpenAI API:** If you use a GPT model, the OpenAI API offers flexible configuration and integration.
+
+</Block>
+
+## 2. Setting up the API and connecting platforms
+
+<Block origin="book" lines="L4144-L4146">
+
+The next step is setting up the API and connecting your agent to the platforms you need:
+
+- **Getting API keys:** To work with OpenAI or other platforms, you will need an API key that gives access to features and data.
+- **Connecting to messengers and websites:** Use an SDK or webhooks to set up message exchange between the agent and the platform. For example, in Telegram you will need to create a bot through BotFather and connect it to the GPT model through the API.
+
+</Block>
+
+<Block origin="new" lines="after L4146">
+
+An API key is a password to your account and your money. Keep it only on the server (in an environment variable or a secrets store), never put it in website or bot code or in a public repository, and revoke the key at once if it may have leaked.
+
+</Block>
+
+<Block origin="book" lines="L4147-L4148">
+
+**Example of integration via a webhook**
+
+- **In Telegram:** Set up a webhook that passes the user's messages to a server, where the GPT model processes the request, and then sends the answer back to the chat.
+
+</Block>
+
+## 3. Setting up conversation logic and scenarios
+
+<Block origin="book" lines="L4150-L4153">
+
+For the agent to work correctly, you need to set up the conversation logic:
+
+- **Creating scenarios:** Develop conversation sequences that take different requests and possible paths into account. These can be welcome messages, clarifying questions and answers to frequently asked questions.
+- **Managing context:** It is important that the agent can remember the context of the conversation, for example the user's previous answers, and adapt its replies accordingly.
+
+<p class="ai-reply"><strong>Example scenario:</strong> Hello! I'm a virtual assistant. How can I help you today? Would you like to learn about our courses or book a consultation?</p>
+
+</Block>
+
+## 4. Integrating with CRM and task management systems
+
+<Block origin="book" lines="L4155-L4158">
+
+To manage interactions with users and collect data, it is useful to integrate the virtual twin with a CRM system:
+
+- **Automating tasks:** Set up automatic recording of client data, interaction history and reminders about follow-up actions.
+- **Managing requests:** CRM integration lets you send the data received from the client straight into the system for further work (for example, follow-up calls or mailings).
+
+**Example of use:** If a user asks for information about a course, the twin can automatically save their contact details in the CRM and create a follow-up task.
+
+</Block>
+
+## 5. Testing the integration and adjusting
+
+<Block origin="book" lines="L4160-L4162">
+
+Before launch, it is important to test how the agent works in real conditions:
+
+- **Testing communication channels:** Check that messages pass correctly between the agent and the user across different platforms.
+- **Adjusting scenarios and logic:** Based on the tests, fix possible errors in the conversation logic and refine scenarios if the answers do not meet expectations.
+
+</Block>
+
+## 6. Updates and support after launch
+
+<Block origin="book" lines="L4164-L4167">
+
+After the integration, it is important to update and improve the twin's work regularly:
+
+- **Monitoring:** Use analytics tools to track activity, user satisfaction and the effectiveness of interactions.
+- **Regular content updates:** As services or products change, remember to update the scenarios and knowledge bases so that the agent always provides current information.
+
+Setting up a virtual twin integration includes choosing a suitable platform, configuring the API, creating conversation logic and connecting to data management systems. Regular testing and updating of scenarios ensure high-quality interaction with users and make the agent more effective.
+
+</Block>

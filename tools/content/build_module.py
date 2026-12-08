@@ -110,6 +110,13 @@ for n in range(S + 1, E + 1):
         r = r.strip()
         if r[:1] in '"«“' and r[-1:] in '"»”': r = r[1:-1]
         add(f'<p class="ai-reply"><strong>{esc(k)}:</strong> {esc(r)}</p>', n, 'p'); continue
+    if n in cfg.get('keyPrompts', []):
+        k, _, r = bul(txt(n)).partition(': ')
+        r = r.strip().rstrip('.').strip()
+        if r[:1] in '"«“' and r[-1:] in '"»”': r = r[1:-1].strip()
+        attr = f' label="{k.strip().replace(chr(34), "&quot;")}"'
+        if loc == 'he' and not re.search('[֐-׿]', r): attr += ' ltr'
+        add(f'<Prompt{attr}>{esc(r)}</Prompt>', n, 'p'); continue
     if n in cfg.get('labelLines', []):
         label = bul(txt(n)).rstrip(':').strip(); continue
     if n in cfg.get('listItems', []) and is_prompt(n):

@@ -1,0 +1,151 @@
+---
+id: "6.16"
+section: gpt-agents
+title: "בניית סוכן GPT ב-Telegram"
+description: "BotFather, מפתחות, הגיון הבוט, פקודות וכפתורים, בדיקות, webhooks ועדכונים."
+sourceLines: L4310-L4374
+origin: book
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L4311">
+
+Telegram היא אחת הפלטפורמות הפופולריות ביותר לשילוב סוכני GPT. סוכן GPT ב-Telegram פותח אפשרויות רחבות לאוטומציה של התקשורת עם משתמשים, לתמיכת לקוחות, להדרכה ולמשימות אחרות. בפרק הזה נעבור שלב אחר שלב על יצירת סוכן GPT ב-Telegram והגדרתו.
+
+</Block>
+
+## 16.1. למה ליצור סוכן GPT ב-Telegram?
+
+<Block origin="book" lines="L4313-L4316">
+
+שילוב סוכן GPT ב-Telegram מאפשר:
+
+- **נוחות התקשורת:** Telegram זמינה בכל הפלטפורמות והמכשירים ומאפשרת תקשורת נוחה ומהירה.
+- **אפשרויות אוטומציה רחבות:** אפשר להשתמש בסוכנים לתמיכת לקוחות, לסקרים, לטיפול בפניות ולמשימות אחרות.
+- **הרחבה ושילוב:** בוטים של Telegram משתלבים בקלות במערכות וב-API אחרים ומאפשרים לבנות תהליך אוטומטי שלם.
+
+</Block>
+
+## 16.2. הכנה והגדרה של הסביבה
+
+<Block origin="book" lines="L4318-L4325">
+
+לפני יצירת סוכן GPT ב-Telegram צריך לבצע כמה צעדי הכנה:
+
+- **יצירת בוט דרך BotFather:** ב-Telegram יוצרים בוטים בעזרת בוט מיוחד בשם BotFather.
+- פתחו את BotFather והקלידו את הפקודה ‎/newbot.
+- תנו לבוט שם ושם משתמש ייחודי.
+- קבלו את אסימון הגישה (token) שיידרש לשילוב עם GPT.
+- **חיבור ל-OpenAI GPT-4:** השתמשו ב-API של OpenAI כדי לחבר את הבוט ל-GPT-4.
+- הירשמו ל-OpenAI וקבלו מפתח API.
+- הגדירו שרת או סקריפט שיעבד את הבקשות מ-Telegram וישלח אותן ל-GPT-4 ליצירת תשובות.
+
+</Block>
+
+## 16.3. פיתוח הגיון הבוט והגדרתו
+
+<Block origin="book" lines="L4327-L4330">
+
+עכשיו, כשיש לכם אסימון גישה ומפתח API, אפשר להתחיל בפיתוח:
+
+- **יצירת אפליקציית שרת:** השתמשו ב-Python עם הספריות python-telegram-bot ו-openai כדי ליצור אפליקציית שרת שתקבל בקשות ותשלח תשובות.
+- **הגדרת הטיפול בהודעות:** כתבו את ההיגיון שלפיו הבוט יקבל הודעות ממשתמשים, ישלח אותן ל-GPT-4, יקבל תשובה ויחזיר אותה לצ'אט.
+
+**דוגמה לקוד Python פשוט**
+
+</Block>
+
+<Block origin="book" lines="L4331-L4354">
+
+```python
+from telegram import Update
+from telegram.ext import Updater, CommandHandler, MessageHandler, Filters, CallbackContext
+import openai
+# OpenAI setup
+openai.api_key = 'your_api_key'
+def start(update: Update, context: CallbackContext) -> None:
+    update.message.reply_text('שלום! אני העוזר הווירטואלי שלכם. איך אוכל לעזור?')
+def handle_message(update: Update, context: CallbackContext) -> None:
+    user_message = update.message.text
+    response = openai.Completion.create(
+        engine="text-davinci-003",
+        prompt=user_message,
+        max_tokens=150
+    )
+    update.message.reply_text(response.choices[0].text.strip())
+def main():
+    updater = Updater('your_BotFather_token', use_context=True)
+    dp = updater.dispatcher
+    dp.add_handler(CommandHandler("start", start))
+    dp.add_handler(MessageHandler(Filters.text & ~Filters.command, handle_message))
+    updater.start_polling()
+    updater.idle()
+if __name__ == '__main__':
+    main()
+```
+
+</Block>
+
+<Block origin="new" lines="after L4354">
+
+<UpdateNote checked="2026-12-07" source="https://developers.openai.com/api/docs/deprecations">
+
+הקוד הזה כבר לא ירוץ כפי שהוא: המודל text-davinci-003 והקריאה הישנה openai.Completion הושבתו על ידי OpenAI (4 בינואר 2024), והספרייה python-telegram-bot החליפה מגרסה 20 את Updater ו-Filters ב-Application וב-filters ([מדריך המעבר](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Transition-guide-to-Version-20.0)). השתמשו בקוד כסכמה של עבודת הבוט, וכתבו גרסה עובדת לפי התיעוד העדכני של OpenAI ושל python-telegram-bot. שמרו מפתחות במשתני סביבה ולא בקוד.
+
+</UpdateNote>
+
+</Block>
+
+## 16.4. הוספת פונקציות ושיפור ההיגיון
+
+<Block origin="book" lines="L4356-L4359">
+
+כדי שהבוט יהיה מועיל ויעיל, הוסיפו לו פונקציות:
+
+- **תמיכה בפקודות:** למשל, הפקודה ‎/help שמציגה מה הבוט יודע לעשות.
+- **כפתורי תשובה מהירה:** השתמשו בכפתורים המובנים של Telegram כדי להציע אפשרויות בחירה (למשל „כן”, „לא”, „למידע נוסף”).
+- **זיכרון הקשר:** אפשרו לבוט לזכור בקשות קודמות ולהשתמש בהן בתשובות הבאות לשיחה קוהרנטית יותר.
+
+</Block>
+
+## 16.5. בדיקה ותיקון
+
+<Block origin="book" lines="L4361-L4364">
+
+לפני ההשקה חשוב לבדוק את הבוט:
+
+- **בדיקה עם סוגים שונים של בקשות:** בדקו איך הבוט מגיב לתרחישים ולבקשות שונים.
+- **טיפול בשגיאות ובמצבים לא שגרתיים:** הגדירו תשובות להודעות שגויות או לא ברורות.
+- **בדיקת שמישות:** בדקו את נוחות השימוש — עד כמה הבוט מתקשר עם המשתמשים מהר ובבהירות.
+
+</Block>
+
+## 16.6. השקה וניטור
+
+<Block origin="book" lines="L4366-L4368">
+
+אחרי בדיקה מוצלחת אפשר להשיק את הבוט:
+
+- **חיבור ל-webhooks:** במקום תשאול קבוע (polling) אפשר להשתמש ב-webhooks לתגובה מיידית להודעות.
+- **ניטור ואנליטיקה:** השתמשו ברישום יומנים ובכלי אנליטיקה כדי לעקוב אחר פעילות המשתמשים ולאסוף נתונים על עבודת הבוט.
+
+</Block>
+
+## 16.7. עדכון ושיפור קבועים
+
+<Block origin="book" lines="L4370-L4374">
+
+אחרי ההשקה חשוב לעדכן ולשפר את הבוט באופן קבוע:
+
+- **הוספת תרחישים ויכולות חדשים:** הרחיבו בהדרגה את הפונקציונליות של הבוט בעזרת פקודות ותרחישי שיחה חדשים.
+- **עדכון מאגר הידע:** אם הבוט משמש לתמיכת לקוחות, עדכנו את הידע שלו באופן קבוע במידע עדכני על מוצרים ושירותים.
+- **משוב ממשתמשים:** אספו משוב ממשתמשים ושנו את הבוט לפיו.
+
+יצירת סוכן GPT ב-Telegram היא תהליך שכולל הגדרת בוט דרך BotFather, שילוב עם GPT-4 ופיתוח הגיון האינטראקציה. הגדרה נכונה ושיפור קבוע יאפשרו ליצור עוזר וירטואלי מועיל ויעיל, שיפתור את המשימות של המשתמשים וישפר את החוויה שלהם עם המותג שלכם.
+
+</Block>

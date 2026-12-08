@@ -1,0 +1,127 @@
+---
+id: "6.15"
+section: gpt-agents
+title: "Chains of GPT agents"
+description: "Agent roles, data exchange, linear and branching scenarios, orchestration and monitoring."
+sourceLines: L4265-L4309
+origin: book
+hero: fig-065
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L4266">
+
+Chains of interacting GPT agents let you automate complex processes by distributing tasks between several agents, each responsible for its own part of the work. In this chapter we will look at how to set up agent chains effectively so that the agents can coordinate their actions and exchange information, completing tasks more efficiently.
+
+</Block>
+
+## 15.1. What are chains of GPT agents?
+
+<Block origin="book" lines="L4268-L4272">
+
+Chains of GPT agents are a structure in which several agents work in sequence or in parallel, performing tasks based on shared data and passing results to each other. Such chains can be useful for automating complex business processes, multi-layered scenarios or the different stages of customer service.
+
+**Examples of use**
+
+- **Customer support:** one agent collects requests, the second processes the information, the third offers solutions.
+- **Sales funnels:** the first agent attracts clients, the second consults, the third closes the sale.
+- **Project tasks:** one agent plans, the second monitors progress, the third collects reports.
+
+</Block>
+
+## 15.2. Defining the agents' tasks and roles
+
+<Block origin="book" lines="L4274-L4278">
+
+The first step in creating a chain is defining the role and tasks of each agent:
+
+- **Role 1:** Collecting information. The agent collects initial information from the user and passes it to the next agent.
+- **Role 2:** Processing data. The agent analyses the data received, makes calculations or generates answers based on the information available.
+- **Role 3:** Providing a solution. The final agent prepares the final solution or answer and sends it to the user.
+
+**Example task:** "Create a chain where the first agent collects the client's contact details, the second analyses their interests and the third offers suitable services."
+
+</Block>
+
+## 15.3. Setting up data exchange between agents
+
+<Block origin="book" lines="L4280-L4283">
+
+For agents to work in a chain, you need to ensure the right data exchange:
+
+- **Passing data through an API:** Use an API to pass the results of one agent's work to the next agent.
+- **Shared context and parameters:** Make sure the data is passed in the right format and context so that the next agent can continue the work correctly.
+- **Storing intermediate data:** Use databases or temporary storage to keep data between the steps of the chain.
+
+</Block>
+
+## 15.4. Building interaction scenarios
+
+<Block origin="book" lines="L4285-L4292">
+
+After defining the tasks and roles, it is important to develop scenarios of interaction between the agents:
+
+- **Linear chain:** A simple scenario where agents perform tasks one after another, passing data along the chain.
+- **Branching scenarios:** In complex scenarios, different agents can receive data from one source and process it in parallel.
+- **Conditional scenarios:** Set up conditions under which certain agents join the work. For example, if a request belongs to a certain category, a specialised agent joins in.
+
+**Example scenario**
+
+- The first agent asks the user questions and collects data.
+- The second agent analyses the answers and selects a suitable product.
+- The third agent offers the product and answers clarifying questions.
+
+</Block>
+
+## 15.5. Integrating and launching the chain
+
+<Block origin="book" lines="L4294-L4297">
+
+To integrate a chain of GPT agents, you can use:
+
+- **Microservices and APIs:** Split the agents into separate microservices that can interact through APIs.
+- **Process orchestration tools:** Use tools to manage and coordinate the agents' work, such as Zapier, Integromat or your own Python-based solutions.
+- **Integration with CRM and ERP systems:** Set up data exchange between the agents and corporate systems so that tasks are carried out automatically.
+
+</Block>
+
+<Block origin="new" lines="after L4297">
+
+<UpdateNote checked="2026-12-07" source="https://www.businesswire.com/news/home/20220222005231/en/Integromat-Evolves">
+
+Integromat was renamed Make in 2022 (the old platform was later shut down). Look for it under the new name.
+
+</UpdateNote>
+
+</Block>
+
+## 15.6. Testing and debugging the chain
+
+<Block origin="book" lines="L4299-L4302">
+
+Before launch, it is important to test the whole chain:
+
+- **Checking data transfer:** Make sure data is passed correctly from one agent to another.
+- **Testing all scenarios:** Test how the agents work in various scenarios, including complex and unusual situations.
+- **Analysing delays and optimising:** Make sure processing delays are minimal and the agents work smoothly together.
+
+</Block>
+
+## 15.7. Monitoring and optimising the chain
+
+<Block origin="book" lines="L4304-L4308">
+
+After launching the chain, it is important to keep track of how it works:
+
+- **Performance monitoring:** Watch how long each task takes and how effective the chain is overall.
+- **User feedback:** Collect data on how satisfied users are and adjust the scenarios.
+- **Regular scenario updates:** As tasks or processes change, update the scenarios and add new agents as needed.
+
+Chains of interacting GPT agents let you automate complex processes and improve service quality by distributing tasks between specialised agents. Properly configured data exchange, clearly defined roles and tasks, and constant optimisation will make the agent chain work smoothly and effectively, bringing real benefit to your business or project.
+
+</Block>

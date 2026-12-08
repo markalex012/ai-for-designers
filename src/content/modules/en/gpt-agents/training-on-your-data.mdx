@@ -1,0 +1,137 @@
+---
+id: "6.14"
+section: gpt-agents
+title: "Training an agent on your own data"
+description: "Preparing data, fine-tuning, embeddings and prompts, integration, testing and examples."
+sourceLines: L4220-L4264
+origin: book
+hero: fig-064
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L4221">
+
+One of the key advantages of GPT agents is that they can be trained on specific data related to a particular business, project or industry. This lets you create agents that give more accurate, relevant and personal answers. In this chapter we will look at how to train a GPT agent on your own data and optimise its work for your business tasks.
+
+</Block>
+
+## 14.1. Why train an agent on your own data?
+
+<Block origin="book" lines="L4223-L4227">
+
+Training an agent on your data lets you:
+
+- **Make answers more relevant:** The agent will take into account the specifics of your business, its terminology and unique processes.
+- **Make recommendations more accurate:** If the agent is trained on your company's data, it can offer solutions that really work in the context of your business.
+- **Personalise communication with users:** Training on user data helps the agent better understand your audience's needs and adapt to them.
+
+**Example task:** "Train the agent on data about the company's products so that it can answer questions about their features and benefits accurately."
+
+</Block>
+
+## 14.2. Preparing data for training
+
+<Block origin="book" lines="L4229-L4237">
+
+The first step is collecting and preparing data:
+
+- **Collecting data:** Gather all relevant data, such as documents, knowledge bases, reports, client conversations and FAQs. This can be text data, tabular data or even data from a CRM.
+- **Cleaning data:** Before passing data to the model, it must be cleaned of unnecessary information, errors and duplicate records.
+- **Structuring data:** Divide the data into categories so that the agent can find its way around them quickly and choose the most suitable answers.
+
+**Types of training data**
+
+- Internal documents and instructions.
+- History of communication with clients.
+- Descriptions of products, services and cases.
+- User feedback and questions.
+
+</Block>
+
+## 14.3. Tools for training on your own data
+
+<Block origin="book" lines="L4239-L4242">
+
+There are several approaches to training an agent on your own data:
+
+- **OpenAI API with fine-tuning:** This method lets you upload your data and adapt a GPT model to it. Fine-tuning lets you teach the model new concepts, terms and scenarios.
+- **Embeddings:** Using embeddings helps the agent handle specific requests that need precise information from particular sources.
+- **In-context learning through prompts:** In some cases you can do without full fine-tuning by including key data in contextual prompts. For example, regularly adding information about products or services at the beginning of the request.
+
+</Block>
+
+<Block origin="new" lines="after L4242">
+
+<UpdateNote checked="2026-12-07" source="https://developers.openai.com/api/docs/guides/model-optimization">
+
+Fine-tuning in the OpenAI API is being wound down: existing customers can create new training jobs until 15 December 2026. For most tasks with your own data you do not need it anyway — see the block below.
+
+</UpdateNote>
+
+</Block>
+
+## 14.4. The training process
+
+<Block origin="book" lines="L4244-L4248">
+
+The training process includes several stages:
+
+- **Preparing and uploading data:** We upload the prepared data into the model for training. For fine-tuning, the data is structured and formatted in advance.
+- **Configuring the model:** We set the model's parameters, such as the number of training epochs, the data sample and the answer generation parameters.
+- **Testing on the trained data:** We check how well the model has learned the information by asking questions whose answers should be in the training data.
+- **Analysis and adjustment:** If the model's answers are far from what is expected, go back to cleaning and adjusting the data or change the training parameters.
+
+</Block>
+
+<Block origin="new" lines="after L4248">
+
+Knowledge-base search or fine-tuning? For an agent to answer from your documents, it is usually enough to give it knowledge files or connect search over your data (RAG): the system finds the relevant passages — using those same embeddings — and adds them to the request. Files are easy to update, and an answer can be checked against its source. Fine-tuning changes the style and format of answers, but it is a poor fit for facts that change often: prices, product range, rules. And the phrase "train the model on the database" typed in a chat does not train the model — it only asks it to take what you attached into account.
+
+</Block>
+
+<Block origin="book" lines="L4249">
+
+<Prompt label="Example training prompt">Train the model on our product database so that it can answer questions about features and differences between products in detail.</Prompt>
+
+</Block>
+
+## 14.5. Integrating the trained agent
+
+<Block origin="book" lines="L4251-L4253">
+
+Once the agent has been trained on the data, it needs to be integrated into your system:
+
+- **Integration with CRM and databases:** Give the agent access to current information through an API so that it can work with new data in real time.
+- **Supporting and updating data:** Update the data regularly so that the agent always works with current information, especially when new products appear or processes change.
+
+</Block>
+
+## 14.6. Testing and improving the agent
+
+<Block origin="book" lines="L4255-L4258">
+
+After training and integration, it is important to test how the agent works in real conditions:
+
+- **Checking answer accuracy:** Ask questions that require precise answers from the training data. Assess how correct and relevant the answers are.
+- **Analysing interactions with users:** Watch how the agent works in real conversations with users and collect feedback.
+- **Adjusting and retraining:** If errors or inaccuracies appear, correct the data or retrain the model.
+
+</Block>
+
+## 14.7. Examples of GPT agents trained on your own data
+
+<Block origin="book" lines="L4260-L4263">
+
+- **Customer support:** The agent can answer clients' questions quickly and accurately using data on products, company policies and instructions.
+- **Staff consultations:** The agent can serve as an internal consultant, helping employees find answers to questions about procedures or documentation.
+- **Personalised learning:** Use the agent to create training programmes where it assesses knowledge and gives recommendations based on your data.
+
+Training a GPT agent on your own data lets you create a highly effective and relevant assistant that understands the specifics of your business and helps solve tasks faster and more accurately. Proper data preparation, the choice of tools and regular updates of the knowledge base will keep the agent's work current and accurate in the long term.
+
+</Block>

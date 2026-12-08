@@ -1,0 +1,151 @@
+---
+id: "6.16"
+section: gpt-agents
+title: "Building a GPT agent in Telegram"
+description: "BotFather, keys, bot logic, commands and buttons, testing, webhooks and updates."
+sourceLines: L4310-L4374
+origin: book
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L4311">
+
+Telegram is one of the most popular platforms for integrating GPT agents. A GPT agent in Telegram opens up wide possibilities for automating communication with users, customer support, training and other tasks. In this chapter we will go step by step through creating and configuring a GPT agent in Telegram.
+
+</Block>
+
+## 16.1. Why create a GPT agent in Telegram?
+
+<Block origin="book" lines="L4313-L4316">
+
+Integrating a GPT agent into Telegram gives you:
+
+- **Convenient interaction:** Telegram is available on all platforms and devices, making communication quick and convenient.
+- **Broad automation options:** Agents can be used for customer support, surveys, processing requests and other tasks.
+- **Extensibility and integration:** Telegram bots integrate easily with other systems and APIs, letting you build a complete automated process.
+
+</Block>
+
+## 16.2. Preparing and setting up the environment
+
+<Block origin="book" lines="L4318-L4325">
+
+Before creating a GPT agent in Telegram, you need to take a few preparatory steps:
+
+- **Creating a bot through BotFather:** In Telegram, bots are created with a special bot called BotFather.
+- Open BotFather and enter the /newbot command.
+- Give your bot a name and a unique username.
+- Get the access token you will need for the GPT integration.
+- **Connecting to OpenAI GPT-4:** Use the OpenAI API to connect your bot to GPT-4.
+- Register with OpenAI and get an API key.
+- Set up a server or script that will process requests from Telegram and send them to GPT-4 to generate answers.
+
+</Block>
+
+## 16.3. Developing and configuring the bot logic
+
+<Block origin="book" lines="L4327-L4330">
+
+Now that you have an access token and an API key, you can start development:
+
+- **Creating a server application:** Use Python with the python-telegram-bot and openai libraries to create a server application that receives requests and sends answers.
+- **Setting up message handling:** Write the logic by which the bot receives messages from users, sends them to GPT-4, gets the answer and returns it to the chat.
+
+**Example of simple Python code**
+
+</Block>
+
+<Block origin="book" lines="L4331-L4354">
+
+```python
+from telegram import Update
+from telegram.ext import Updater, CommandHandler, MessageHandler, Filters, CallbackContext
+import openai
+# OpenAI setup
+openai.api_key = 'your_api_key'
+def start(update: Update, context: CallbackContext) -> None:
+    update.message.reply_text('Hello! I am your virtual assistant. How can I help?')
+def handle_message(update: Update, context: CallbackContext) -> None:
+    user_message = update.message.text
+    response = openai.Completion.create(
+        engine="text-davinci-003",
+        prompt=user_message,
+        max_tokens=150
+    )
+    update.message.reply_text(response.choices[0].text.strip())
+def main():
+    updater = Updater('your_BotFather_token', use_context=True)
+    dp = updater.dispatcher
+    dp.add_handler(CommandHandler("start", start))
+    dp.add_handler(MessageHandler(Filters.text & ~Filters.command, handle_message))
+    updater.start_polling()
+    updater.idle()
+if __name__ == '__main__':
+    main()
+```
+
+</Block>
+
+<Block origin="new" lines="after L4354">
+
+<UpdateNote checked="2026-12-07" source="https://developers.openai.com/api/docs/deprecations">
+
+This example code will no longer run as written: the text-davinci-003 model and the old openai.Completion call were shut down by OpenAI (4 January 2024), and python-telegram-bot replaced Updater and Filters with Application and filters from version 20 ([transition guide](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Transition-guide-to-Version-20.0)). Use the code as an outline of how the bot works, and write a working version from the current OpenAI and python-telegram-bot documentation. Keep keys in environment variables, not in the code.
+
+</UpdateNote>
+
+</Block>
+
+## 16.4. Adding features and improving the logic
+
+<Block origin="book" lines="L4356-L4359">
+
+To make the bot useful and effective, add more features:
+
+- **Command support:** For example, a /help command that shows what the bot can do.
+- **Quick-reply buttons:** Use Telegram's built-in buttons to offer choices (for example, "Yes", "No", "Learn more").
+- **Contextual memory:** Make the bot remember previous requests and use them in later answers for a more coherent conversation.
+
+</Block>
+
+## 16.5. Testing and adjusting
+
+<Block origin="book" lines="L4361-L4364">
+
+Before launch, it is important to test the bot:
+
+- **Checking different types of requests:** Test how the bot reacts to different scenarios and requests.
+- **Handling errors and unusual situations:** Set up answers to incorrect or unintelligible messages.
+- **Usability testing:** Check how convenient the bot is and how quickly and clearly it interacts with users.
+
+</Block>
+
+## 16.6. Launch and monitoring
+
+<Block origin="book" lines="L4366-L4368">
+
+After successful testing you can launch the bot:
+
+- **Using webhooks:** Instead of constant polling, you can use webhooks to respond to messages instantly.
+- **Monitoring and analytics:** Use logging and analytics tools to track user activity and collect data on how the bot works.
+
+</Block>
+
+## 16.7. Regular updates and improvements
+
+<Block origin="book" lines="L4370-L4374">
+
+After launch, it is important to update and improve the bot regularly:
+
+- **Adding new scenarios and features:** Gradually expand the bot's functionality by adding new commands and conversation scenarios.
+- **Updating the knowledge base:** If the bot is used for customer support, update its knowledge regularly with current information about products and services.
+- **User feedback:** Collect users' feedback and make changes based on it.
+
+Creating a GPT agent in Telegram is a process that includes setting up a bot through BotFather, integrating it with GPT-4 and developing the interaction logic. Proper setup and regular improvement will let you create a useful and effective virtual assistant that solves users' tasks and improves their experience with your brand.
+
+</Block>

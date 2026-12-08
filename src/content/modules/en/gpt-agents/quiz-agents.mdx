@@ -1,0 +1,147 @@
+---
+id: "6.13"
+section: gpt-agents
+title: "Building GPT agents with quizzes"
+description: "Goals and types of quizzes, a question bank, scoring, adaptive testing, LMS and launch."
+sourceLines: L4169-L4219
+origin: book
+hero: fig-063
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L4170">
+
+GPT agents with quizzes are a powerful tool for automating knowledge assessment, learning and audience engagement. They can be used in online education, in hiring or even to check professional skills. In this chapter we will look at how to create GPT agents that run quizzes, generate questions and give users feedback.
+
+</Block>
+
+## 13.1. Defining goals and types of quizzes
+
+<Block origin="book" lines="L4172-L4179">
+
+Before you start creating an agent with quizzes, it is important to define the goals:
+
+- **Testing knowledge:** The agent can check how well the user has learned the course material.
+- **Learning through quizzes:** During the quiz the agent can give hints and explanations.
+- **Assessing competencies:** For HR tasks the agent can assess candidates' level of knowledge.
+
+**Types of quizzes**
+
+- **Multiple choice:** Questions with several answer options, from which the correct one must be chosen.
+- **Short-answer questions:** The user has to type the answer themselves.
+- **Cases and situational tasks:** Questions where you need to analyse a situation and propose a solution.
+
+</Block>
+
+## 13.2. Choosing a platform and integration
+
+<Block origin="book" lines="L4181-L4184">
+
+To create a GPT agent with quizzes, you can use the following platforms:
+
+- **OpenAI GPT-4:** Suitable for generating text questions and analysing answers.
+- **Dialogflow:** A tool for creating conversational agents with a testing feature.
+- **Google Forms or other survey tools:** For creating quizzes easily and integrating GPT to automate answers.
+
+</Block>
+
+<Block origin="new" lines="after L4184">
+
+<UpdateNote checked="2026-12-07" source="https://developers.openai.com/api/docs/models">
+
+GPT-4 is an outdated model name. Choose a model from OpenAI's current list — see [module 6.1](../basic-gpt-agent/).
+
+</UpdateNote>
+
+</Block>
+
+<Block origin="book" lines="L4185-L4187">
+
+**Integration**
+
+- If the quiz runs in a messenger (for example, Telegram), set up a bot that asks the questions and records the answers.
+- For more complex quizzes, you can integrate GPT with testing platforms (for example, through the OpenAI API).
+
+</Block>
+
+## 13.3. Generating and configuring questions
+
+<Block origin="book" lines="L4189-L4193">
+
+For the agent to ask questions and analyse answers, it is important to think through the testing logic:
+
+- **Creating a question bank:** Prepare a set of questions divided by topic and difficulty level.
+- **Generating answer options:** Configure the agent so that it can generate several answer options for multiple-choice questions.
+- **Adapting question difficulty:** The agent can change the difficulty depending on how the user is doing.
+
+<Prompt label="Example prompt for generating questions">Write 5 questions on interior design basics with answer options. Keep in mind that the quiz is for beginners.</Prompt>
+
+</Block>
+
+## 13.4. Scoring answers and feedback
+
+<Block origin="book" lines="L4195-L4199">
+
+After receiving the answers, the agent should be able to score them and give the user feedback:
+
+- **Automatic checking:** The agent compares the user's answers with the correct ones and gives the result.
+- **Explaining mistakes:** If the user answers incorrectly, the agent can give a short explanation and suggest additional material.
+- **Hints during the quiz:** It is important that the agent can offer hints if the quiz is designed to support the user.
+
+<Prompt label="Example prompt for scoring and feedback">Analyse the user's answer to a question about colour combination rules and explain why the answer they chose is right or wrong.</Prompt>
+
+</Block>
+
+## 13.5. Interactive elements and adaptive testing
+
+<Block origin="book" lines="L4201-L4203">
+
+GPT agents can support adaptive testing, where the difficulty of questions changes depending on the user's results:
+
+- **Adaptive quizzes:** If the user answers correctly, the questions get harder. If not, the agent offers easier questions.
+- **Gamification and engagement:** Add game elements such as points, achievements or leaderboards to keep users interested.
+
+</Block>
+
+## 13.6. Integration with learning management systems (LMS)
+
+<Block origin="book" lines="L4205-L4207">
+
+For the agent to work fully in educational projects, it is useful to integrate it with an LMS:
+
+- **Adding results to the system automatically:** After the quiz, the results can be entered into the LMS database automatically.
+- **Reports and statistics:** Generating reports on quiz results to track the progress of learners or candidates.
+
+</Block>
+
+## 13.7. Testing and launching the agent
+
+<Block origin="book" lines="L4209-L4212">
+
+Before launch, you need to test how the agent works:
+
+- **Checking questions and answers:** Make sure the questions and answer options are worded correctly and match the goals of the quiz.
+- **Testing different scenarios:** Test how the agent handles different scenarios: what it does after a wrong answer, how it reacts to skipped questions, and so on.
+- **Analysing work in real time:** Run a pilot with real users and collect feedback to improve the scenarios.
+
+</Block>
+
+## 13.8. Continuous improvement and updating of questions
+
+<Block origin="book" lines="L4214-L4218">
+
+To keep quizzes relevant and effective, it is important to update the question bank regularly:
+
+- **Adding new questions:** Include current topics and new materials as they appear.
+- **Analysing quiz results:** Watch which questions users find difficult and adjust them if necessary.
+- **Adapting to changing goals:** If the quizzes are used for hiring, update them as the requirements for candidates change.
+
+GPT agents with quizzes open up wide possibilities for automating the assessment of knowledge and competencies. Well-configured questions, flexible scoring and integration with educational platforms let you create effective tools that can be used both in learning and in assessing professional skills.
+
+</Block>

@@ -1,0 +1,136 @@
+---
+id: "6.11"
+section: gpt-agents
+title: "Creating a virtual twin"
+description: "A digital assistant in the style of a specific person or brand: goals, model, scenarios, channels and ethics."
+sourceLines: L4093-L4131
+origin: book
+hero: fig-061
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L4094">
+
+Creating a virtual twin means creating a digital assistant that imitates the behaviour, communication style and knowledge of a specific person or brand. A virtual twin can be useful for personalising interaction with clients, building trust and creating a unique experience in conversations. In this chapter we will go through how to create and configure a virtual twin step by step.
+
+</Block>
+
+## 11.1. Defining the virtual twin's goals and tasks
+
+<Block origin="book" lines="L4096-L4100">
+
+The first step is to decide why you need a virtual twin and what tasks it will handle:
+
+- **Personalised communication:** The twin can imitate the communication style of a specific person (for example, the business owner or a key expert).
+- **Representing the brand:** The twin can represent the brand, emphasising what makes it unique and keeping to its corporate style.
+- **Automating answers:** The twin can answer frequently asked questions while keeping an individual communication style.
+
+**Example task:** "Create a virtual twin for the owner of a design studio who will talk to clients on their behalf and offer consultations."
+
+</Block>
+
+## 11.2. Choosing and configuring the language model
+
+<Block origin="book" lines="L4102-L4104">
+
+To create a virtual twin you will need a language model (for example, GPT-4), which has to be adapted to the style and manner of communication of a specific person:
+
+- **Collecting data on communication style:** Analyse how the person talks to clients: which phrases, expressions and tone they use.
+- **Configuring the model:** Use example conversations so that the model can imitate the communication style. Include key phrases specific to the person or brand.
+
+</Block>
+
+<Block origin="new" lines="after L4104">
+
+<UpdateNote checked="2026-12-07" source="https://developers.openai.com/api/docs/models">
+
+GPT-4 is an outdated model name. Choose a model from OpenAI's current list — see [module 6.1](../basic-gpt-agent/).
+
+</UpdateNote>
+
+</Block>
+
+<Block origin="book" lines="L4105">
+
+<Prompt label="Example prompt for configuration">Configure an agent that will talk on behalf of a designer, using a friendly and confident tone and offering solutions and recommendations that take the client's preferences into account.</Prompt>
+
+</Block>
+
+## 11.3. Creating scenarios and conversations
+
+<Block origin="book" lines="L4107-L4111">
+
+For the virtual twin to work, it is important to develop conversation scenarios that match the goals of the interaction:
+
+- **Greeting and making contact:** The twin should start the conversation the way the real person does.
+- **Clarifying requests and offers:** Depending on the client's requests, the twin should adjust to their expectations.
+- **Personalised recommendations:** The twin should offer solutions in the style typical of the real person or brand.
+
+<p class="ai-reply"><strong>Example scenario:</strong> Hello! I'm glad you came to me. Tell me how I can help. I'll be happy to find you the perfect design that matches your tastes and preferences.</p>
+
+</Block>
+
+## 11.4. Integrating with interaction channels
+
+<Block origin="book" lines="L4113-L4116">
+
+For the virtual twin to work effectively, it is important to choose the channels through which it will interact with users:
+
+- **Messengers:** Telegram, WhatsApp, Facebook Messenger are excellent platforms for integrating a virtual twin.
+- **Websites and apps:** Built-in chats on a website or in mobile apps help maintain constant interaction with clients.
+- **Social media:** The twin can be active on social media, offering consultations and answering followers' questions.
+
+</Block>
+
+## 11.5. Testing and adjusting behaviour
+
+<Block origin="book" lines="L4118-L4121">
+
+After configuring the virtual twin, it is important to test how it works:
+
+- **Testing conversation scenarios:** Check how accurately and correctly the agent imitates the communication style it was trained on.
+- **Adjusting tone and manner of speech:** Depending on users' reactions, adjust the tone and the conversation logic.
+
+**Example scenario check:** "How does the agent react to questions about discounts or unusual requests? How well do its answers match the real person's style?"
+
+</Block>
+
+## 11.6. Support and regular updates
+
+<Block origin="book" lines="L4123-L4125">
+
+To keep the virtual twin up to date, you need to update its scenarios regularly and add new examples of communication:
+
+- **Training on new data:** Collect examples of new conversations and include them in the model's training.
+- **Adapting to changes:** If the real person's communication style has changed, the twin needs to be changed accordingly.
+
+</Block>
+
+## 11.7. Ethics and privacy
+
+<Block origin="book" lines="L4127-L4129">
+
+It is important to consider ethical aspects when using virtual twins:
+
+- **Transparency:** Users should understand that they are interacting with a virtual twin, not a real person.
+- **Data privacy:** Make sure the virtual twin follows the rules for processing user data and does not violate their privacy.
+
+</Block>
+
+<Block origin="new" lines="after L4129">
+
+If the twin speaks on behalf of a real person, get that person's explicit consent and agree on what the twin does not handle on its own: prices, deadlines, commitments, personal topics. The person or company is responsible for what is said, so review the twin's answers regularly.
+
+</Block>
+
+<Block origin="book" lines="L4130">
+
+Creating a virtual twin is a powerful tool for more personal and automated interaction with clients. Proper configuration, testing and regular updates of the twin make communication with clients more individual and effective while preserving the unique style of your brand or personality.
+
+</Block>

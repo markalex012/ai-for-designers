@@ -1795,5 +1795,523 @@
   "boldLines": [
    4057
   ]
+ },
+ {
+  "id": "6.11",
+  "slug": "virtual-twin",
+  "section": "gpt-agents",
+  "start": 4093,
+  "end": 4131,
+  "title": {
+   "ru": "Создание виртуального двойника",
+   "en": "Creating a virtual twin",
+   "he": "יצירת תאום וירטואלי"
+  },
+  "description": {
+   "ru": "Цифровой ассистент в стиле конкретного человека или бренда: цели, модель, сценарии, каналы и этика.",
+   "en": "A digital assistant in the style of a specific person or brand: goals, model, scenarios, channels and ethics.",
+   "he": "עוזר דיגיטלי בסגנון של אדם או מותג מסוים: מטרות, מודל, תרחישים, ערוצים ואתיקה."
+  },
+  "hero": "fig-061",
+  "headings": [
+   4095,
+   4101,
+   4106,
+   4112,
+   4117,
+   4122,
+   4126
+  ],
+  "boldLines": [],
+  "keyParas": [
+   4100,
+   4121
+  ],
+  "keyPrompts": [
+   4105
+  ],
+  "keyReplies": [
+   4111
+  ],
+  "inserts": [
+   {
+    "after": 4104,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://developers.openai.com/api/docs/models",
+    "text": {
+     "ru": "GPT-4 — устаревшее название модели. Выбирайте модель по актуальному списку OpenAI, подробнее — в [модуле 6.1](../basic-gpt-agent/).",
+     "en": "GPT-4 is an outdated model name. Choose a model from OpenAI's current list — see [module 6.1](../basic-gpt-agent/).",
+     "he": "GPT-4 הוא שם של מודל מיושן. בחרו מודל מתוך הרשימה העדכנית של OpenAI — ראו [מודול 6.1](../basic-gpt-agent/)."
+    }
+   },
+   {
+    "after": 4129,
+    "text": {
+     "ru": "Если двойник говорит от имени реального человека, получите его явное согласие и договоритесь, о чём двойник не говорит сам: цены, сроки, обязательства, личные темы. Ответственность за сказанное несут человек или компания, поэтому регулярно проверяйте ответы двойника.",
+     "en": "If the twin speaks on behalf of a real person, get that person's explicit consent and agree on what the twin does not handle on its own: prices, deadlines, commitments, personal topics. The person or company is responsible for what is said, so review the twin's answers regularly.",
+     "he": "אם התאום מדבר בשם אדם אמיתי, קבלו את הסכמתו המפורשת וסכמו על מה התאום לא עונה בעצמו: מחירים, לוחות זמנים, התחייבויות, נושאים אישיים. האחריות למה שנאמר היא של האדם או החברה, לכן בדקו את תשובות התאום באופן קבוע."
+    }
+   }
+  ]
+ },
+ {
+  "id": "6.12",
+  "slug": "virtual-twin-integration",
+  "section": "gpt-agents",
+  "start": 4132,
+  "end": 4168,
+  "title": {
+   "ru": "Как настроить интеграцию виртуального двойника",
+   "en": "Setting up a virtual twin integration",
+   "he": "איך להגדיר שילוב של תאום וירטואלי"
+  },
+  "description": {
+   "ru": "Платформы, API и вебхуки, логика диалогов, CRM, тестирование и поддержка после запуска.",
+   "en": "Platforms, API and webhooks, conversation logic, CRM, testing and support after launch.",
+   "he": "פלטפורמות, API ו-webhooks, הגיון השיחה, CRM, בדיקות ותמיכה אחרי ההשקה."
+  },
+  "hero": "fig-062",
+  "headings": [
+   4134,
+   4143,
+   4149,
+   4154,
+   4159,
+   4163
+  ],
+  "boldLines": [
+   4139,
+   4147
+  ],
+  "keyReplies": [
+   4153
+  ],
+  "keyParas": [
+   4158
+  ],
+  "inserts": [
+   {
+    "after": 4146,
+    "text": {
+     "ru": "Ключ API — это пароль к вашему аккаунту и вашим деньгам. Храните его только на сервере (в переменной окружения или хранилище секретов), никогда не вставляйте в код сайта, бота или в публичный репозиторий и сразу отзовите ключ, если он мог утечь.",
+     "en": "An API key is a password to your account and your money. Keep it only on the server (in an environment variable or a secrets store), never put it in website or bot code or in a public repository, and revoke the key at once if it may have leaked.",
+     "he": "מפתח API הוא סיסמה לחשבון ולכסף שלכם. שמרו אותו רק בשרת (במשתנה סביבה או בכספת סודות), לעולם אל תכניסו אותו לקוד של אתר, בוט או מאגר ציבורי, ובטלו את המפתח מיד אם ייתכן שדלף."
+    }
+   }
+  ]
+ },
+ {
+  "id": "6.13",
+  "slug": "quiz-agents",
+  "section": "gpt-agents",
+  "start": 4169,
+  "end": 4219,
+  "title": {
+   "ru": "Создание GPT-агентов с тестами",
+   "en": "Building GPT agents with quizzes",
+   "he": "בניית סוכני GPT עם מבחנים"
+  },
+  "description": {
+   "ru": "Цели и типы тестов, банк вопросов, оценка ответов, адаптивность, LMS и запуск.",
+   "en": "Goals and types of quizzes, a question bank, scoring, adaptive testing, LMS and launch.",
+   "he": "מטרות וסוגי מבחנים, מאגר שאלות, הערכת תשובות, התאמה דינמית, LMS והשקה."
+  },
+  "hero": "fig-063",
+  "headings": [
+   4171,
+   4180,
+   4188,
+   4194,
+   4200,
+   4204,
+   4208,
+   4213
+  ],
+  "boldLines": [
+   4176,
+   4185
+  ],
+  "keyPrompts": [
+   4193,
+   4199
+  ],
+  "inserts": [
+   {
+    "after": 4184,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://developers.openai.com/api/docs/models",
+    "text": {
+     "ru": "GPT-4 — устаревшее название модели. Выбирайте модель по актуальному списку OpenAI, подробнее — в [модуле 6.1](../basic-gpt-agent/).",
+     "en": "GPT-4 is an outdated model name. Choose a model from OpenAI's current list — see [module 6.1](../basic-gpt-agent/).",
+     "he": "GPT-4 הוא שם של מודל מיושן. בחרו מודל מתוך הרשימה העדכנית של OpenAI — ראו [מודול 6.1](../basic-gpt-agent/)."
+    }
+   }
+  ]
+ },
+ {
+  "id": "6.14",
+  "slug": "training-on-your-data",
+  "section": "gpt-agents",
+  "start": 4220,
+  "end": 4264,
+  "title": {
+   "ru": "Обучение агента на собственных данных",
+   "en": "Training an agent on your own data",
+   "he": "אימון סוכן על הנתונים שלכם"
+  },
+  "description": {
+   "ru": "Подготовка данных, fine-tuning, embeddings и промпты, интеграция, тестирование и примеры.",
+   "en": "Preparing data, fine-tuning, embeddings and prompts, integration, testing and examples.",
+   "he": "הכנת נתונים, fine-tuning, embeddings ופרומפטים, שילוב, בדיקות ודוגמאות."
+  },
+  "hero": "fig-064",
+  "headings": [
+   4222,
+   4228,
+   4238,
+   4243,
+   4250,
+   4254,
+   4259
+  ],
+  "boldLines": [
+   4233
+  ],
+  "keyParas": [
+   4227
+  ],
+  "keyPrompts": [
+   4249
+  ],
+  "inserts": [
+   {
+    "after": 4242,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://developers.openai.com/api/docs/guides/model-optimization",
+    "text": {
+     "ru": "Дообучение (fine-tuning) в API OpenAI сворачивается: создавать новые задачи обучения действующие клиенты могут до 15 декабря 2026 года. Для большинства задач с собственными данными оно и не нужно — см. блок ниже.",
+     "en": "Fine-tuning in the OpenAI API is being wound down: existing customers can create new training jobs until 15 December 2026. For most tasks with your own data you do not need it anyway — see the block below.",
+     "he": "ה-fine-tuning ב-API של OpenAI מצומצם: לקוחות קיימים יכולים ליצור משימות אימון חדשות עד 15 בדצמבר 2026. לרוב המשימות עם הנתונים שלכם אין בו צורך בכל מקרה — ראו את הבלוק הבא."
+    }
+   },
+   {
+    "after": 4248,
+    "text": {
+     "ru": "Поиск по базе знаний или дообучение? Чтобы агент отвечал по вашим документам, обычно достаточно дать ему файлы знаний или подключить поиск по вашей базе (RAG): система находит подходящие фрагменты — с помощью тех самых embeddings — и подставляет их в запрос. Файлы легко обновить, а ответ можно сверить с источником. Дообучение меняет стиль и формат ответов, но плохо подходит для фактов, которые часто меняются: цены, ассортимент, правила. А фраза «обучи модель на базе данных» в чате модель не обучает — она лишь просит её учесть то, что вы приложили.",
+     "en": "Knowledge-base search or fine-tuning? For an agent to answer from your documents, it is usually enough to give it knowledge files or connect search over your data (RAG): the system finds the relevant passages — using those same embeddings — and adds them to the request. Files are easy to update, and an answer can be checked against its source. Fine-tuning changes the style and format of answers, but it is a poor fit for facts that change often: prices, product range, rules. And the phrase \"train the model on the database\" typed in a chat does not train the model — it only asks it to take what you attached into account.",
+     "he": "חיפוש במאגר ידע או fine-tuning? כדי שהסוכן יענה לפי המסמכים שלכם, בדרך כלל מספיק לתת לו קבצי ידע או לחבר חיפוש בנתונים שלכם (RAG): המערכת מוצאת את הקטעים המתאימים — בעזרת אותם embeddings — ומוסיפה אותם לבקשה. קל לעדכן קבצים, ואפשר לבדוק תשובה מול המקור. Fine-tuning משנה את הסגנון והפורמט של התשובות, אבל מתאים פחות לעובדות שמשתנות לעיתים קרובות: מחירים, מבחר מוצרים, כללים. והמשפט „אמן את המודל על מאגר הנתונים” בצ'אט לא מאמן את המודל — הוא רק מבקש ממנו להתחשב במה שצירפתם."
+    }
+   }
+  ]
+ },
+ {
+  "id": "6.15",
+  "slug": "agent-chains",
+  "section": "gpt-agents",
+  "start": 4265,
+  "end": 4309,
+  "title": {
+   "ru": "Цепочки взаимодействия GPT-агентов",
+   "en": "Chains of GPT agents",
+   "he": "שרשראות של סוכני GPT"
+  },
+  "description": {
+   "ru": "Роли агентов, обмен данными, линейные и разветвлённые сценарии, оркестрация и мониторинг.",
+   "en": "Agent roles, data exchange, linear and branching scenarios, orchestration and monitoring.",
+   "he": "תפקידי הסוכנים, העברת נתונים, תרחישים ליניאריים ומסועפים, תזמור וניטור."
+  },
+  "hero": "fig-065",
+  "headings": [
+   4267,
+   4273,
+   4279,
+   4284,
+   4293,
+   4298,
+   4303
+  ],
+  "boldLines": [
+   4269,
+   4289
+  ],
+  "keyParas": [
+   4278
+  ],
+  "inserts": [
+   {
+    "after": 4297,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://www.businesswire.com/news/home/20220222005231/en/Integromat-Evolves",
+    "text": {
+     "ru": "Сервис Integromat в 2022 году переименован в Make (старая платформа затем закрыта). Ищите его под новым названием.",
+     "en": "Integromat was renamed Make in 2022 (the old platform was later shut down). Look for it under the new name.",
+     "he": "השירות Integromat שינה את שמו ל-Make ב-2022 (הפלטפורמה הישנה נסגרה מאוחר יותר). חפשו אותו בשם החדש."
+    }
+   }
+  ]
+ },
+ {
+  "id": "6.16",
+  "slug": "telegram-agent",
+  "section": "gpt-agents",
+  "start": 4310,
+  "end": 4374,
+  "title": {
+   "ru": "Создание GPT-агента в Telegram",
+   "en": "Building a GPT agent in Telegram",
+   "he": "בניית סוכן GPT ב-Telegram"
+  },
+  "description": {
+   "ru": "BotFather, ключи, логика бота, команды и кнопки, тестирование, вебхуки и обновления.",
+   "en": "BotFather, keys, bot logic, commands and buttons, testing, webhooks and updates.",
+   "he": "BotFather, מפתחות, הגיון הבוט, פקודות וכפתורים, בדיקות, webhooks ועדכונים."
+  },
+  "headings": [
+   4312,
+   4317,
+   4326,
+   4355,
+   4360,
+   4365,
+   4369
+  ],
+  "boldLines": [
+   4330
+  ],
+  "code": [
+   {
+    "start": 4331,
+    "end": 4354,
+    "lang": "python",
+    "indent": {
+     "4337": 4,
+     "4339": 4,
+     "4340": 4,
+     "4344": 4,
+     "4345": 4,
+     "4347": 4,
+     "4348": 4,
+     "4349": 4,
+     "4350": 4,
+     "4351": 4,
+     "4352": 4,
+     "4354": 4,
+     "4341": 8,
+     "4342": 8,
+     "4343": 8
+    }
+   }
+  ],
+  "inserts": [
+   {
+    "after": 4354,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://developers.openai.com/api/docs/deprecations",
+    "text": {
+     "ru": "Этот код уже не запустится в исходном виде: модель text-davinci-003 и старый вызов openai.Completion отключены OpenAI (4 января 2024 года), а библиотека python-telegram-bot с версии 20 заменила Updater и Filters на Application и filters ([руководство по переходу](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Transition-guide-to-Version-20.0)). Используйте код как схему работы бота, а рабочий вариант пишите по текущей документации OpenAI и python-telegram-bot. Ключи храните в переменных окружения, а не в коде.",
+     "en": "This example code will no longer run as written: the text-davinci-003 model and the old openai.Completion call were shut down by OpenAI (4 January 2024), and python-telegram-bot replaced Updater and Filters with Application and filters from version 20 ([transition guide](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Transition-guide-to-Version-20.0)). Use the code as an outline of how the bot works, and write a working version from the current OpenAI and python-telegram-bot documentation. Keep keys in environment variables, not in the code.",
+     "he": "הקוד הזה כבר לא ירוץ כפי שהוא: המודל text-davinci-003 והקריאה הישנה openai.Completion הושבתו על ידי OpenAI (4 בינואר 2024), והספרייה python-telegram-bot החליפה מגרסה 20 את Updater ו-Filters ב-Application וב-filters ([מדריך המעבר](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Transition-guide-to-Version-20.0)). השתמשו בקוד כסכמה של עבודת הבוט, וכתבו גרסה עובדת לפי התיעוד העדכני של OpenAI ושל python-telegram-bot. שמרו מפתחות במשתני סביבה ולא בקוד."
+    }
+   }
+  ]
+ },
+ {
+  "id": "6.17",
+  "slug": "coze-integration",
+  "section": "gpt-agents",
+  "start": 4375,
+  "end": 4423,
+  "title": {
+   "ru": "Сервис Coze для интеграции агентов в другие приложения",
+   "en": "Using Coze to integrate agents into other apps",
+   "he": "שימוש ב-Coze לשילוב סוכנים באפליקציות אחרות"
+  },
+  "description": {
+   "ru": "Создание агента, API, встраивание на сайт, сценарии и триггеры, аналитика и примеры задач.",
+   "en": "Creating an agent, API, embedding on a website, scenarios and triggers, analytics and use cases.",
+   "he": "יצירת סוכן, API, הטמעה באתר, תרחישים וטריגרים, אנליטיקה ודוגמאות שימוש."
+  },
+  "hero": "fig-066",
+  "headings": [
+   4377,
+   4382,
+   4387,
+   4402,
+   4406,
+   4410,
+   4414,
+   4418
+  ],
+  "boldLines": [],
+  "code": [
+   {
+    "start": 4392,
+    "end": 4401,
+    "lang": "html",
+    "indent": {
+     "4394": 2,
+     "4395": 2,
+     "4396": 4,
+     "4397": 4,
+     "4398": 6,
+     "4399": 4,
+     "4400": 2
+    }
+   }
+  ],
+  "inserts": [
+   {
+    "after": 4401,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://www.coze.com/open/docs",
+    "text": {
+     "ru": "Этот фрагмент — иллюстрация, а не готовый код: скрипта api.coze.com/agent.js и класса CozeAgent в материалах Coze мы не нашли. Код для встраивания берите из документации Coze и со страницы публикации агента. Сверяйтесь с актуальной документацией Coze.",
+     "en": "This snippet is an illustration, not working code: we found no api.coze.com/agent.js script or CozeAgent class in Coze materials. Take the embedding code from the Coze documentation and the agent's publishing page. Check the current Coze documentation.",
+     "he": "הקטע הזה הוא המחשה ולא קוד עובד: לא מצאנו בחומרים של Coze סקריפט api.coze.com/agent.js או מחלקה CozeAgent. את קוד ההטמעה קחו מהתיעוד של Coze ומעמוד הפרסום של הסוכן. בדקו את התיעוד העדכני של Coze."
+    }
+   }
+  ]
+ },
+ {
+  "id": "6.18",
+  "slug": "gpt-store",
+  "section": "gpt-agents",
+  "start": 4424,
+  "end": 4468,
+  "title": {
+   "ru": "Работа с GPT Store",
+   "en": "Working with the GPT Store",
+   "he": "עבודה עם GPT Store"
+  },
+  "description": {
+   "ru": "Создание, публикация, интеграция, тестирование и монетизация агентов в магазине.",
+   "en": "Creating, publishing, integrating, testing and monetising agents in a store.",
+   "he": "יצירה, פרסום, שילוב, בדיקה ומונטיזציה של סוכנים בחנות."
+  },
+  "hero": "fig-067",
+  "headings": [
+   4426,
+   4432,
+   4437,
+   4443,
+   4448,
+   4453,
+   4457,
+   4463
+  ],
+  "boldLines": [],
+  "keyParas": [
+   4431,
+   4442,
+   4462
+  ],
+  "inserts": [
+   {
+    "after": 4425,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+    "text": {
+     "ru": "Описание магазина в этой главе общее и с реальным GPT Store в ChatGPT совпадает не во всём: в справке OpenAI о создании GPT нет ни установки своей цены, ни подписок, ни лицензий. Главное — пользовательские GPTs выводятся из работы (плановая дата — 11 декабря 2026 года), их страницы станут недоступны; на смену приходят плагины и проекты. Прежде чем строить бизнес на магазине агентов, проверьте актуальные правила конкретной платформы.",
+     "en": "The store described in this chapter is generic and does not fully match the real GPT Store in ChatGPT: OpenAI's help on creating GPTs mentions no custom pricing, subscriptions or licences. Most importantly, custom GPTs are being retired (scheduled date: 11 December 2026) and their pages will become inaccessible; plugins and projects take their place. Before building a business on an agent store, check the current rules of the specific platform.",
+     "he": "החנות שמתוארת בפרק כללית ולא תואמת בכול את GPT Store האמיתית ב-ChatGPT: בעזרה של OpenAI על יצירת GPT אין קביעת מחיר משלכם, מנויים או רישיונות. והעיקר — ה-GPTs המותאמים אישית יוצאים משימוש (התאריך המתוכנן: 11 בדצמבר 2026), והעמודים שלהם יהיו לא נגישים; את מקומם תופסים תוספים ופרויקטים. לפני שבונים עסק על חנות סוכנים, בדקו את הכללים העדכניים של הפלטפורמה הספציפית."
+    }
+   }
+  ]
+ },
+ {
+  "id": "6.19",
+  "slug": "monetizing-agents",
+  "section": "gpt-agents",
+  "start": 4469,
+  "end": 4508,
+  "title": {
+   "ru": "Как эффективно монетизировать агентов",
+   "en": "How to monetise agents effectively",
+   "he": "איך לייצר הכנסה מסוכנים ביעילות"
+  },
+  "description": {
+   "ru": "Бизнес-модели, ценообразование, ценностное предложение, продвижение, аналитика и рост.",
+   "en": "Business models, pricing, value proposition, promotion, analytics and growth.",
+   "he": "מודלים עסקיים, תמחור, הצעת ערך, קידום, אנליטיקה וצמיחה."
+  },
+  "hero": "fig-068",
+  "headings": [
+   4471,
+   4482,
+   4487,
+   4492,
+   4497,
+   4502
+  ],
+  "boldLines": [],
+  "subheads": [
+   4473,
+   4476,
+   4479
+  ],
+  "inserts": [
+   {
+    "after": 4470,
+    "kind": "update",
+    "checked": "2026-12-07",
+    "source": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+    "text": {
+     "ru": "Стратегии этой главы подходят для любого платного продукта на основе агента. Но учтите: пользовательские GPTs в ChatGPT выводятся из работы, а встроенных инструментов продажи, о которых здесь идёт речь, в справке OpenAI нет — подробнее в [модуле 6.18](../gpt-store/).",
+     "en": "The strategies in this chapter work for any paid agent-based product. But note that custom GPTs in ChatGPT are being retired, and OpenAI's help mentions none of the built-in selling tools discussed here — see [module 6.18](../gpt-store/).",
+     "he": "האסטרטגיות בפרק מתאימות לכל מוצר בתשלום שמבוסס על סוכן. אבל שימו לב: ה-GPTs המותאמים אישית ב-ChatGPT יוצאים משימוש, ובעזרה של OpenAI אין את כלי המכירה המובנים שמדובר בהם כאן — ראו [מודול 6.18](../gpt-store/)."
+    }
+   }
+  ]
+ },
+ {
+  "id": "6.20",
+  "slug": "ads-in-agents",
+  "section": "gpt-agents",
+  "start": 4509,
+  "end": 4545,
+  "title": {
+   "ru": "Встраивание рекламы в агентов",
+   "en": "Building ads into agents",
+   "he": "שילוב פרסומות בסוכנים"
+  },
+  "description": {
+   "ru": "Форматы рекламы, стратегии встраивания, партнёрские сети, аналитика и этика.",
+   "en": "Ad formats, placement strategies, affiliate networks, analytics and ethics.",
+   "he": "פורמטים של פרסום, אסטרטגיות שילוב, רשתות שותפים, אנליטיקה ואתיקה."
+  },
+  "hero": "fig-069",
+  "headings": [
+   4511,
+   4516,
+   4522,
+   4527,
+   4532,
+   4537,
+   4541
+  ],
+  "boldLines": [],
+  "keyParas": [
+   4515,
+   4531,
+   4542,
+   4543
+  ],
+  "inserts": [
+   {
+    "after": 4540,
+    "text": {
+     "ru": "Во многих странах рекламу и партнёрские ссылки по закону нужно явно помечать — например, этого требуют правила FTC в США. Помечайте такие ответы прямо в тексте («реклама», «партнёрская ссылка»), не выдавайте оплаченную рекомендацию за нейтральный совет и заранее проверьте правила партнёрской программы и платформы, на которой работает агент.",
+     "en": "In many countries ads and affiliate links must by law be clearly labelled — US FTC rules require this, for example. Label such answers right in the text (\"ad\", \"affiliate link\"), do not present a paid recommendation as neutral advice, and check the rules of the affiliate programme and of the platform the agent runs on in advance.",
+     "he": "במדינות רבות חובה לפי החוק לסמן בבירור פרסומות וקישורי שותפים — למשל, כללי ה-FTC בארה\"ב דורשים זאת. סמנו תשובות כאלה בתוך הטקסט („פרסומת”, „קישור שותפים”), אל תציגו המלצה בתשלום כעצה ניטרלית, ובדקו מראש את כללי תוכנית השותפים ואת כללי הפלטפורמה שבה הסוכן פועל."
+    }
+   }
+  ]
  }
 ]

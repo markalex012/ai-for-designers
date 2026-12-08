@@ -2,6 +2,16 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-08 — Part 6 complete (modules 6.11–6.20)
+### Added
+- Modules 6.11 Creating a virtual twin, 6.12 Virtual twin integration, 6.13 GPT agents with quizzes, 6.14 Training an agent on your own data, 6.15 Chains of GPT agents, 6.16 A GPT agent in Telegram, 6.17 Coze, 6.18 Working with the GPT Store, 6.19 Monetising agents, 6.20 Ads in agents, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-061–fig-069.
+- Update notes (checked 2026-12-07, with sources): GPT-4 outdated, link to 6.1 (6.11, 6.13); fine-tuning new jobs only until 2026-12-15 (6.14); Integromat renamed Make in 2022 (6.15); the Telegram code uses the shut-down text-davinci-003 / openai.Completion and the pre-v20 python-telegram-bot API, kept verbatim as an outline (6.16); the Coze snippet (api.coze.com/agent.js, CozeAgent) could not be found in Coze materials, use Coze docs (6.17); the generic store of 6.18–6.19 does not match the GPT Store, custom GPTs retire on 2026-12-11 (6.18, 6.19).
+- New blocks: consent of the person behind a virtual twin (6.11); API key safety (6.12); knowledge-base search (RAG) vs fine-tuning (6.14); legal labelling of ads and affiliate links (6.20). The note in 6.16 no longer says "code from the book".
+- Generator: `keyPrompts` (a "Label: "prompt"" line becomes a labelled prompt). HE code blocks keep comments and placeholders in English (Hebrew comments flipped in bidi).
+### Tested
+- `npm run build`: locale parity (65 modules × 3 locales), publication guard (380 files), Pagefind 258 pages. Coverage script: every source line of 6.11–6.20 present in RU. Browser: S14 lists 6.1…6.20 then A4, A5; HE 6.14, 6.16, 6.17 at 375 px without horizontal overflow, code blocks LTR. Book mentioned only in the footer (other hit: "book clients").
+- Not verified: the Coze developer docs render only with JavaScript, so the current Coze embed code was not read; the note says only what could be confirmed.
+
 ## 2026-12-07 — Part 6, batch 1 (GPT agents, modules 6.1–6.10)
 ### Added
 - Section S14 "AI Assistants and GPT Agents": intro (Book, L3608–L3616; phrases naming the book replaced by "this section", recorded in a source comment) and modules 6.1 Building a basic GPT agent, 6.2 Types of GPT agents for designers, 6.3 A virtual design assistant, 6.4 Hands-on: a course sales consultant agent, 6.5 Improving the agent's answers, 6.6 How a GPT agent learns from real data, 6.7 Collecting feedback from clients, 6.8 Embedding a conversation interface, 6.9 Making the interface intuitive, 6.10 Testing, adjusting and launching, in EN/HE/RU (draft; EN/HE translated from RU). They sort before A4/A5. Alt text for fig-055–fig-060.

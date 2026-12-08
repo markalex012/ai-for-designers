@@ -2,6 +2,15 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-08 — Part 7 complete (modules 7.10–7.18)
+### Added
+- Modules 7.10 Creative techniques, 7.11 Marketplace content, 7.12 Email chains, 7.13 Headlines, 7.14 Naming, 7.15 Editing and proofreading, 7.16 Translation, 7.17 SEO texts, 7.18 Website copy, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-079–fig-083.
+- Update notes (checked 2026-12-08, with sources): the FTC final rule of August 2024 bans fake reviews, including AI-generated ones, with civil penalties; use only genuine reviews with consent (7.11); Google states it has no preferred word count, so the "1000–1500 words" rule is outdated (7.17).
+- New blocks: email only subscribers, consent and unsubscribe links, no bought lists (7.12); current year in trend examples (7.13, 7.17, 7.18); the model cannot check domain or trademark availability, check with a registrar and WIPO Global Brand Database (7.14); check AI edits against the original (7.15); human review of translations that safety, money or obligations depend on (7.16).
+- Source notes: L5301 truncated last sentence kept as in the source (7.10); L5639 typo «упростить» → «упрости» (7.15).
+### Tested
+- `npm run build`: locale parity (86 modules × 3 locales), publication guard (446 files), Pagefind 321 pages. Coverage script: every source line of 7.10–7.18 present in RU. Browser: S10 lists 7.1…7.18 in order; HE 7.13 and 7.17 at 375 px without horizontal overflow, update notes with source links. Book mentioned only in the footer (other hits: the 7.9 navigation link, "Book a consultation").
+
 ## 2026-12-08 — Part 7, batch 1 (Content Studio, modules 7.1–7.9)
 ### Added
 - Section S10 "Content Studio": intro (Book, L4547–L4556, hero fig-070; phrases naming the book replaced by "this section", recorded in a source comment) and modules 7.1 Texts for different platforms, 7.2 Content planning, 7.3 Storytelling, 7.4 Video scripts, 7.5 Warm-up sequences, 7.6 Presentations, 7.7 Multi-format content, 7.8 Lead magnets, 7.9 Writing a book with ChatGPT, in EN/HE/RU (draft; EN/HE translated from RU, hashtags localised). Alt text for fig-070–fig-078.

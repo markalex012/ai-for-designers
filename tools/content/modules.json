@@ -2792,5 +2792,296 @@
     }
    }
   ]
+ },
+ {
+  "id": "7.10",
+  "slug": "creative-techniques",
+  "section": "content-studio",
+  "start": 5227,
+  "end": 5301,
+  "title": {
+   "ru": "Креативные техники для генерации идей",
+   "en": "Creative techniques for generating ideas",
+   "he": "טכניקות יצירתיות לפיתוח רעיונות"
+  },
+  "description": {
+   "ru": "Мозговой штурм, шесть шляп, SCAMPER, случайные ассоциации и морфологический анализ с ChatGPT.",
+   "en": "Brainstorming, Six Thinking Hats, SCAMPER, random association and morphological analysis with ChatGPT.",
+   "he": "סיעור מוחות, ששת הכובעים, SCAMPER, אסוציאציות אקראיות וניתוח מורפולוגי עם ChatGPT."
+  },
+  "listItems": [
+   5260,
+   5261,
+   5262,
+   5263
+  ],
+  "note": {
+   "ru": "L5301: последнее предложение в книге оборвано («Независимо от того, нужен ли вам … или концепции.»); оставлено как в источнике.",
+   "en": "L5301: the last sentence breaks off in the source (\"Whether you need … or concepts.\"); kept as in the source.",
+   "he": "L5301: the last sentence breaks off in the source (\"Whether you need … or concepts.\"); kept as in the source."
+  }
+ },
+ {
+  "id": "7.11",
+  "slug": "marketplace-content",
+  "section": "content-studio",
+  "start": 5302,
+  "end": 5378,
+  "title": {
+   "ru": "Контент для маркетплейсов",
+   "en": "Marketplace content",
+   "he": "תוכן למרקטפלייסים"
+  },
+  "description": {
+   "ru": "Описания, фото, отзывы, видео и инфографика; SEO и адаптация под Amazon, Etsy и другие площадки.",
+   "en": "Descriptions, photos, reviews, video and infographics; SEO and adapting to Amazon, Etsy and other platforms.",
+   "he": "תיאורים, תמונות, ביקורות, וידאו ואינפוגרפיקה; SEO והתאמה ל-Amazon, ל-Etsy ולפלטפורמות אחרות."
+  },
+  "hero": "fig-079",
+  "inserts": [
+   {
+    "after": 5322,
+    "kind": "update",
+    "checked": "2026-12-08",
+    "source": "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials",
+    "text": {
+     "ru": "AI помогает оформлять только настоящие отзывы — с согласия клиентов. Не пишите отзывы за клиентов и не генерируйте их: это обман покупателей, правила маркетплейсов такое запрещают. В США в августе 2024 года FTC приняла правило, прямо запрещающее поддельные отзывы, в том числе созданные AI, со штрафами для нарушителей. Фото и мокапы тоже должны показывать товар таким, какой он есть.",
+     "en": "AI should help format only genuine reviews, with clients' consent. Do not write reviews on clients' behalf or generate them: it deceives buyers, and marketplace rules forbid it. In the US, in August 2024 the FTC adopted a rule that explicitly bans fake reviews, including AI-generated ones, with civil penalties for violators. Photos and mockups must also show the product as it really is.",
+     "he": "AI צריך לעזור לעצב רק ביקורות אמיתיות, בהסכמת הלקוחות. אל תכתבו ביקורות במקום לקוחות ואל תייצרו אותן: זו הטעיה של הקונים, וכללי המרקטפלייסים אוסרים זאת. בארה\"ב, באוגוסט 2024 אימצה ה-FTC כלל שאוסר במפורש ביקורות מזויפות, כולל כאלה שנוצרו על ידי AI, עם קנסות למפרים. גם תמונות והדמיות צריכות להציג את המוצר כפי שהוא באמת."
+    }
+   }
+  ]
+ },
+ {
+  "id": "7.12",
+  "slug": "email-chains",
+  "section": "content-studio",
+  "start": 5379,
+  "end": 5454,
+  "title": {
+   "ru": "Цепочки писем для email-рассылки",
+   "en": "Email chains",
+   "he": "רצפי מיילים לדיוור"
+  },
+  "description": {
+   "ru": "Цель, структура цепочки, тексты писем, сегментация, анализ и готовые цепочки для студии.",
+   "en": "Goal, chain structure, email copy, segmentation, analysis and ready-made chains for a studio.",
+   "he": "מטרה, מבנה הרצף, טקסטים למיילים, פילוח, ניתוח ורצפים מוכנים לסטודיו."
+  },
+  "inserts": [
+   {
+    "after": 5408,
+    "text": {
+     "ru": "Пишите только тем, кто сам подписался на рассылку: во многих странах, например в ЕС, для этого нужно согласие получателя, а почти везде — понятная ссылка для отписки в каждом письме. Купленные базы адресов — путь в спам и к штрафам. Сегментацию делайте по данным, о сборе которых подписчик знает.",
+     "en": "Email only people who subscribed themselves: in many countries, the EU among them, this requires the recipient's consent, and almost everywhere every email needs a clear unsubscribe link. Bought address lists lead to the spam folder and to fines. Segment by data the subscriber knows you collect.",
+     "he": "שלחו מיילים רק למי שנרשם בעצמו לדיוור: במדינות רבות, ובהן מדינות האיחוד האירופי, נדרשת לכך הסכמת הנמען, וכמעט בכל מקום — קישור ברור להסרה בכל מייל. רשימות כתובות שנקנו מובילות לתיקיית הספאם ולקנסות. פלחו לפי נתונים שהמנוי יודע שאתם אוספים."
+    }
+   }
+  ]
+ },
+ {
+  "id": "7.13",
+  "slug": "headlines",
+  "section": "content-studio",
+  "start": 5455,
+  "end": 5527,
+  "title": {
+   "ru": "Генерация заголовков",
+   "en": "Generating headlines",
+   "he": "יצירת כותרות"
+  },
+  "description": {
+   "ru": "Тизеры, цифры, вопросы, обещание пользы и юмор: как генерировать и тестировать заголовки с AI.",
+   "en": "Teasers, numbers, questions, promised benefits and humour: generating and testing headlines with AI.",
+   "he": "טיזרים, מספרים, שאלות, הבטחת תועלת והומור: איך ליצור ולבדוק כותרות עם AI."
+  },
+  "hero": "fig-080",
+  "boldLines": [
+   5493
+  ],
+  "replies": [
+   5494,
+   5495,
+   5496
+  ],
+  "inserts": [
+   {
+    "after": 5496,
+    "text": {
+     "ru": "В примере стоит 2024 год. Подставляйте в такие промпты текущий год и проверяйте «тренды» по свежим источникам: модель может выдать общие или устаревшие тенденции за актуальные.",
+     "en": "The example says 2024. Put the current year into such prompts and check \"trends\" against recent sources: a model may present generic or outdated trends as current ones.",
+     "he": "בדוגמה כתובה השנה 2024. הכניסו לפרומפטים כאלה את השנה הנוכחית ובדקו „מגמות” מול מקורות עדכניים: מודל עלול להציג מגמות כלליות או מיושנות כעדכניות."
+    }
+   }
+  ]
+ },
+ {
+  "id": "7.14",
+  "slug": "naming",
+  "section": "content-studio",
+  "start": 5528,
+  "end": 5600,
+  "title": {
+   "ru": "Нейминг",
+   "en": "Naming",
+   "he": "נֵיימינג (יצירת שמות)"
+  },
+  "description": {
+   "ru": "Ассоциации, комбинации слов, аллитерация, аббревиатуры и вымышленные слова; проверка и тестирование названия.",
+   "en": "Associations, word combinations, alliteration, abbreviations and invented words; checking and testing a name.",
+   "he": "אסוציאציות, שילובי מילים, אליטרציה, ראשי תיבות ומילים מומצאות; בדיקה ובחינה של השם."
+  },
+  "hero": "fig-081",
+  "inserts": [
+   {
+    "after": 5573,
+    "text": {
+     "ru": "Сама языковая модель не знает, свободен ли домен или занято ли название: без подключённого поиска она лишь предполагает. Проверяйте домен у регистратора, имя — в соцсетях, а товарный знак — в базе патентного ведомства вашей страны или в Global Brand Database ВОИС. Это касается и названий из примеров выше: часть из них вполне может уже кому-то принадлежать.",
+     "en": "The language model itself does not know whether a domain is free or a name is taken: without connected search it only guesses. Check the domain with a registrar, the name on social networks and the trademark in your country's patent office database or in WIPO's Global Brand Database. This applies to the names in the examples above too: some of them may well already belong to someone.",
+     "he": "המודל עצמו לא יודע אם דומיין פנוי או אם שם תפוס: בלי חיפוש מחובר הוא רק מנחש. בדקו את הדומיין אצל רשם דומיינים, את השם ברשתות החברתיות ואת הסימן המסחרי במאגר של רשות הפטנטים במדינה שלכם או ב-Global Brand Database של WIPO. זה נוגע גם לשמות בדוגמאות למעלה: חלק מהם בהחלט יכולים כבר להיות שייכים למישהו."
+    }
+   }
+  ]
+ },
+ {
+  "id": "7.15",
+  "slug": "editing-proofreading",
+  "section": "content-studio",
+  "start": 5601,
+  "end": 5653,
+  "title": {
+   "ru": "Редактура и корректура текстов",
+   "en": "Editing and proofreading",
+   "he": "עריכה והגהה של טקסטים"
+  },
+  "description": {
+   "ru": "Ошибки, структура, тон, лишнее и недостающее, финальная полировка — с ChatGPT в роли редактора.",
+   "en": "Errors, structure, tone, cutting and adding, final polish — with ChatGPT as your editor.",
+   "he": "שגיאות, מבנה, טון, הסרה והוספה, ליטוש סופי — עם ChatGPT בתפקיד העורך."
+  },
+  "hero": "fig-082",
+  "fixes": {
+   "5639": [
+    "Сократи и упростить",
+    "Сократи и упрости"
+   ]
+  },
+  "note": {
+   "ru": "L5639: в книге «Сократи и упростить» — исправлено на «Сократи и упрости».",
+   "en": "L5639: source typo «Сократи и упростить» corrected to «Сократи и упрости».",
+   "he": "L5639: source typo «Сократи и упростить» corrected to «Сократи и упрости»."
+  },
+  "inserts": [
+   {
+    "after": 5630,
+    "text": {
+     "ru": "AI-редактор тоже ошибается: может «исправить» верное, сменить смысл, термин или цифру. Просите показывать правки списком, сверяйте их с оригиналом и перечитывайте итог сами — особенно имена, цены и сроки.",
+     "en": "An AI editor makes mistakes too: it may \"correct\" what was right or change a meaning, term or number. Ask it to list its edits, check them against the original and reread the result yourself — especially names, prices and dates.",
+     "he": "גם עורך AI טועה: הוא עלול \"לתקן\" את מה שהיה נכון או לשנות משמעות, מונח או מספר. בקשו ממנו להציג את התיקונים ברשימה, השוו אותם למקור וקראו את התוצאה בעצמכם — במיוחד שמות, מחירים ותאריכים."
+    }
+   }
+  ]
+ },
+ {
+  "id": "7.16",
+  "slug": "translation",
+  "section": "content-studio",
+  "start": 5654,
+  "end": 5705,
+  "title": {
+   "ru": "Перевод текстов",
+   "en": "Translating texts",
+   "he": "תרגום טקסטים"
+  },
+  "description": {
+   "ru": "Цель и стиль перевода, культурная адаптация, точность и финальная правка текста на другом языке.",
+   "en": "Goal and style of translation, cultural adaptation, accuracy and the final edit in another language.",
+   "he": "מטרת התרגום וסגנונו, התאמה תרבותית, דיוק ועריכה סופית בשפה אחרת."
+  },
+  "inserts": [
+   {
+    "after": 5699,
+    "text": {
+     "ru": "Машинный перевод хорош как черновик. Тексты, от которых зависят безопасность, деньги или обязательства (инструкции по монтажу, договоры, сметы), должен проверить человек, свободно владеющий языком и темой. Публикуемый перевод тоже стоит показать носителю языка.",
+     "en": "Machine translation is good as a draft. Texts that safety, money or obligations depend on (installation instructions, contracts, estimates) should be checked by a person fluent in the language and the subject. It is also worth showing a translation you publish to a native speaker.",
+     "he": "תרגום מכונה טוב כטיוטה. טקסטים שבטיחות, כסף או התחייבויות תלויים בהם (הוראות התקנה, חוזים, הצעות מחיר) צריך לבדוק אדם ששולט בשפה ובנושא. כדאי גם להראות לדובר השפה תרגום שאתם מפרסמים."
+    }
+   }
+  ]
+ },
+ {
+  "id": "7.17",
+  "slug": "seo-texts",
+  "section": "content-studio",
+  "start": 5706,
+  "end": 5771,
+  "title": {
+   "ru": "Написание SEO-текстов",
+   "en": "Writing SEO texts",
+   "he": "כתיבת טקסטים ל-SEO"
+  },
+  "description": {
+   "ru": "Ключевые слова без переспама, заголовки, длина, ссылки и смешные примеры того, как делать не надо.",
+   "en": "Keywords without stuffing, headings, length, links and funny examples of what not to do.",
+   "he": "מילות מפתח בלי העמסה, כותרות, אורך, קישורים ודוגמאות מצחיקות למה לא לעשות."
+  },
+  "hero": "fig-083",
+  "listItems": [
+   5728,
+   5729,
+   5730
+  ],
+  "keyReplies": [
+   5750,
+   5751
+  ],
+  "inserts": [
+   {
+    "after": 5718,
+    "text": {
+     "ru": "В примере стоит 2024 год. Подставляйте в такие промпты текущий год и проверяйте «тренды» по свежим источникам: модель может выдать общие или устаревшие тенденции за актуальные.",
+     "en": "The example says 2024. Put the current year into such prompts and check \"trends\" against recent sources: a model may present generic or outdated trends as current ones.",
+     "he": "בדוגמה כתובה השנה 2024. הכניסו לפרומפטים כאלה את השנה הנוכחית ובדקו „מגמות” מול מקורות עדכניים: מודל עלול להציג מגמות כלליות או מיושנות כעדכניות."
+    }
+   },
+   {
+    "after": 5732,
+    "kind": "update",
+    "checked": "2026-12-08",
+    "source": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "text": {
+     "ru": "Правило «1000–1500 слов» устарело: Google прямо пишет, что предпочтительного объёма текста у него нет. Пишите столько, сколько нужно, чтобы полностью ответить на вопрос читателя, — и не растягивайте текст ради длины.",
+     "en": "The \"1000–1500 words\" rule is outdated: Google states plainly that it has no preferred word count. Write as much as you need to answer the reader's question fully, and do not pad a text for length.",
+     "he": "הכלל של „1000–1500 מילים” מיושן: Google כותבת במפורש שאין לה אורך טקסט מועדף. כתבו כמה שצריך כדי לענות במלואה על שאלת הקורא, ואל תמתחו את הטקסט בשביל האורך."
+    }
+   }
+  ]
+ },
+ {
+  "id": "7.18",
+  "slug": "website-copy",
+  "section": "content-studio",
+  "start": 5772,
+  "end": 5840,
+  "title": {
+   "ru": "Тексты для сайтов",
+   "en": "Website copy",
+   "he": "טקסטים לאתרים"
+  },
+  "description": {
+   "ru": "Главная, «О нас», лендинги, блог и отзывы; три типичные ошибки с примерами «как не надо» и «как надо».",
+   "en": "Home page, \"About us\", landing pages, blog and testimonials; three common mistakes with \"how not to\" and \"how to\" examples.",
+   "he": "עמוד הבית, «אודות», דפי נחיתה, בלוג והמלצות; שלוש טעויות נפוצות עם דוגמאות ל\"איך לא\" ול\"איך כן\"."
+  },
+  "inserts": [
+   {
+    "after": 5823,
+    "text": {
+     "ru": "В примере стоит 2024 год. Подставляйте в такие промпты текущий год и проверяйте «тренды» по свежим источникам: модель может выдать общие или устаревшие тенденции за актуальные.",
+     "en": "The example says 2024. Put the current year into such prompts and check \"trends\" against recent sources: a model may present generic or outdated trends as current ones.",
+     "he": "בדוגמה כתובה השנה 2024. הכניסו לפרומפטים כאלה את השנה הנוכחית ובדקו „מגמות” מול מקורות עדכניים: מודל עלול להציג מגמות כלליות או מיושנות כעדכניות."
+    }
+   }
+  ]
  }
 ]

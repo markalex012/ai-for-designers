@@ -10,6 +10,7 @@ status: draft
 figures: []
 ---
 import Block from '../../../../components/Block.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
 
 <Block origin="book" lines="L4133">
 
@@ -32,6 +33,16 @@ import Block from '../../../../components/Block.astro';
 - **Dialogflow (Google):** Подходит для интеграции с мессенджерами и веб-сайтами.
 - **Microsoft Bot Framework:** Универсальная платформа для создания и интеграции виртуальных агентов в различные каналы.
 - **OpenAI API:** Если вы используете GPT-модель, API OpenAI обеспечивает гибкую настройку и интеграцию.
+
+</Block>
+
+<Block origin="new" lines="after L4142">
+
+<UpdateNote checked="2026-12-09" source="https://learn.microsoft.com/en-us/azure/bot-service/index-bf-sdk">
+
+Microsoft Bot Framework SDK больше не обновляется и не поддерживается. Для новых проектов Microsoft предлагает Microsoft 365 Agents SDK.
+
+</UpdateNote>
 
 </Block>
 

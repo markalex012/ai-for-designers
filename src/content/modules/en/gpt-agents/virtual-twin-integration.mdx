@@ -12,6 +12,7 @@ translation:
 figures: []
 ---
 import Block from '../../../../components/Block.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
 
 <Block origin="book" lines="L4133">
 
@@ -34,6 +35,16 @@ Before setting up the integration, it is important to choose suitable platforms 
 - **Dialogflow (Google):** Suitable for integration with messengers and websites.
 - **Microsoft Bot Framework:** A universal platform for creating virtual agents and integrating them into different channels.
 - **OpenAI API:** If you use a GPT model, the OpenAI API offers flexible configuration and integration.
+
+</Block>
+
+<Block origin="new" lines="after L4142">
+
+<UpdateNote checked="2026-12-09" source="https://learn.microsoft.com/en-us/azure/bot-service/index-bf-sdk">
+
+The Microsoft Bot Framework SDK is no longer updated or maintained. For new projects Microsoft suggests the Microsoft 365 Agents SDK.
+
+</UpdateNote>
 
 </Block>
 

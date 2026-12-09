@@ -2,6 +2,20 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-09 — Actuality audit of site content
+
+- Audited all modules and intros for time-sensitive claims; most were already covered by dated notes (2026-12-07..09).
+- New dated UpdateNotes (New, checked 2026-12-09) in EN/HE/RU:
+  - GPT agents intro and 6.1: custom GPTs retire on 2026-12-11 (2027-02-28 for some enterprise workspaces), replaced by ChatGPT plugins and projects (help.openai.com 20001519).
+  - 6.12 virtual twin integration: Bot Framework SDK no longer updated or maintained; Microsoft 365 Agents SDK suggested (learn.microsoft.com).
+  - 7.1 platform texts: Twitter renamed X (2023).
+  - 10.1 interfaces: Canva acquired Leonardo.Ai (July 2024, Canva newsroom); Kandinsky 6.5 Image/Video presented November 2026 (AK&M, secondary source).
+  - 10.6 upscale: Photoshop Generative Upscale (Firefly Upscaler 2, Topaz Gigapixel, Topaz Bloom; 10/20 generative credits) (helpx.adobe.com, updated 2026-11-10).
+- Glossary: GPT agent and GPT Store definitions mention the retirement.
+- Exercise E5 (agent): fallback to a ChatGPT project/plugin or another platform.
+- Not changed: Dialogflow (no official shutdown date found); Let's Enhance (still operating, vendor sources only).
+- Build: parity OK (138 modules × 3), guard 623 files, Pagefind 477 pages; Updates page shows 76 notes per locale.
+
 ## 2026-12-09 — Short site copyright on the About page
 ### Changed
 - Owner request: the book's copyright notice (L29–L32, about a book for personal use) is replaced on the About page by a short site version (New, EN/HE/RU): rights reserved; materials may be read and used for personal learning; course prompts may be copied and used in one's work; copying, publishing or commercial use needs the author's written permission; Elya Milner's works are published with her permission. Replacement recorded in a source comment.

@@ -164,9 +164,9 @@
     "sourceLines": "L3607",
     "term": { "en": "GPT agent (custom GPT)", "he": "סוכן GPT (GPT מותאם)", "ru": "GPT-агент" },
     "definition": {
-      "en": "A version of ChatGPT set up once with your instructions and files, so it repeats a specific job reliably.",
-      "he": "גרסה של ChatGPT שמוגדרת פעם אחת עם ההוראות והקבצים שלכם, כדי שתבצע משימה מסוימת באופן עקבי.",
-      "ru": "Версия ChatGPT, один раз настроенная вашими инструкциями и файлами, чтобы надёжно выполнять конкретную задачу."
+      "en": "A version of ChatGPT set up once with your instructions and files, so it repeats a specific job reliably. Custom GPTs in ChatGPT are being retired from 11 December 2026; ChatGPT plugins and projects replace them.",
+      "he": "גרסה של ChatGPT שמוגדרת פעם אחת עם ההוראות והקבצים שלכם, כדי שתבצע משימה מסוימת באופן עקבי. ה-GPTs המותאמים אישית ב-ChatGPT יוצאים משימוש החל מ-11 בדצמבר 2026; תוספים ופרויקטים של ChatGPT מחליפים אותם.",
+      "ru": "Версия ChatGPT, один раз настроенная вашими инструкциями и файлами, чтобы надёжно выполнять конкретную задачу. Пользовательские GPTs в ChatGPT выводятся из работы с 11 декабря 2026 года; их заменяют плагины и проекты ChatGPT."
     }
   },
   {
@@ -184,9 +184,9 @@
     "sourceLines": "L4424",
     "term": { "en": "GPT Store", "he": "GPT Store", "ru": "GPT Store" },
     "definition": {
-      "en": "OpenAI’s catalogue where custom GPTs can be published and found by other users.",
-      "he": "הקטלוג של OpenAI שבו אפשר לפרסם סוכני GPT מותאמים ולמצוא אותם.",
-      "ru": "Каталог OpenAI, где публикуют пользовательские GPT и где их находят другие пользователи."
+      "en": "OpenAI’s catalogue where custom GPTs can be published and found by other users. With the retirement of custom GPTs (11 December 2026) their pages become inaccessible.",
+      "he": "הקטלוג של OpenAI שבו אפשר לפרסם סוכני GPT מותאמים ולמצוא אותם. עם ההוצאה משימוש של ה-GPTs המותאמים אישית (11 בדצמבר 2026) הדפים שלהם הופכים ללא זמינים.",
+      "ru": "Каталог OpenAI, где публикуют пользовательские GPT и где их находят другие пользователи. С выводом пользовательских GPTs из работы (11 декабря 2026 года) их страницы становятся недоступны."
     }
   },
   {

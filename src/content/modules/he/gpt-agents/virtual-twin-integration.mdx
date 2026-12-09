@@ -12,6 +12,7 @@ translation:
 figures: []
 ---
 import Block from '../../../../components/Block.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
 
 <Block origin="book" lines="L4133">
 
@@ -34,6 +35,16 @@ import Block from '../../../../components/Block.astro';
 - **Dialogflow (Google):** מתאים לשילוב עם מסנג'רים ואתרים.
 - **Microsoft Bot Framework:** פלטפורמה אוניברסלית ליצירת סוכנים וירטואליים ולשילובם בערוצים שונים.
 - **OpenAI API:** אם אתם משתמשים במודל GPT, ה-API של OpenAI מאפשר הגדרה ושילוב גמישים.
+
+</Block>
+
+<Block origin="new" lines="after L4142">
+
+<UpdateNote checked="2026-12-09" source="https://learn.microsoft.com/en-us/azure/bot-service/index-bf-sdk">
+
+Microsoft Bot Framework SDK כבר לא מתעדכן ולא מתוחזק. לפרויקטים חדשים Microsoft מציעה את Microsoft 365 Agents SDK.
+
+</UpdateNote>
 
 </Block>
 

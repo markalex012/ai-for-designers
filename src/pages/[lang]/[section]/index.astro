@@ -63,7 +63,7 @@ const hasCurated = section.slug in curated;
           ))}
         </ul>
       ) : (
-        !Aggregate && !hasCurated && <p class="lead">{t(locale, 'section.soon')}</p>
+        !Aggregate && !hasCurated && !Intro && <p class="lead">{t(locale, 'section.soon')}</p>
       )}
       {hasCurated && <Curated locale={locale} slug={section.slug} />}
     </div>

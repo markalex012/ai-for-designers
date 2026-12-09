@@ -2,6 +2,14 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-09 — S20 About the author
+### Added
+- `src/content/intros/{ru,en,he}/about.mdx` from the front matter: author (L4), dedication (L5), prelude (L7–L8), ChatGPT review (L9–L20, labelled as written by ChatGPT), preface (L24–L28), copyright (L29–L32). RU verbatim; EN/HE translated (draft). Cover image fig-001 as the hero (`figures.json` entry added).
+- Owner decisions: the review is published; no contact is shown instead of the author's e-mail (L33 not published); this page is the only place besides the footer that talks about the book. Not published: title lines L1–L3, table-of-contents image (L21–L22), source headings L6 and L23. All recorded in a source comment.
+- Section pages with an introduction but no modules no longer show "Modules are being prepared"; the home card shows "Available" without a count.
+### Tested
+- `npm run build` (guard 623 files, Pagefind 477 pages); no e-mail in the built About pages. Browser: RU About with hero and five sections; HE at 375 px without horizontal overflow.
+
 ## 2026-12-09 — Elya Milner's works credited
 ### Changed
 - Owner decision: Elya Milner gave permission to use her works, and the owner confirmed that fig-068–080, 098, 111 and 117–120 (19 figures) are her works, not AI images. `figures.json` records them as `Designer work`, rights Elya Milner, with `author` (EN/HE/RU) and `permission: 2026-12-09`.

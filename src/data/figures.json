@@ -1,5 +1,16 @@
 [
  {
+  "id": "fig-001",
+  "alt": {
+   "en": "A cosy futuristic nook with a round porthole window, an orange sofa, hanging plants and a glowing screen on the wall",
+   "he": "פינה עתידנית ונעימה עם חלון עגול, ספה כתומה, צמחים תלויים ומסך זוהר על הקיר",
+   "ru": "Уютный футуристичный уголок с круглым окном-иллюминатором, оранжевым диваном, свисающими растениями и светящимся экраном на стене"
+  },
+  "origin": "AI-generated",
+  "rights": "Mark Taslitski",
+  "approved": "2026-12-07"
+ },
+ {
   "id": "fig-003",
   "alt": {
    "en": "A dark, cosy study at dusk with bookshelves, plants and a monitor on the desk",

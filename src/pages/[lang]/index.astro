@@ -23,6 +23,8 @@ for (const [slug, c] of Object.entries(curated as Record<string, any>)) {
   if (slug.startsWith('_')) continue;
   extra[slug] = (extra[slug] ?? 0) + c.groups.reduce((n: number, g: any) => n + g.modules.length, 0);
 }
+// A section with only an introduction (S20 About) is open but has nothing to count.
+const introOnly = new Set((await getCollection('intros')).filter((i) => i.id.startsWith(`${locale}/`)).map((i) => i.data.section));
 const list = sections
   .filter((s) => s.slug !== '')
   .map((s) => {
@@ -56,12 +58,14 @@ const first = modules.find((m) => m.data.id === '2.1');
     <div class="section-head"><h2>{t(locale, 'home.sections')}</h2></div>
     <ul class="section-grid">
       {list.map((s) => (
-        <li class:list={['section-card', `tone-${s.tone}`, { 'section-card--open': s.count > 0 }]}>
+        <li class:list={['section-card', `tone-${s.tone}`, { 'section-card--open': s.count > 0 || introOnly.has(s.slug) }]}>
           <span class="section-card__icon"><Icon name={s.icon} size={24} /></span>
           <h3><a href={href(locale, s.slug)}>{s.title[locale]}</a></h3>
           <p>{s.blurb[locale]}</p>
           {s.count > 0 ? (
             <span class="badge"><Icon name="Check" size={14} />{t(locale, 'status.available')} · {s.count}</span>
+          ) : introOnly.has(s.slug) ? (
+            <span class="badge"><Icon name="Check" size={14} />{t(locale, 'status.available')}</span>
           ) : (
             <span class="badge">{t(locale, 'status.planned')}</span>
           )}

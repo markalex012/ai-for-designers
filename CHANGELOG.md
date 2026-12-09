@@ -2,6 +2,15 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-09 — Appendices A1 (AI tools overview) and A2 (collage styles)
+### Added
+- Module A1 Overview of the main AI tools (17 tool cards) as the first module of S17 "AI Tools Directory", and module A2 Processing styles for collages in S04 after 10.20, in EN/HE/RU (draft; EN/HE translated from RU).
+- A1: a New intro (prices and statuses are from 2024; check pricing pages) and update notes (checked 2026-12-09): ChatGPT plans Free/Go/Plus/Pro (chatgpt.com/pricing); Midjourney web interface (Midjourney docs); DALL-E 3 replaced in ChatGPT by GPT-4o image generation on 2025-03-25 (OpenAI); Sora closed (web/app 2026-04-26, API 2026-09-24; OpenAI Help); Copy.ai now a go-to-market AI platform (copy.ai); Runway at runway.com (Runway); Claude Pro $20/month monthly, $17 annually, Max from $100 (claude.com/pricing); Gemini paid access via Google AI Plus/Pro/Ultra (gemini.google); DeepL Pro Individual €7.49/month billed annually in Germany (deepl.com); Canva Pro US$18/month (canva.com); Grammarly in 20+ languages (grammarly.com).
+- A2: a New block on adding a style to a generator prompt as a short phrase, with a pointer to the collages module.
+- Source fixes: A2 title «Различные стилей …» → «Различные стили …»; trailing periods and colons in titles dropped. Recorded in source comments.
+### Tested
+- `npm run build`: locale parity (126 modules × 3 locales), publication guard (578 files), Pagefind 441 pages. Coverage script: every source line of A1 and A2 present in RU. Browser: S17 lists A1; HE A1 at 375 px without horizontal overflow, 17 tool headings, 11 update notes with source links; HE A2 with 10 style headings, previous link to 10.20. Book mentioned only in the footer.
+
 ## 2026-12-09 — Appendix A3 (role prompt examples)
 ### Added
 - Module A3 Role prompt examples (20 roles for other professions) in S03 after A9, in EN/HE/RU (draft; EN/HE translated from RU). Off-topic per CONTENT_MAP; transferred per owner decision B4.

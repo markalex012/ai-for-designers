@@ -4991,5 +4991,327 @@
     }
    }
   ]
+ },
+ {
+  "id": "A1",
+  "slug": "ai-tools-overview",
+  "section": "tools",
+  "start": 7465,
+  "end": 7686,
+  "title": {
+   "ru": "Обзор основных инструментов AI",
+   "en": "Overview of the main AI tools",
+   "he": "סקירת כלי ה-AI המרכזיים"
+  },
+  "description": {
+   "ru": "Семнадцать карточек инструментов: ChatGPT, Midjourney, DALL-E 3, Claude, Gemini, Runway, HeyGen, Canva, DeepL и другие, с назначением, ценами, плюсами и минусами.",
+   "en": "Seventeen tool cards: ChatGPT, Midjourney, DALL-E 3, Claude, Gemini, Runway, HeyGen, Canva, DeepL and others, with purpose, prices, strengths and weaknesses.",
+   "he": "שבעה־עשר כרטיסי כלים: ChatGPT,‏ Midjourney,‏ DALL-E 3,‏ Claude,‏ Gemini,‏ Runway,‏ HeyGen,‏ Canva,‏ DeepL ועוד, עם ייעוד, מחירים, יתרונות וחסרונות."
+  },
+  "headings": [
+   7466,
+   7479,
+   7492,
+   7505,
+   7518,
+   7531,
+   7544,
+   7557,
+   7570,
+   7583,
+   7596,
+   7609,
+   7622,
+   7635,
+   7648,
+   7661,
+   7674
+  ],
+  "keyParas": [
+   7468,
+   7469,
+   7470,
+   7480,
+   7481,
+   7482,
+   7483,
+   7493,
+   7494,
+   7495,
+   7496,
+   7506,
+   7507,
+   7508,
+   7509,
+   7519,
+   7520,
+   7521,
+   7522,
+   7532,
+   7533,
+   7534,
+   7535,
+   7545,
+   7546,
+   7547,
+   7548,
+   7558,
+   7559,
+   7560,
+   7561,
+   7571,
+   7572,
+   7573,
+   7574,
+   7584,
+   7585,
+   7586,
+   7587,
+   7597,
+   7598,
+   7599,
+   7600,
+   7610,
+   7611,
+   7612,
+   7613,
+   7623,
+   7624,
+   7625,
+   7626,
+   7636,
+   7637,
+   7638,
+   7639,
+   7649,
+   7650,
+   7651,
+   7652,
+   7662,
+   7663,
+   7664,
+   7665,
+   7675,
+   7676,
+   7677,
+   7678
+  ],
+  "boldLines": [
+   7471,
+   7475,
+   7484,
+   7488,
+   7497,
+   7501,
+   7510,
+   7514,
+   7523,
+   7527,
+   7536,
+   7540,
+   7549,
+   7553,
+   7562,
+   7566,
+   7575,
+   7579,
+   7588,
+   7592,
+   7601,
+   7605,
+   7614,
+   7618,
+   7627,
+   7631,
+   7640,
+   7644,
+   7653,
+   7657,
+   7666,
+   7670,
+   7679,
+   7683
+  ],
+  "note": {
+   "ru": "L7465: trailing period in the appendix title dropped; L7466 and L7479: trailing colons after the tool names dropped. Prices and statuses kept as in the source (2024); see the update notes.",
+   "en": "L7465: trailing period in the appendix title dropped; L7466 and L7479: trailing colons after the tool names dropped. Prices and statuses kept as in the source (2024); see the update notes.",
+   "he": "L7465: trailing period in the appendix title dropped; L7466 and L7479: trailing colons after the tool names dropped. Prices and statuses kept as in the source (2024); see the update notes."
+  },
+  "inserts": [
+   {
+    "after": 7465,
+    "text": {
+     "ru": "Цены и статусы в этом обзоре — 2024 года. Мы проверили карточки 9 декабря 2026 года: заметки под карточками показывают, что изменилось. Перед оплатой всегда смотрите страницу с ценами самого сервиса: тарифы часто меняются и зависят от страны.",
+     "en": "The prices and statuses in this overview are from 2024. We checked the cards on 9 December 2026: the notes under the cards show what has changed. Before paying, always check the service's own pricing page: plans change often and depend on the country.",
+     "he": "המחירים והסטטוסים בסקירה הזאת הם משנת 2024. בדקנו את הכרטיסים ב-9 בדצמבר 2026: ההערות מתחת לכרטיסים מראות מה השתנה. לפני תשלום, תמיד בדקו את דף המחירים של השירות עצמו: התוכניות משתנות לעתים קרובות ותלויות במדינה."
+    }
+   },
+   {
+    "after": 7478,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://chatgpt.com/pricing",
+    "text": {
+     "ru": "Сейчас у ChatGPT для частных пользователей есть бесплатный тариф и платные Go, Plus и Pro. Цены зависят от страны — смотрите страницу тарифов.",
+     "en": "ChatGPT now has a free plan and the paid Go, Plus and Pro plans for individuals. Prices depend on the country, so check the pricing page.",
+     "he": "כיום ל-ChatGPT יש למשתמשים פרטיים תוכנית חינמית ותוכניות בתשלום Go,‏ Plus ו-Pro. המחירים תלויים במדינה — בדקו בדף התמחור."
+    }
+   },
+   {
+    "after": 7491,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://docs.midjourney.com/hc/en-us/articles/33329300781837-Web-vs-Discord",
+    "text": {
+     "ru": "Сейчас у Midjourney есть собственный веб-интерфейс на midjourney.com: промпты, параметры и галерею можно использовать там, без Discord.",
+     "en": "Midjourney now has its own web interface at midjourney.com: you can use prompts, parameters and your gallery there without Discord.",
+     "he": "כיום ל-Midjourney יש ממשק אינטרנט משלו ב-midjourney.com: אפשר לעבוד שם עם פרומפטים, פרמטרים והגלריה, בלי Discord."
+    }
+   },
+   {
+    "after": 7504,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://openai.com/index/gpt-4o-image-generation-system-card-addendum/",
+    "text": {
+     "ru": "25 марта 2025 года OpenAI заменила DALL-E 3 в ChatGPT встроенной генерацией изображений GPT-4o. Приемы промптинга остаются полезными, но в ChatGPT картинки больше не создает DALL-E 3.",
+     "en": "On 25 March 2025 OpenAI replaced DALL-E 3 in ChatGPT with the native image generation of GPT-4o. The prompting techniques still apply, but in ChatGPT images are no longer made by DALL-E 3.",
+     "he": "ב-25 במרץ 2025 OpenAI החליפה ב-ChatGPT את DALL-E 3 ביצירת התמונות המובנית של GPT-4o. טכניקות הפרומפטים עדיין שימושיות, אבל ב-ChatGPT התמונות כבר לא נוצרות על ידי DALL-E 3."
+    }
+   },
+   {
+    "after": 7543,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+    "text": {
+     "ru": "Sora вышел как генератор видео, а затем был закрыт: веб-версия и приложение — 26 апреля 2026 года, API — 24 сентября 2026 года. Для генерации видео смотрите раздел «Нейровидео и цифровые аватары».",
+     "en": "Sora was released as a video generator and later closed: the web version and the app on 26 April 2026, the API on 24 September 2026. For video generation, see the \"Video and Digital Avatars\" section.",
+     "he": "Sora יצא כמחולל וידאו ואחר כך נסגר: גרסת האינטרנט והאפליקציה ב-26 באפריל 2026, וה-API ב-24 בספטמבר 2026. ליצירת וידאו ראו את המדור \"וידאו ואווטארים דיגיטליים\"."
+    }
+   },
+   {
+    "after": 7569,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://www.copy.ai/",
+    "text": {
+     "ru": "Сейчас Copy.ai позиционирует себя как AI-платформу для отделов продаж и маркетинга (go-to-market), а не как простой генератор текстов.",
+     "en": "Copy.ai now presents itself as an AI platform for sales and marketing teams (go-to-market), not as a simple text generator.",
+     "he": "כיום Copy.ai מציגה את עצמה כפלטפורמת AI לצוותי מכירות ושיווק (go-to-market), ולא כמחולל טקסטים פשוט."
+    }
+   },
+   {
+    "after": 7608,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://runway.com/product/ai-video-generator",
+    "text": {
+     "ru": "Сайт Runway теперь находится по адресу runway.com. Генератор Runway создает видео из текстового промпта, изображения или готового клипа.",
+     "en": "Runway's website is now at runway.com. The Runway generator creates video from a text prompt, an image or an existing clip.",
+     "he": "האתר של Runway נמצא כיום בכתובת runway.com. המחולל של Runway יוצר וידאו מפרומפט טקסט, מתמונה או מקליפ קיים."
+    }
+   },
+   {
+    "after": 7634,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://claude.com/pricing",
+    "text": {
+     "ru": "У Claude теперь есть платные тарифы: Pro — $20 в месяц при помесячной оплате ($17 в месяц при оплате за год), Max — от $100 в месяц.",
+     "en": "Claude now has paid plans: Pro costs $20 per month billed monthly ($17 per month billed annually), and Max starts at $100 per month.",
+     "he": "ל-Claude יש כיום תוכניות בתשלום: Pro עולה 20 דולר לחודש בתשלום חודשי (17 דולר לחודש בתשלום שנתי), ו-Max מתחיל מ-100 דולר לחודש."
+    }
+   },
+   {
+    "after": 7647,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://gemini.google/subscriptions/",
+    "text": {
+     "ru": "Gemini давно доступен всем. Платный доступ продается в рамках тарифов Google AI Plus, Pro и Ultra; цены зависят от страны.",
+     "en": "Gemini has long been available to everyone. Paid access is sold as the Google AI Plus, Pro and Ultra plans; prices depend on the country.",
+     "he": "Gemini זמין לכולם כבר מזמן. גישה בתשלום נמכרת במסגרת התוכניות Google AI Plus,‏ Pro ו-Ultra; המחירים תלויים במדינה."
+    }
+   },
+   {
+    "after": 7660,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://www.deepl.com/pro",
+    "text": {
+     "ru": "Сейчас самый дешевый тариф DeepL Pro для частных лиц (Individual) в Германии стоит €7,49 в месяц при оплате за год, с НДС.",
+     "en": "The cheapest DeepL Pro plan for individuals (Individual) now costs €7.49 per month billed annually in Germany, VAT included.",
+     "he": "כיום התוכנית הזולה ביותר של DeepL Pro ליחידים (Individual) עולה בגרמניה 7.49 אירו לחודש בתשלום שנתי, כולל מע\"מ."
+    }
+   },
+   {
+    "after": 7673,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://www.canva.com/pricing/",
+    "text": {
+     "ru": "Сейчас Canva Pro указан за US$18 в месяц на одного человека.",
+     "en": "Canva Pro is now listed at US$18 per month for one person.",
+     "he": "כיום Canva Pro מופיע במחיר של 18 דולר לחודש לאדם אחד."
+    }
+   },
+   {
+    "after": 7686,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://www.grammarly.com/languages",
+    "text": {
+     "ru": "Grammarly теперь работает больше чем с 20 языками. Расширенные подсказки по грамматике, ясности и тону доступны на английском, испанском, французском, немецком, португальском и итальянском; орфография и базовая грамматика — на всех поддерживаемых языках.",
+     "en": "Grammarly now works in over 20 languages. Advanced suggestions on grammar, clarity and tone are available in English, Spanish, French, German, Portuguese and Italian; spelling and basic grammar cover all supported languages.",
+     "he": "כיום Grammarly עובד ביותר מ-20 שפות. הצעות מתקדמות לדקדוק, בהירות וטון זמינות באנגלית, ספרדית, צרפתית, גרמנית, פורטוגזית ואיטלקית; איות ודקדוק בסיסי — בכל השפות הנתמכות."
+    }
+   }
+  ]
+ },
+ {
+  "id": "A2",
+  "slug": "collage-styles",
+  "section": "image-generation",
+  "start": 7687,
+  "end": 7707,
+  "title": {
+   "ru": "Различные стили обработки для создания коллажа",
+   "en": "Processing styles for collages",
+   "he": "סגנונות עיבוד ליצירת קולאז'"
+  },
+  "description": {
+   "ru": "Десять стилей обработки для коллажа: от монохрома и виньетки до поп-арта, пастели и имитации пленки.",
+   "en": "Ten processing styles for a collage, from monochrome and vignette to pop art, pastel and film imitation.",
+   "he": "עשרה סגנונות עיבוד לקולאז': ממונוכרום ווינייטה ועד פופ ארט, פסטל וחיקוי פילם."
+  },
+  "order": 101,
+  "headings": [
+   7688,
+   7690,
+   7692,
+   7694,
+   7696,
+   7698,
+   7700,
+   7702,
+   7704,
+   7706
+  ],
+  "note": {
+   "ru": "L7687: title «Различные стилей обработки для создания коллажа.» corrected to «Различные стили обработки для создания коллажа» (grammar; trailing period dropped).",
+   "en": "L7687: title «Различные стилей обработки для создания коллажа.» corrected to «Различные стили обработки для создания коллажа» (grammar; trailing period dropped).",
+   "he": "L7687: title «Различные стилей обработки для создания коллажа.» corrected to «Различные стили обработки для создания коллажа» (grammar; trailing period dropped)."
+  },
+  "inserts": [
+   {
+    "after": 7687,
+    "text": {
+     "ru": "Каждый стиль можно добавить в промпт генератора короткой фразой, например «черно-белое фото, высокий контраст» или «пастельные тона, мягкий свет». Подробнее о коллажах — в модуле «Создание коллажей».",
+     "en": "Each style can be added to a generator prompt as a short phrase, for example \"black-and-white photo, high contrast\" or \"pastel tones, soft light\". Collages are covered in more detail in the \"Creating collages\" module.",
+     "he": "אפשר להוסיף כל סגנון לפרומפט של המחולל בביטוי קצר, למשל \"צילום שחור־לבן, ניגודיות גבוהה\" או \"גווני פסטל, אור רך\". על קולאז'ים בהרחבה — במודול \"יצירת קולאז'ים\"."
+    }
+   }
+  ]
  }
 ]

@@ -4442,5 +4442,142 @@
     }
    }
   ]
+ },
+ {
+  "id": "8.1",
+  "slug": "text-to-video",
+  "section": "video-avatars",
+  "start": 5852,
+  "end": 5905,
+  "title": {
+   "ru": "Создание видео в формате Text to Video",
+   "en": "Creating video in the Text to Video format",
+   "he": "יצירת וידאו בפורמט Text to Video"
+  },
+  "description": {
+   "ru": "Что такое Text to Video, пять шагов от сценария до публикации и пять примеров промптов для дизайнеров.",
+   "en": "What Text to Video is, five steps from script to publishing, and five example prompts for designers.",
+   "he": "מהו Text to Video, חמישה צעדים מהתסריט ועד הפרסום, וחמש דוגמאות לפרומפטים למעצבים."
+  },
+  "inserts": [
+   {
+    "after": 5855,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://runway.com/product/ai-video-generator",
+    "text": {
+     "ru": "В этой главе Text to Video — это сборка ролика из сценария, подобранных кадров, титров и озвучки. Сейчас так называют и генеративные модели, которые создают сами кадры. Runway описывает свой генератор как создающий видео «из текстового промпта, изображения или готового клипа», а [Google Veo 3](https://deepmind.google/models/veo/) генерирует ещё и звук: шумы, эффекты и диалоги. Сервисы в этой области быстро меняются: например, приложение OpenAI Sora закрыто 26 апреля 2026 года ([справка OpenAI](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)). Прежде чем строить работу на сервисе, проверьте, что он работает и что его условия подходят для коммерческих проектов.",
+     "en": "In this chapter, Text to Video means assembling a clip from a script, matching footage, captions and a voice-over. Today the term also covers generative models that create the footage itself. Runway describes its generator as creating video \"from a text prompt, an image or an existing clip\", and [Google Veo 3](https://deepmind.google/models/veo/) also generates sound: ambient noise, effects and dialogue. Services in this field change fast: for example, the OpenAI Sora app closed on 26 April 2026 ([OpenAI help](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)). Before building your work on a service, check that it still runs and that its terms suit commercial projects.",
+     "he": "בפרק הזה Text to Video פירושו הרכבת סרטון מתסריט, שוטים מתאימים, כתוביות וקריינות. כיום המונח כולל גם מודלים גנרטיביים שיוצרים את השוטים עצמם. Runway מתארת את המחולל שלה כיוצר וידאו \"מפרומפט טקסט, מתמונה או מקליפ קיים\", ו-[Google Veo 3](https://deepmind.google/models/veo/) יוצר גם סאונד: רעשי רקע, אפקטים ודיאלוג. השירותים בתחום משתנים מהר: למשל, האפליקציה OpenAI Sora נסגרה ב-26 באפריל 2026 ([עזרה של OpenAI](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)). לפני שאתם בונים את העבודה שלכם על שירות, בדקו שהוא עדיין פועל ושהתנאים שלו מתאימים לפרויקטים מסחריים."
+    }
+   },
+   {
+    "after": 5883,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://support.google.com/youtube/answer/14328491",
+    "text": {
+     "ru": "YouTube требует при загрузке отмечать реалистичный контент, созданный или изменённый с помощью AI. Для дизайнера это, например, ролик с несуществующим интерьером, который выглядит как настоящая съёмка. Перед публикацией проверяйте правила каждой платформы.",
+     "en": "YouTube requires creators to disclose, during upload, realistic content that was made or altered with AI. For a designer this could be a clip of an interior that does not exist but looks like real footage. Check each platform's rules before publishing.",
+     "he": "YouTube מחייב לציין בזמן ההעלאה תוכן מציאותי שנוצר או שונה בעזרת AI. אצל מעצבים זה יכול להיות, למשל, סרטון של עיצוב פנים שלא קיים אבל נראה כמו צילום אמיתי. לפני פרסום בדקו את הכללים של כל פלטפורמה."
+    }
+   }
+  ]
+ },
+ {
+  "id": "8.2",
+  "slug": "image-to-video",
+  "section": "video-avatars",
+  "start": 5906,
+  "end": 5960,
+  "title": {
+   "ru": "Создание видео в формате Image to Video",
+   "en": "Creating video in the Image to Video format",
+   "he": "יצירת וידאו בפורמט Image to Video"
+  },
+  "description": {
+   "ru": "Как собрать ролик из фотографий: подбор изображений, переходы, подписи, музыка, монтаж и пять примеров.",
+   "en": "How to build a clip from photos: choosing images, transitions, captions, music, editing and five examples.",
+   "he": "איך בונים סרטון מתמונות: בחירת תמונות, מעברים, כיתובים, מוזיקה, עריכה וחמש דוגמאות."
+  },
+  "hero": "fig-085",
+  "inserts": [
+   {
+    "after": 5909,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://runway.com/product/ai-video-generator",
+    "text": {
+     "ru": "В этой главе Image to Video — это ролик из набора фотографий. Сейчас генеративные модели умеют оживлять и одно изображение: Runway, например, предлагает начать «с изображения или готового видео». О том, как анимировать отдельную картинку, рассказывает глава «Анимирование иллюстраций и фото».",
+     "en": "In this chapter, Image to Video means a clip made from a set of photos. Today generative models can also bring a single image to life: Runway, for example, suggests you \"start with an image or existing video\". Animating a single picture is covered in the chapter \"Animating illustrations and photos\".",
+     "he": "בפרק הזה Image to Video פירושו סרטון שבנוי מאוסף תמונות. כיום מודלים גנרטיביים יודעים להחיות גם תמונה בודדת: Runway, למשל, מציעה \"להתחיל מתמונה או מסרטון קיים\". על הנפשת תמונה בודדת מסופר בפרק \"הנפשת איורים ותמונות\"."
+    }
+   }
+  ]
+ },
+ {
+  "id": "8.3",
+  "slug": "video-to-video",
+  "section": "video-avatars",
+  "start": 5961,
+  "end": 6014,
+  "title": {
+   "ru": "Создание видео в формате Video to Video",
+   "en": "Creating video in the Video to Video format",
+   "he": "יצירת וידאו בפורמט Video to Video"
+  },
+  "description": {
+   "ru": "Как переработать готовое видео: качество, эффекты, смена стиля, монтаж и пять примеров.",
+   "en": "How to rework existing video: quality, effects, changing the style, editing and five examples.",
+   "he": "איך לעבד מחדש וידאו קיים: איכות, אפקטים, שינוי סגנון, עריכה וחמש דוגמאות."
+  },
+  "inserts": [
+   {
+    "after": 5964,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://runway.com/product/aleph-2",
+    "text": {
+     "ru": "Сейчас для Video to Video есть модели, которые меняют готовый клип по текстовой инструкции. Например, Runway Aleph 2.0 редактирует клипы длиной до 30 секунд в разрешении 1080p.",
+     "en": "Today there are models for Video to Video that change an existing clip from a text instruction. For example, Runway Aleph 2.0 edits clips up to 30 seconds long at 1080p.",
+     "he": "כיום יש ל-Video to Video מודלים שמשנים קליפ קיים לפי הוראה בטקסט. למשל, Runway Aleph 2.0 עורך קליפים באורך של עד 30 שניות ברזולוציה של 1080p."
+    }
+   },
+   {
+    "after": 5976,
+    "text": {
+     "ru": "Переделывайте только видео, на которое у вас есть права. Если в кадре клиенты, их дом или чужие работы, получите согласие, прежде чем публиковать новую версию.",
+     "en": "Only rework video you have the rights to. If the footage shows clients, their home or someone else's work, get consent before publishing the new version.",
+     "he": "עבדו מחדש רק וידאו שיש לכם זכויות עליו. אם בצילום מופיעים לקוחות, הבית שלהם או עבודות של אחרים, קבלו הסכמה לפני שאתם מפרסמים את הגרסה החדשה."
+    }
+   }
+  ]
+ },
+ {
+  "id": "8.4",
+  "slug": "animating-images",
+  "section": "video-avatars",
+  "start": 6015,
+  "end": 6068,
+  "title": {
+   "ru": "Анимирование иллюстраций и фото",
+   "en": "Animating illustrations and photos",
+   "he": "הנפשת איורים ותמונות"
+  },
+  "description": {
+   "ru": "Как оживить статичное изображение: выбор картинки, движения, синхронизация со звуком, текст, экспорт и пять примеров.",
+   "en": "How to bring a still image to life: choosing the picture, movements, syncing with sound, text, export and five examples.",
+   "he": "איך להחיות תמונה סטטית: בחירת התמונה, תנועות, סנכרון עם סאונד, טקסט, ייצוא וחמש דוגמאות."
+  },
+  "inserts": [
+   {
+    "after": 6034,
+    "text": {
+     "ru": "AI-анимация может «додумать» детали: сдвинуть мебель, исказить линии, поменять материалы. Прежде чем показывать анимацию клиенту, сверьте кадры с реальным проектом, иначе клиент будет ждать того, чего в проекте нет.",
+     "en": "AI animation can \"invent\" details: move furniture, distort lines, change materials. Before showing an animation to a client, check the frames against the real project, or the client will expect something the project does not include.",
+     "he": "אנימציית AI עלולה \"להמציא\" פרטים: להזיז רהיטים, לעוות קווים, להחליף חומרים. לפני שאתם מראים אנימציה ללקוח, השוו את הפריימים לפרויקט האמיתי, אחרת הלקוח יצפה למשהו שאין בפרויקט."
+    }
+   }
+  ]
  }
 ]

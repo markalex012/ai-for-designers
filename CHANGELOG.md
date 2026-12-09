@@ -2,6 +2,15 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-09 — Part 8, batch 1 (S11 intro, modules 8.1–8.4)
+### Added
+- S11 "Video and Digital Avatars" intro (L5842–L5850, hero fig-084) and modules 8.1 Text to Video, 8.2 Image to Video, 8.3 Video to Video, 8.4 Animating illustrations and photos, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-084 and fig-085.
+- Book-naming phrases in the intro replaced by "this section" (L5842, L5849, L5850), recorded in a source comment.
+- Update notes (checked 2026-12-09): the chapters describe assembling clips from scripts, footage and voice-over; generative models now create the footage from a text prompt, an image or a clip (Runway product page), Google Veo 3 also generates sound (DeepMind Veo page), and the OpenAI Sora app closed on 2026-04-26 (OpenAI help) (8.1). YouTube requires disclosure of realistic AI-made or altered content at upload (YouTube Help) (8.1). Single-image animation (Runway) (8.2). Runway Aleph 2.0 edits clips up to 30 s at 1080p (Runway product page) (8.3).
+- New blocks: rework only footage you have rights to, with consent of people shown (8.3); AI animation can invent details, check frames against the real project (8.4).
+### Tested
+- `npm run build`: locale parity (115 modules × 3 locales), publication guard (545 files), Pagefind 408 pages. Coverage script: every source line of 8.1–8.4 present in RU. Browser: S11 shows the intro with hero and lists 8.1…8.4 in order; HE 8.1 at 375 px without horizontal overflow, both update notes with source links. Book mentioned only in the footer.
+
 ## 2026-12-09 — Part 4 complete (modules 4.4–4.6)
 ### Added
 - Modules 4.4 Developing course materials, 4.5 Creating an AI curator, 4.6 Creating learning cases, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-045–fig-047.

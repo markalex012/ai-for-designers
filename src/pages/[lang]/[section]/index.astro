@@ -4,6 +4,11 @@ import { getCollection, render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import Figure from '../../../components/Figure.astro';
 import Icon from '../../../components/Icon.astro';
+import Updates from '../../../components/sections/Updates.astro';
+import Glossary from '../../../components/sections/Glossary.astro';
+import PromptLibrary from '../../../components/sections/PromptLibrary.astro';
+import Curated from '../../../components/sections/Curated.astro';
+import curated from '../../../data/curated.json';
 import sections from '../../../data/sections.json';
 import { LOCALES, href, t, type Locale } from '../../../i18n/locales';
 
@@ -21,6 +26,9 @@ const modules = (await getCollection('modules'))
   .sort((a, b) => (a.data.order ?? 0) - (b.data.order ?? 0) || byOrder(a.data.id, b.data.id));
 const intro = (await getCollection('intros')).find((i) => i.id === `${locale}/${section.slug}`);
 const Intro = intro ? (await render(intro)).Content : null;
+// Sections built from other content instead of their own modules.
+const Aggregate = ({ updates: Updates, glossary: Glossary, 'prompt-library': PromptLibrary } as Record<string, any>)[section.slug];
+const hasCurated = section.slug in curated;
 ---
 
 <Base locale={locale} title={section.title[locale]} description={section.blurb[locale]}>
@@ -40,7 +48,8 @@ const Intro = intro ? (await render(intro)).Content : null;
   <div class:list={['container', `tone-${section.tone}`]}>
     <div class="module">
       {Intro && <Intro />}
-      <h2>{t(locale, 'section.modules')}</h2>
+      {Aggregate && <Aggregate locale={locale} />}
+      {modules.length > 0 && <h2>{t(locale, 'section.modules')}</h2>}
       {modules.length > 0 ? (
         <ul class="module-list">
           {modules.map((m) => (
@@ -54,8 +63,9 @@ const Intro = intro ? (await render(intro)).Content : null;
           ))}
         </ul>
       ) : (
-        <p class="lead">{t(locale, 'section.soon')}</p>
+        !Aggregate && !hasCurated && <p class="lead">{t(locale, 'section.soon')}</p>
       )}
+      {hasCurated && <Curated locale={locale} slug={section.slug} />}
     </div>
   </div>
 </Base>

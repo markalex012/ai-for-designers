@@ -2,6 +2,19 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-09 — Aggregated sections: Updates, Prompt Library, Glossary, pathways, cases
+### Added
+- `src/lib/aggregate.ts`: extracts every `<UpdateNote>` and `<Prompt>` from module and intro MDX at build time, in course order. No content is copied by hand; each item links back to its module.
+- S21 Updates and Corrections: 66 dated notes per locale grouped by section, with module and source links.
+- S16 Prompt Library: 1,083 prompts per locale grouped by section, with section filter chips, text search, a live count and copy buttons.
+- S19 Glossary: 27 terms, alphabetical in the page language, each with its terms in the other two languages and a stable anchor.
+- `src/data/curated.json` (New, EN/HE/RU): S05 interior design route (5 steps, 27 links), S06 landscape route (5 steps, 21 links), S18 case studies (3 groups, 12 links), S17 links to tool modules (10.1, 8.7, 9.3, 1.10, 1.9, 6.17, 6.18).
+- Home cards show counts for these sections. Aggregated lists are excluded from Pagefind to avoid duplicate results.
+### Changed
+- The copy-button script moved from the module page into `Prompt.astro`, so copy works wherever a prompt is shown.
+### Tested
+- `npm run build`: locale parity (52 UI keys), publication guard (584 files), Pagefind 441 pages. Browser: library filter (section chip and search) updates the count; copy button works on a real click; HE updates, library, glossary and interior route at 375 px without horizontal overflow; home shows the new counts.
+
 ## 2026-12-09 — Appendices A1 (AI tools overview) and A2 (collage styles)
 ### Added
 - Module A1 Overview of the main AI tools (17 tool cards) as the first module of S17 "AI Tools Directory", and module A2 Processing styles for collages in S04 after 10.20, in EN/HE/RU (draft; EN/HE translated from RU).

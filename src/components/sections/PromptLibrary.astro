@@ -1,0 +1,73 @@
+---
+// S16: every <Prompt> from the modules, grouped by section, with a section filter and text search.
+import sections from '../../data/sections.json';
+import Prompt from '../Prompt.astro';
+import { prompts } from '../../lib/aggregate';
+import { href, t, type Locale } from '../../i18n/locales';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const items = await prompts(locale);
+const groups = sections.map((s) => ({ s, items: items.filter((p) => p.section === s.slug) })).filter((g) => g.items.length);
+const shown = t(locale, 'library.shown');
+---
+
+<p class="lead">{t(locale, 'library.intro')}</p>
+<div class="lib-tools" data-pagefind-ignore>
+  <input type="search" class="lib-search" placeholder={t(locale, 'library.search')} aria-label={t(locale, 'library.search')} data-lib-search />
+  <div class="lib-chips" role="group" aria-label={t(locale, 'library.filter')}>
+    <button type="button" class="lib-chip" aria-pressed="true" data-lib-filter="">{t(locale, 'library.all')} · {items.length}</button>
+    {groups.map(({ s, items }) => (
+      <button type="button" class="lib-chip" aria-pressed="false" data-lib-filter={s.slug}>{s.title[locale]} · {items.length}</button>
+    ))}
+  </div>
+  <p class="agg-count" aria-live="polite" data-lib-count data-template={shown} data-total={items.length}>
+    {shown.replace('{n}', String(items.length)).replace('{total}', String(items.length))}
+  </p>
+  <p class="lead" hidden data-lib-none>{t(locale, 'library.none')}</p>
+</div>
+<div data-pagefind-ignore>
+  {groups.map(({ s, items }) => (
+    <section class="agg-group" data-lib-group={s.slug}>
+      <h2>{s.title[locale]}</h2>
+      {items.map((p) => (
+        <div class="lib-item" data-lib-item>
+          <Prompt label={p.label} ltr={p.ltr}>{p.paras.map((x) => <p>{x}</p>)}</Prompt>
+          <p class="agg-from"><a href={href(locale, p.path)}>{p.id ? `${p.id} · ${p.title}` : p.title}</a></p>
+        </div>
+      ))}
+    </section>
+  ))}
+</div>
+
+<script>
+  const search = document.querySelector<HTMLInputElement>('[data-lib-search]');
+  const chips = [...document.querySelectorAll<HTMLButtonElement>('[data-lib-filter]')];
+  const groups = [...document.querySelectorAll<HTMLElement>('[data-lib-group]')];
+  const count = document.querySelector<HTMLElement>('[data-lib-count]');
+  const none = document.querySelector<HTMLElement>('[data-lib-none]');
+  let section = '';
+  const apply = () => {
+    const q = (search?.value ?? '').trim().toLowerCase();
+    let n = 0;
+    for (const g of groups) {
+      let visible = 0;
+      const inSection = !section || g.dataset.libGroup === section;
+      for (const item of g.querySelectorAll<HTMLElement>('[data-lib-item]')) {
+        const show = inSection && (!q || item.textContent!.toLowerCase().includes(q));
+        item.hidden = !show;
+        if (show) visible++;
+      }
+      g.hidden = visible === 0;
+      n += visible;
+    }
+    if (count) count.textContent = (count.dataset.template ?? '').replace('{n}', String(n)).replace('{total}', count.dataset.total ?? '');
+    if (none) none.hidden = n > 0;
+  };
+  chips.forEach((c) => c.addEventListener('click', () => {
+    section = c.dataset.libFilter ?? '';
+    chips.forEach((x) => x.setAttribute('aria-pressed', String(x === c)));
+    apply();
+  }));
+  search?.addEventListener('input', apply);
+</script>

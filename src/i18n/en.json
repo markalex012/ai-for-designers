@@ -41,5 +41,14 @@
   "section.soon": "Modules are being prepared.",
   "module.prev": "Previous",
   "module.next": "Next",
-  "module.pager": "Module navigation"
+  "module.pager": "Module navigation",
+  "updates.intro": "What has changed in AI tools since the course was written. Each note is dated and links to its source and to the module where it appears.",
+  "updates.count": "Notes: {n}",
+  "library.intro": "All prompts from the course in one place. Filter by section or search, copy a prompt, or open the module it comes from.",
+  "library.search": "Search prompts",
+  "library.filter": "Section",
+  "library.all": "All",
+  "library.shown": "Shown: {n} of {total}",
+  "library.none": "No prompts match.",
+  "glossary.intro": "Terms are in alphabetical order. Under each term you will find it in the other two languages."
 }

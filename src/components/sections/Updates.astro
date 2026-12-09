@@ -1,0 +1,30 @@
+---
+// S21: every dated <UpdateNote> from modules and section intros, grouped by section, in course order.
+import sections from '../../data/sections.json';
+import Icon from '../Icon.astro';
+import { updateNotes } from '../../lib/aggregate';
+import { href, t, type Locale } from '../../i18n/locales';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const notes = await updateNotes(locale);
+const groups = sections.map((s) => ({ s, items: notes.filter((n) => n.section === s.slug) })).filter((g) => g.items.length);
+---
+
+<p class="lead">{t(locale, 'updates.intro')}</p>
+<p class="agg-count">{t(locale, 'updates.count').replace('{n}', String(notes.length))}</p>
+<div data-pagefind-ignore>
+  {groups.map(({ s, items }) => (
+    <section class="agg-group">
+      <h2>{s.title[locale]}</h2>
+      {items.map((n) => (
+        <aside class="update-note" role="note">
+          <strong><Icon name="RefreshCw" size={16} />{t(locale, 'label.update')}{n.checked && <> · <time datetime={n.checked}>{n.checked}</time></>}</strong>
+          {n.paras.map((p) => <p>{p}</p>)}
+          <p class="agg-from"><a href={href(locale, n.path)}>{n.id ? `${n.id} · ${n.title}` : n.title}</a></p>
+          {n.source && <p class="update-note__source"><a href={n.source} rel="noopener noreferrer" dir="ltr">{n.source}</a></p>}
+        </aside>
+      ))}
+    </section>
+  ))}
+</div>

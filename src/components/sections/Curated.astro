@@ -1,0 +1,43 @@
+---
+// S05, S06, S17, S18: curated routes through existing modules (src/data/curated.json, origin New).
+import { getCollection } from 'astro:content';
+import curated from '../../data/curated.json';
+import Icon from '../Icon.astro';
+import { href, type Locale } from '../../i18n/locales';
+
+interface Props { locale: Locale; slug: string }
+const { locale, slug } = Astro.props;
+const data = (curated as Record<string, any>)[slug];
+const modules = (await getCollection('modules')).filter((m) => m.id.startsWith(`${locale}/`));
+const find = (id: string) => {
+  const m = modules.find((x) => x.data.id === id);
+  if (!m) throw new Error(`curated.json: module ${id} not found (${slug})`);
+  return m;
+};
+---
+
+{data && (
+  <>
+    <p class="lead">{data.intro[locale]}</p>
+    {data.groups.map((g: any) => (
+      <section class="agg-group">
+        <h2>{g.title[locale]}</h2>
+        <p>{g.text[locale]}</p>
+        <ul class="module-list">
+          {g.modules.map((id: string) => {
+            const m = find(id);
+            return (
+              <li>
+                <a href={href(locale, m.id.split('/').slice(1).join('/'))}>
+                  <span class="num">{m.data.id}</span>
+                  <span class="ttl">{m.data.title}</span>
+                  <Icon name="ArrowRight" size={18} />
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    ))}
+  </>
+)}

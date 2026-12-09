@@ -75,33 +75,3 @@ const link = (m: typeof entry) => href(locale, m.id.split('/').slice(1).join('/'
   </div>
 </Base>
 
-<script>
-  // Copy buttons on prompt cards. Order: Clipboard API → execCommand('copy') on a selection →
-  // leave the prompt text selected so the reader can press Ctrl+C / Cmd+C.
-  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((btn) => {
-    const label = btn.querySelector<HTMLElement>('.copy-btn__label') ?? btn;
-    const original = label.textContent;
-    btn.addEventListener('click', async () => {
-      const box = btn.closest('.prompt')?.querySelector<HTMLElement>('.prompt__text');
-      if (!box) return;
-      const text = box.innerText.trim();
-      let copied = false;
-      try {
-        await navigator.clipboard.writeText(text);
-        copied = true;
-      } catch {
-        const range = document.createRange();
-        range.selectNodeContents(box);
-        const sel = window.getSelection();
-        sel?.removeAllRanges();
-        sel?.addRange(range);
-        try { copied = document.execCommand('copy'); } catch { copied = false; }
-        if (copied) sel?.removeAllRanges();
-      }
-      if (copied) {
-        label.textContent = btn.dataset.labelDone ?? original;
-        setTimeout(() => (label.textContent = original), 2000);
-      }
-    });
-  });
-</script>

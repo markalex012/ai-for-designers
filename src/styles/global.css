@@ -323,3 +323,23 @@ ol > li > .prompt { margin-block: var(--space-3); }
 .block td:last-child, .block th:last-child { font-variant-numeric: tabular-nums; }
 /* Hebrew strings inside code: each token takes its own direction, so line order stays left to right. */
 :dir(rtl) pre code .line > span { unicode-bidi: plaintext; }
+
+/* Aggregated sections: updates, prompt library, glossary, curated routes */
+.agg-count { color: var(--stone); font-size: var(--text-sm); margin-block: var(--space-3); }
+.agg-group { margin-block-start: var(--space-7); }
+.agg-group[hidden], .lib-item[hidden] { display: none; }
+.agg-from { font-size: var(--text-sm); margin-block: var(--space-2) 0; }
+.lib-item .agg-from { margin-block: calc(-1 * var(--space-3)) var(--space-5); }
+.lib-tools { display: grid; gap: var(--space-3); margin-block: var(--space-5); }
+.lib-search { font: inherit; padding: var(--space-3) var(--space-4); border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface); max-inline-size: var(--measure); }
+.lib-search:focus-visible { outline: 2px solid var(--t); outline-offset: 2px; }
+.lib-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.lib-chip { font: 600 var(--text-sm) var(--font-sans); padding: var(--space-1) var(--space-3); border: 1px solid var(--rule); border-radius: 999px; background: var(--surface); color: var(--ink); cursor: pointer; }
+.lib-chip[aria-pressed="true"] { background: var(--t-bg); border-color: var(--t); color: var(--t); }
+.glossary { display: grid; gap: var(--space-4); margin-block: var(--space-6); }
+.glossary__item { padding: var(--space-4) var(--space-5); border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface); scroll-margin-block-start: var(--space-6); }
+.glossary__item:target { border-color: var(--t); }
+.glossary dt { font: 600 1.35rem var(--font-serif); }
+.glossary dd { margin: var(--space-2) 0 0; }
+.glossary dd p { margin: 0; }
+.glossary__alt { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-block-start: var(--space-2) !important; color: var(--stone); font-size: var(--text-sm); }

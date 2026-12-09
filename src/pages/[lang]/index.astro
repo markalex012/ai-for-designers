@@ -5,6 +5,9 @@ import Figure from '../../components/Figure.astro';
 import Icon from '../../components/Icon.astro';
 import sections from '../../data/sections.json';
 import { LOCALES, href, t, type Locale } from '../../i18n/locales';
+import { prompts, updateNotes } from '../../lib/aggregate';
+import glossary from '../../data/glossary.json';
+import curated from '../../data/curated.json';
 
 export function getStaticPaths() {
   return LOCALES.map((lang) => ({ params: { lang } }));
@@ -12,9 +15,20 @@ export function getStaticPaths() {
 
 const locale = Astro.params.lang as Locale;
 const modules = (await getCollection('modules')).filter((m) => m.id.startsWith(`${locale}/`));
+// Sections without their own modules show how many items they aggregate or link to.
+const notes = (await updateNotes(locale)).length;
+const promptCount = (await prompts(locale)).length;
+const extra: Record<string, number> = { updates: notes, 'prompt-library': promptCount, glossary: glossary.length };
+for (const [slug, c] of Object.entries(curated as Record<string, any>)) {
+  if (slug.startsWith('_')) continue;
+  extra[slug] = (extra[slug] ?? 0) + c.groups.reduce((n: number, g: any) => n + g.modules.length, 0);
+}
 const list = sections
   .filter((s) => s.slug !== '')
-  .map((s) => ({ ...s, count: modules.filter((m) => m.data.section === s.slug).length }));
+  .map((s) => {
+    const own = modules.filter((m) => m.data.section === s.slug).length;
+    return { ...s, count: own || extra[s.slug] || 0 };
+  });
 const first = modules.find((m) => m.data.id === '2.1');
 ---
 

@@ -1,0 +1,73 @@
+---
+id: "SU1"
+section: sketchup
+title: "From a SketchUp model to an AI image"
+description: "How to use a view of a SketchUp model as the base for AI generation: preparing the scene, exporting, prompting and comparing with the model."
+origin: new
+status: draft
+order: 1
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Origin: New. Draft written for the site on 2026-12-09; RU is the source text, EN/HE are translations. */}
+
+<Block origin="new">
+
+A SketchUp model knows the dimensions and geometry, and an image generator is good at adding materials, light and atmosphere. Combine them and you quickly get a concept based on the real layout.
+
+</Block>
+
+## Step 1. Prepare the view
+
+<Block origin="new">
+
+- Choose a scene with an eye-level viewpoint, the way the client will see the room.
+- Simplify the materials: generators read plain colours better than busy textures.
+- Hide helper elements: axes, dimensions, extra layers.
+- Turn on shadows to set the direction of the light.
+
+</Block>
+
+## Step 2. Export the image
+
+<Block origin="new">
+
+Save the view as an image (in SketchUp for Desktop, by exporting a 2D graphic). A resolution where all objects are clearly visible is enough.
+
+</Block>
+
+## Step 3. Upload the view to a generator
+
+<Block origin="new">
+
+Use a generator that accepts an image as its base: the built-in AI Render in SketchUp (module SU2) or another service that works with uploaded images (modules 1.4 and 10.10). In the prompt, describe what the model does not have: materials, light, mood.
+
+<Prompt label="Example prompt for a model view">Turn this SketchUp view into a photorealistic interior visualization. Keep the room layout, walls, windows and furniture positions. Light oak floor, white plaster walls, grey linen sofa, warm evening light from floor lamps, cozy mood</Prompt>
+
+</Block>
+
+## Step 4. Compare with the model
+
+<Block origin="new">
+
+Put the result next to the original view and check:
+
+- whether windows, doors and walls stayed in place;
+- whether the furniture proportions changed;
+- whether objects appeared that are not in the design.
+
+Generators can change geometry even when asked to keep it. If the changes matter, generate again or fix the details in post-processing.
+
+</Block>
+
+## Step 5. Repeat for other scenes
+
+<Block origin="new">
+
+Save the successful prompt and use it for the other views of the model, so the series stays in one style (module 10.9).
+
+</Block>

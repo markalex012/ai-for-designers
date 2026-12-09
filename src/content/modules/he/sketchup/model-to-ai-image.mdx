@@ -1,0 +1,73 @@
+---
+id: "SU1"
+section: sketchup
+title: "ממודל SketchUp לתמונת בינה מלאכותית"
+description: "איך להשתמש במבט ממודל SketchUp כבסיס ליצירה בבינה מלאכותית: הכנת הסצנה, ייצוא, פרומפט והשוואה למודל."
+origin: new
+status: draft
+order: 1
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Origin: New. Draft written for the site on 2026-12-09; RU is the source text, EN/HE are translations. */}
+
+<Block origin="new">
+
+מודל SketchUp יודע את המידות והגיאומטריה, ומחולל תמונות טוב בהוספת חומרים, אור ואווירה. כשמחברים ביניהם, אפשר לקבל מהר קונספט שמבוסס על התכנון האמיתי.
+
+</Block>
+
+## שלב 1. הכינו את המבט
+
+<Block origin="new">
+
+- בחרו סצנה עם נקודת צילום בגובה העיניים — כמו שהלקוח יראה את החדר.
+- פשטו את החומרים: מחוללים קוראים צבעים אחידים טוב יותר מטקסטורות עמוסות.
+- הסתירו אלמנטי עזר: צירים, מידות, שכבות מיותרות.
+- הפעילו צללים כדי לקבוע את כיוון האור.
+
+</Block>
+
+## שלב 2. ייצאו את התמונה
+
+<Block origin="new">
+
+שמרו את המבט כתמונה (ב-SketchUp למחשב — דרך ייצוא גרפיקה דו־ממדית). מספיקה רזולוציה שבה כל החפצים נראים היטב.
+
+</Block>
+
+## שלב 3. העלו את המבט למחולל
+
+<Block origin="new">
+
+השתמשו במחולל שמקבל תמונה כבסיס: AI Render המובנה ב-SketchUp (מודול SU2) או שירות אחר שעובד עם תמונה שהועלתה (מודולים 1.4 ו-10.10). בפרומפט תארו את מה שאין במודל: חומרים, אור, אווירה.
+
+<Prompt label="דוגמת פרומפט למבט מהמודל" ltr>Turn this SketchUp view into a photorealistic interior visualization. Keep the room layout, walls, windows and furniture positions. Light oak floor, white plaster walls, grey linen sofa, warm evening light from floor lamps, cozy mood</Prompt>
+
+</Block>
+
+## שלב 4. השוו למודל
+
+<Block origin="new">
+
+הניחו את התוצאה ליד המבט המקורי ובדקו:
+
+- האם החלונות, הדלתות והקירות נשארו במקומם;
+- האם הפרופורציות של הרהיטים השתנו;
+- האם הופיעו חפצים שאינם בתכנון.
+
+מחוללים עלולים לשנות את הגיאומטריה גם כשמבקשים לשמור עליה. אם השינויים חשובים, צרו שוב או תקנו את הפרטים בעיבוד.
+
+</Block>
+
+## שלב 5. חזרו על זה בסצנות אחרות
+
+<Block origin="new">
+
+שמרו את הפרומפט המוצלח והשתמשו בו לשאר המבטים של המודל — כך הסדרה תישאר בסגנון אחד (מודול 10.9).
+
+</Block>

@@ -2,6 +2,16 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-09 — New draft modules: Visualization, SketchUp and AI, Exercises
+### Added
+- Owner request: draft new content for sections without book chapters. All blocks are `origin="new"`, `status: draft`; RU is the source text, EN/HE are translations.
+- S07 Visualization and Rendering: V1 AI visualization workflow (8 steps, prompt template, generation log), V2 prompts for interior and exterior visualization (6 prompt blocks, kitchen/garden/facade examples, common mistakes), V3 client-ready renders (checklist, labelling, concept vs working design).
+- S08 SketchUp and AI Workflows: SU1 from a SketchUp view to an AI image, SU2 AI Render in SketchUp, SU3 from an AI concept back to a model. SU2 update notes (checked 2026-12-09): SketchUp AI announced 2025-12-10, AI Render formerly SketchUp Diffusion (Trimble news); available on Desktop, iPad and Web, English-based models (SketchUp Help); 10 credits per image, credits in Go/Pro/Studio subscriptions, charged on saving to the gallery (Trimble pricing page). Not stated: whether AI Render keeps model geometry; the text tells readers to compare with the model.
+- S15 Practical Exercises: E1–E6, three exercises each with linked modules and self-check criteria.
+- `curated.json`: SU2 added to the S17 tool links. `sections.json` source notes updated for S07, S08, S15.
+### Tested
+- `npm run build`: locale parity (138 modules × 3 locales), publication guard (620 files), Pagefind 477 pages. Browser: S07 lists V1–V3; HE SU2 and E1 at 375 px without horizontal overflow, English prompts LTR, pager links SU1/SU3. No book mention outside the footer.
+
 ## 2026-12-09 — Aggregated sections: Updates, Prompt Library, Glossary, pathways, cases
 ### Added
 - `src/lib/aggregate.ts`: extracts every `<UpdateNote>` and `<Prompt>` from module and intro MDX at build time, in course order. No content is copied by hand; each item links back to its module.

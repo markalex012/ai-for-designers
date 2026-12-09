@@ -1,0 +1,61 @@
+---
+id: "SU3"
+section: sketchup
+title: "The way back: from an AI idea to a SketchUp model"
+description: "How to turn an AI concept the client likes into a model: breaking down the image, listing materials and checking dimensions."
+origin: new
+status: draft
+order: 3
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Origin: New. Draft written for the site on 2026-12-09; RU is the source text, EN/HE are translations. */}
+
+<Block origin="new">
+
+Often a client first likes an AI concept, and then it has to become a real design. A generator gives no dimensions or drawings, but it can help break the image down into clear decisions.
+
+</Block>
+
+## Step 1. Break down the image
+
+<Block origin="new">
+
+Upload the chosen concept to ChatGPT and ask it to describe the image as a designer would.
+
+<Prompt label="Prompt for ChatGPT: break down a concept">Describe this interior as a designer who is going to model it in SketchUp. List: layout decisions, furniture (with approximate standard dimensions), surface materials and colours, light sources. Mark which elements in the image look implausible and need a designer's decision.</Prompt>
+
+</Block>
+
+## Step 2. Check the dimensions
+
+<Block origin="new">
+
+The dimensions AI suggests are only a guide. Check them against the room survey, ergonomic standards and real furniture from catalogues.
+
+</Block>
+
+## Step 3. Build the model
+
+<Block origin="new">
+
+- Start from the measured plan, not from the picture.
+- Place furniture of real sizes.
+- Assign materials close to the concept.
+- Make a scene with the same viewpoint as the concept so the client can compare them.
+
+</Block>
+
+## Step 4. Close the loop
+
+<Block origin="new">
+
+Make a new AI visualization from the finished model (modules SU1 and SU2). Now it rests on checked geometry and can be shown to the client as the development of the chosen concept.
+
+<Prompt label="Prompt for ChatGPT: list the differences">Compare two images: the first is the AI concept the client chose, the second is a visualization from the SketchUp model. List how they differ (furniture, materials, light, proportions) and suggest which differences are worth explaining to the client.</Prompt>
+
+</Block>

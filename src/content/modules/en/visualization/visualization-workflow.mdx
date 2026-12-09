@@ -1,0 +1,59 @@
+---
+id: "V1"
+section: visualization
+title: "The AI visualization workflow"
+description: "From brief to a presentation image: references, prompt, generation, selection, refinement, upscale and checks."
+origin: new
+status: draft
+order: 1
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Origin: New. Draft written for the site on 2026-12-09; RU is the source text, EN/HE are translations. */}
+
+<Block origin="new">
+
+AI visualization is not one lucky generation but a short, repeatable process. When every project follows the same steps, results become predictable and you spend less time hunting for "the right picture".
+
+</Block>
+
+## Eight steps
+
+<Block origin="new">
+
+1. **Brief.** Write down what you need to show: the room or site, the client's goal, style, budget level and limits. The prompt formula from module 2.1 works well here.
+2. **References.** Collect 3–5 images the client likes and describe in words what matters in them: colour, materials, light, mood.
+3. **Prompt.** Build the prompt from blocks: space, style, materials, light, camera, mood. Details are in module V2.
+4. **Generate a series.** Make 4–8 variants, not one. Change only one block of the prompt at a time so you know what affects the result.
+5. **Select.** Choose 1–2 variants against the brief, not by "beauty". Check proportions, furniture, windows and doors (checklist in module V3).
+6. **Refine.** Fix details: Remix or variations (module 10.4), post-processing (module 10.7), light and colour (modules 10.11 and 10.13).
+7. **Upscale.** Increase the resolution of the chosen image for print or a large screen (module 10.6).
+8. **Present.** Label the image as a concept made with AI and show it together with a plan or model.
+
+</Block>
+
+## Prompt template
+
+<Block origin="new">
+
+A template for generators that understand English best. Replace the words in square brackets.
+
+<Prompt label="Visualization prompt template">[space type], [style] interior, [main materials], [lighting and time of day], [camera: eye level, wide angle], [mood], photorealistic architectural visualization</Prompt>
+
+<Prompt label="Example">Living room in a small city apartment, Scandinavian interior, light oak floor, white walls, linen sofa, soft morning daylight from a large window, eye-level wide-angle shot, calm and airy mood, photorealistic architectural visualization</Prompt>
+
+</Block>
+
+## Keeping a series
+
+<Block origin="new">
+
+Save the prompt and the chosen variant with the project: you can then return to a successful combination of words and repeat the style in the other rooms (module 10.9).
+
+<Prompt label="Prompt for ChatGPT: generation log">I am making a series of AI visualizations for this project: [project description]. Create a table for a generation log with these columns: number, prompt, what changed compared with the previous one, what came out, score against the brief from 1 to 5, decision (keep or redo).</Prompt>
+
+</Block>

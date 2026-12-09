@@ -1,0 +1,60 @@
+---
+id: "V2"
+section: visualization
+title: "Prompts for interior and exterior visualization"
+description: "The blocks of a visualization prompt (space, style, materials, light, camera and mood), with examples for an interior, a garden and a facade."
+origin: new
+status: draft
+order: 2
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Origin: New. Draft written for the site on 2026-12-09; RU is the source text, EN/HE are translations. */}
+
+<Block origin="new">
+
+A good visualization prompt describes the scene the way an interior photographer would: what is in the frame, what it is made of, where the light comes from and where the camera stands.
+
+</Block>
+
+## Six prompt blocks
+
+<Block origin="new">
+
+- **Space:** type of room or site, size, purpose. For example: small kitchen, open-plan living room, backyard garden 200 m².
+- **Style:** one or two words, no more. For example: japandi, mid-century modern, Mediterranean garden.
+- **Materials and colours:** 3–4 main materials. For example: terrazzo floor, walnut cabinets, brushed brass.
+- **Light:** source and time of day. For example: warm evening light, overcast daylight, pendant lamps. More in module 10.11.
+- **Camera:** viewpoint and lens. For example: eye-level shot, wide angle, top view. More in module 10.14.
+- **Mood and quality:** for example: cozy, minimalist, photorealistic architectural visualization.
+
+</Block>
+
+## Examples
+
+<Block origin="new">
+
+<Prompt label="Kitchen">Small kitchen in a renovated old apartment, japandi style, walnut cabinets, white terrazzo countertop, matte black fixtures, soft overcast daylight from a side window, eye-level wide-angle shot, calm minimalist mood, photorealistic architectural visualization</Prompt>
+
+<Prompt label="Garden">Backyard garden of a suburban house, Mediterranean style, gravel paths, olive tree, lavender borders, low stone wall, warm late-afternoon sunlight, eye-level view from the terrace, relaxed summer mood, photorealistic landscape visualization</Prompt>
+
+<Prompt label="Facade">Two-storey private house facade, modern minimalist style, light plaster walls, large windows with dark frames, wooden entrance door, young trees in front, soft dusk light with warm interior glow, three-quarter view at eye level, photorealistic architectural exterior visualization</Prompt>
+
+</Block>
+
+## Common mistakes
+
+<Block origin="new">
+
+- **Too many styles.** "Scandinavian loft baroque" gives a random mix. Choose one style.
+- **No light.** Without a description of the light the generator picks it itself, and the series comes out inconsistent.
+- **No camera.** Without a viewpoint the same room appears from above in one image and from below in another.
+- **Sizes in words.** Generators do not follow exact dimensions well. Give them, but check the result by eye.
+
+<Prompt label="Prompt for ChatGPT: build prompts from a brief">You are an interior visualizer. From this brief, write three prompts in English for an image generator. Build each prompt from blocks: space, style, materials, light, camera, mood. The variants should differ only in the light. Brief: [brief text].</Prompt>
+
+</Block>

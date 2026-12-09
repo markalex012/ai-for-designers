@@ -1,0 +1,58 @@
+---
+id: "V2"
+section: visualization
+title: "Промпты для интерьерной и экстерьерной визуализации"
+description: "Из каких блоков собирать промпт визуализации: пространство, стиль, материалы, свет, камера и настроение, с примерами для интерьера, сада и фасада."
+origin: new
+status: draft
+order: 2
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Origin: New. Draft written for the site on 2026-12-09; RU is the source text, EN/HE are translations. */}
+
+<Block origin="new">
+
+Хороший промпт визуализации описывает сцену так, как её описал бы фотограф интерьеров: что в кадре, из чего это сделано, откуда свет и где стоит камера.
+
+</Block>
+
+## Шесть блоков промпта
+
+<Block origin="new">
+
+- **Пространство:** тип помещения или участка, размер, назначение. Например: small kitchen, open-plan living room, backyard garden 200 m².
+- **Стиль:** одно-два слова, не больше. Например: japandi, mid-century modern, Mediterranean garden.
+- **Материалы и цвета:** 3–4 главных материала. Например: terrazzo floor, walnut cabinets, brushed brass.
+- **Свет:** источник и время суток. Например: warm evening light, overcast daylight, pendant lamps. Подробнее — модуль 10.11.
+- **Камера:** точка съёмки и объектив. Например: eye-level shot, wide angle, top view. Подробнее — модуль 10.14.
+- **Настроение и качество:** например: cozy, minimalist, photorealistic architectural visualization.
+
+</Block>
+
+## Примеры
+
+<Block origin="new">
+
+<Prompt label="Кухня">Small kitchen in a renovated old apartment, japandi style, walnut cabinets, white terrazzo countertop, matte black fixtures, soft overcast daylight from a side window, eye-level wide-angle shot, calm minimalist mood, photorealistic architectural visualization</Prompt>
+
+<Prompt label="Сад">Backyard garden of a suburban house, Mediterranean style, gravel paths, olive tree, lavender borders, low stone wall, warm late-afternoon sunlight, eye-level view from the terrace, relaxed summer mood, photorealistic landscape visualization</Prompt>
+
+<Prompt label="Фасад">Two-storey private house facade, modern minimalist style, light plaster walls, large windows with dark frames, wooden entrance door, young trees in front, soft dusk light with warm interior glow, three-quarter view at eye level, photorealistic architectural exterior visualization</Prompt>
+
+</Block>
+
+## Частые ошибки
+
+<Block origin="new">
+
+- **Слишком много стилей.** «Scandinavian loft baroque» даёт случайную смесь. Выберите один стиль.
+- **Нет света.** Без описания света генератор выбирает его сам, и серия получается разной.
+- **Нет камеры.** Без точки съёмки одна и та же комната выглядит то сверху, то снизу.
+- **Размеры словами.** Генераторы плохо соблюдают точные размеры. Указывайте их, но проверяйте результат глазами.
+
+<Prompt label="Промпт для ChatGPT: собрать промпт по брифу">Ты — визуализатор интерьеров. По этому брифу составь три промпта на английском для генератора изображений. Каждый промпт собери из блоков: пространство, стиль, материалы, свет, камера, настроение. Варианты должны отличаться только светом. Бриф: [текст брифа].</Prompt>
+
+</Block>

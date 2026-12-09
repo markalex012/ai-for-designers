@@ -1,0 +1,78 @@
+---
+id: "SU2"
+section: sketchup
+title: "AI Render in SketchUp"
+description: "SketchUp's built-in image generator: what it does, where it is available, how credits are spent and what to watch for."
+origin: new
+status: draft
+order: 2
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+{/* Origin: New. Draft written for the site on 2026-12-09; RU is the source text, EN/HE are translations. */}
+
+<Block origin="new">
+
+SketchUp has its own image generator, AI Render. It creates an image from the current view of the model and a text prompt, so you do not need to export the view and upload it to another service.
+
+<UpdateNote checked="2026-12-09" source="https://news.trimble.com/Trimble-Launches-SketchUp-AI-a-New-Suite-of-AI-Powered-Modeling-Visualization-and-Help-Tools">
+
+Trimble announced the SketchUp AI suite on 10 December 2025. AI Render is part of it; the tool was previously called SketchUp Diffusion and was in the SketchUp Labs beta programme.
+
+</UpdateNote>
+
+</Block>
+
+## What it does
+
+<Block origin="new">
+
+- Combines the view of the active model with a text prompt or a ready-made style (preset).
+- Lets you change selected areas of the image and set the style from a reference.
+- Processes images in the cloud, so it needs the internet; according to SketchUp Help, a generation takes about 13–20 seconds.
+
+<UpdateNote checked="2026-12-09" source="https://help.sketchup.com/en/using-ai-render">
+
+According to SketchUp Help, AI Render is available in SketchUp for Desktop, iPad and Web. The models behind it are based on English, so it is better to write prompts in English.
+
+</UpdateNote>
+
+</Block>
+
+## Credits
+
+<Block origin="new">
+
+<UpdateNote checked="2026-12-09" source="https://sketchup.trimble.com/en/plans-and-pricing/sketchup-ai">
+
+One AI Render image costs 10 credits. Credits are included in SketchUp Go, Pro and Studio subscriptions and can also be bought. Credits are deducted when an image is saved to the gallery. Check the current terms on the pricing page before you start.
+
+</UpdateNote>
+
+</Block>
+
+## How to work
+
+<Block origin="new">
+
+1. Set up the view as you would for export (module SU1): viewpoint, plain materials, shadows.
+2. Start with a ready-made style, then refine the prompt: materials, light, mood.
+3. Compare the result with the model: the generator may change details of the geometry.
+4. Save only good variants to the gallery, because each save spends credits.
+
+<Prompt label="Example prompt">Warm Scandinavian living room, light oak floor, white walls, beige linen sofa, soft afternoon daylight, photorealistic</Prompt>
+
+</Block>
+
+## When you need another tool
+
+<Block origin="new">
+
+AI Render is handy for quick concepts straight from the model. If you need full freedom of style or a series without a model, use the generators from the "Image Generation" section. If you need an accurate render for working documents, use a classic render engine: an AI image does not guarantee exact materials and dimensions.
+
+</Block>

@@ -1,0 +1,76 @@
+---
+id: "SU2"
+section: sketchup
+title: "AI Render в SketchUp"
+description: "Встроенный генератор изображений SketchUp: что он делает, где доступен, как расходуются кредиты и на что обратить внимание."
+origin: new
+status: draft
+order: 2
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+{/* Origin: New. Draft written for the site on 2026-12-09; RU is the source text, EN/HE are translations. */}
+
+<Block origin="new">
+
+В SketchUp есть собственный генератор изображений — AI Render. Он создаёт изображение на основе текущего вида модели и текстового промпта, поэтому не нужно отдельно экспортировать вид и загружать его в другой сервис.
+
+<UpdateNote checked="2026-12-09" source="https://news.trimble.com/Trimble-Launches-SketchUp-AI-a-New-Suite-of-AI-Powered-Modeling-Visualization-and-Help-Tools">
+
+Trimble объявила о наборе SketchUp AI 10 декабря 2025 года. AI Render входит в этот набор; раньше этот инструмент назывался SketchUp Diffusion и был в программе бета-тестирования SketchUp Labs.
+
+</UpdateNote>
+
+</Block>
+
+## Что он делает
+
+<Block origin="new">
+
+- Соединяет вид активной модели с текстовым промптом или готовым стилем (пресетом).
+- Позволяет менять отдельные области изображения и задавать стиль по референсу.
+- Обрабатывает изображения в облаке, поэтому нужен интернет; по справке SketchUp, генерация занимает около 13–20 секунд.
+
+<UpdateNote checked="2026-12-09" source="https://help.sketchup.com/en/using-ai-render">
+
+По справке SketchUp, AI Render доступен в SketchUp для компьютера, iPad и веба. Модели, на которых он работает, основаны на английском языке, поэтому промпты лучше писать по-английски.
+
+</UpdateNote>
+
+</Block>
+
+## Кредиты
+
+<Block origin="new">
+
+<UpdateNote checked="2026-12-09" source="https://sketchup.trimble.com/en/plans-and-pricing/sketchup-ai">
+
+Одно изображение AI Render стоит 10 кредитов. Кредиты входят в подписки SketchUp Go, Pro и Studio, а также их можно докупить. Кредиты списываются, когда изображение сохраняется в галерею. Перед работой проверьте актуальные условия на странице тарифов.
+
+</UpdateNote>
+
+</Block>
+
+## Как работать
+
+<Block origin="new">
+
+1. Настройте вид так же, как для экспорта (модуль SU1): точка съёмки, простые материалы, тени.
+2. Начните с готового стиля, затем уточните промпт: материалы, свет, настроение.
+3. Сравните результат с моделью: генератор может изменить детали геометрии.
+4. Сохраняйте в галерею только удачные варианты — каждое сохранение расходует кредиты.
+
+<Prompt label="Пример промпта">Warm Scandinavian living room, light oak floor, white walls, beige linen sofa, soft afternoon daylight, photorealistic</Prompt>
+
+</Block>
+
+## Когда нужен другой инструмент
+
+<Block origin="new">
+
+AI Render удобен для быстрых концептов прямо из модели. Если нужна полная свобода стиля или серия без модели, используйте генераторы из раздела «Генерация изображений». Если нужен точный рендер для рабочей документации, используйте классический рендер-движок: AI-изображение не гарантирует точных материалов и размеров.
+
+</Block>

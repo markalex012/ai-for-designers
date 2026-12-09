@@ -1,0 +1,78 @@
+---
+id: "SU2"
+section: sketchup
+title: "AI Render ב-SketchUp"
+description: "מחולל התמונות המובנה של SketchUp: מה הוא עושה, איפה הוא זמין, איך מנוצלים הקרדיטים ולמה לשים לב."
+origin: new
+status: draft
+order: 2
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+{/* Origin: New. Draft written for the site on 2026-12-09; RU is the source text, EN/HE are translations. */}
+
+<Block origin="new">
+
+ל-SketchUp יש מחולל תמונות משלו — AI Render. הוא יוצר תמונה על בסיס המבט הנוכחי של המודל ופרומפט טקסט, ולכן אין צורך לייצא את המבט בנפרד ולהעלות אותו לשירות אחר.
+
+<UpdateNote checked="2026-12-09" source="https://news.trimble.com/Trimble-Launches-SketchUp-AI-a-New-Suite-of-AI-Powered-Modeling-Visualization-and-Help-Tools">
+
+Trimble הכריזה על חבילת SketchUp AI ב-10 בדצמבר 2025. ‏AI Render הוא חלק ממנה; קודם הכלי נקרא SketchUp Diffusion והיה בתוכנית הבטא SketchUp Labs.
+
+</UpdateNote>
+
+</Block>
+
+## מה הוא עושה
+
+<Block origin="new">
+
+- מחבר את המבט של המודל הפעיל עם פרומפט טקסט או סגנון מוכן (פריסט).
+- מאפשר לשנות אזורים נבחרים בתמונה ולקבוע סגנון לפי רפרנס.
+- מעבד את התמונות בענן, ולכן צריך אינטרנט; לפי מרכז העזרה של SketchUp, יצירה לוקחת בערך 13–20 שניות.
+
+<UpdateNote checked="2026-12-09" source="https://help.sketchup.com/en/using-ai-render">
+
+לפי מרכז העזרה של SketchUp, ‏AI Render זמין ב-SketchUp למחשב, ל-iPad ולאינטרנט. המודלים שעליהם הוא עובד מבוססים על אנגלית, ולכן עדיף לכתוב פרומפטים באנגלית.
+
+</UpdateNote>
+
+</Block>
+
+## קרדיטים
+
+<Block origin="new">
+
+<UpdateNote checked="2026-12-09" source="https://sketchup.trimble.com/en/plans-and-pricing/sketchup-ai">
+
+תמונה אחת של AI Render עולה 10 קרדיטים. קרדיטים כלולים במינויי SketchUp Go,‏ Pro ו-Studio, ואפשר גם לקנות אותם. הקרדיטים יורדים כשהתמונה נשמרת בגלריה. לפני העבודה בדקו את התנאים העדכניים בדף התמחור.
+
+</UpdateNote>
+
+</Block>
+
+## איך לעבוד
+
+<Block origin="new">
+
+1. הגדירו את המבט כמו לייצוא (מודול SU1): נקודת צילום, חומרים פשוטים, צללים.
+2. התחילו מסגנון מוכן, ואחר כך דייקו את הפרומפט: חומרים, אור, אווירה.
+3. השוו את התוצאה למודל: המחולל עלול לשנות פרטים בגיאומטריה.
+4. שמרו בגלריה רק גרסאות מוצלחות — כל שמירה מנצלת קרדיטים.
+
+<Prompt label="דוגמת פרומפט" ltr>Warm Scandinavian living room, light oak floor, white walls, beige linen sofa, soft afternoon daylight, photorealistic</Prompt>
+
+</Block>
+
+## מתי צריך כלי אחר
+
+<Block origin="new">
+
+‏AI Render נוח לקונספטים מהירים ישירות מהמודל. אם צריך חופש מלא בסגנון או סדרה בלי מודל, השתמשו במחוללים מהמדור "יצירת תמונות בבינה מלאכותית". אם צריך רינדור מדויק לתיעוד עבודה, השתמשו במנוע רינדור קלאסי: תמונת בינה מלאכותית לא מבטיחה חומרים ומידות מדויקים.
+
+</Block>

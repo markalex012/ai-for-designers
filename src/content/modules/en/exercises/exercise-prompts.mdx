@@ -1,0 +1,63 @@
+---
+id: "E1"
+section: exercises
+title: "Exercise 1. A prompt by formula"
+description: "Three exercises on the prompt formula, roles and constraints, with self-check criteria."
+origin: new
+status: draft
+order: 1
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Origin: New. Draft written for the site on 2026-12-09; RU is the source text, EN/HE are translations. */}
+
+<Block origin="new">
+
+You can do the exercises in this section in any order. Each one has a goal, steps and criteria you use to check the result yourself. It helps to reread the listed modules before you start.
+
+</Block>
+
+## Exercise 1. One request, three versions
+
+<Block origin="new">
+
+**Modules:** 2.1, 2.9.
+
+1. Write a simple request to ChatGPT: "Suggest ideas for a bedroom".
+2. Rewrite it with the prompt formula: role, task, context, format, constraints.
+3. Add two constraints: budget and floor area.
+4. Compare the three answers.
+
+**Criteria:** the third answer takes the budget and area into account; the answer format matches what you asked for; you can name which element of the formula changed the answer most.
+
+</Block>
+
+## Exercise 2. Change the role
+
+<Block origin="new">
+
+**Modules:** 2.2, A3.
+
+Ask three roles the same question about a garden project: a landscape architect, an agronomist and a marketer.
+
+<Prompt label="Template">You are a [role]. A client wants to renew a garden of [area] m² for [budget]. Give five recommendations from the point of view of your profession.</Prompt>
+
+**Criteria:** the answers differ noticeably; you found at least one useful idea from each role.
+
+</Block>
+
+## Exercise 3. A chain instead of one request
+
+<Block origin="new">
+
+**Module:** 2.6.
+
+Split the task "prepare a living room concept" into 4 sequential requests: client analysis → style → materials → shopping list.
+
+**Criteria:** each request uses the result of the previous one; the final shopping list matches the chosen style.
+
+</Block>

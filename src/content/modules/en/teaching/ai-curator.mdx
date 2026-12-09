@@ -1,0 +1,248 @@
+---
+id: "4.5"
+section: teaching
+title: "Creating an AI curator"
+description: "Functions, stages of creation, platform, knowledge base, adaptive learning and testing, with five example AI curators."
+sourceLines: L2737-L2831
+origin: book
+hero: fig-046
+status: draft
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+<Block origin="book" lines="L2738">
+
+As technology develops, especially artificial intelligence, many processes in education can be automated. One such possibility is an AI curator: a virtual assistant that accompanies students through their learning, helps them take in the material and monitors their progress. In interior and landscape design, an AI curator can make a course considerably more effective by providing a personalised approach and quick help.
+
+</Block>
+
+## What is an AI curator?
+
+<Block origin="book" lines="L2740-L2746">
+
+An AI curator is a virtual assistant that helps students as they learn. It can:
+
+- Answer students' questions in real time.
+- Suggest the right approaches to assignments.
+- Give feedback on completed work.
+- Point students to additional materials.
+- Keep up motivation and monitor progress.
+
+An AI curator can be built into an online learning platform or act as a separate chatbot based on machine learning and natural language processing algorithms such as ChatGPT.
+
+</Block>
+
+## The main functions of an AI curator
+
+<Block origin="book" lines="L2748-L2759">
+
+**Personalised support**
+
+- The AI curator adapts the course content to a particular student, taking into account their level of knowledge, interests and learning goals.
+
+<Prompt label="Example prompt">How can an AI curator help a student who struggles to understand colour schemes in design?</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The AI curator will offer the student additional materials, visual examples and exercises that help them master the topic. It can also ask self-check questions and suggest a mini-test.</p>
+
+**Instant answers to questions**
+
+- The AI curator can answer students' questions promptly, saving time and keeping in constant contact with learners.
+
+<Prompt label="Example prompt">What question on 'Room layout' might a student ask?</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> "How do I zone the space in a small apartment correctly?" The AI curator will give a short answer with examples and links to additional materials.</p>
+
+**Assessment and feedback**
+
+- The AI curator can check completed assignments, give recommendations for improvement and point out mistakes.
+
+<Prompt label="Example prompt">How can an AI curator assess a landscape design project?</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The AI curator analyses the submitted project, compares it with the assessment criteria and gives recommendations, for example: "Your site plan is well structured, but it is recommended to add more drought-tolerant plants in the southern part."</p>
+
+</Block>
+
+<Block origin="new" lines="after L2759">
+
+<UpdateNote checked="2026-12-09" source="https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3">
+
+If the AI curator gives grades or checks work, the final decision should be made by the teacher: the model can make mistakes and mark a merely unusual solution as wrong. In the EU, AI systems that evaluate learning outcomes in educational institutions are classified as high-risk (EU AI Act, Annex III, point 3(b)), with requirements for transparency and human oversight. Tell students they are talking to a bot, and do not pass their personal data to a chatbot without consent.
+
+</UpdateNote>
+
+</Block>
+
+<Block origin="book" lines="L2760-L2767">
+
+**Supporting motivation and monitoring progress**
+
+- The AI curator follows students' progress, reminds them of assignments and tests, and motivates them to keep learning.
+
+<Prompt label="Example prompt">How can an AI curator motivate a student who has missed several classes?</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The AI curator can send a motivating message: "I noticed you've missed a few lessons. Let's catch up together! We'll start with an easy test to refresh the material."</p>
+
+**Selecting additional materials**
+
+- Based on interests and level of preparation, the AI curator can suggest additional articles, videos or exercises.
+
+<Prompt label="Example prompt">How can an AI curator suggest additional materials on 'Scandinavian style'?</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The AI curator will suggest articles and videos on the key elements of the Scandinavian style, as well as examples of interiors created in this style.</p>
+
+</Block>
+
+## Stages of creating an AI curator
+
+<Block origin="book" lines="L2769-L2776">
+
+**Defining tasks and functions**
+
+- At the start, it is important to understand what tasks the AI curator should handle: help with learning, supporting motivation, monitoring progress, or all of these.
+
+<Prompt label="Example prompt">Which AI curator functions are important for an interior design course?</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> Supporting students with practical assignments, going through questions on lesson materials, motivation and regular feedback.</p>
+
+**Choosing a platform and technology**
+
+- An AI curator can be built as a chatbot on the course website, integrated into an online learning platform, or work through messengers.
+
+<Prompt label="Example prompt">Which platforms are best for creating an AI curator?</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> Platforms such as ChatGPT, as well as dedicated solutions for educational projects such as Moodle or Classcraft.</p>
+
+</Block>
+
+<Block origin="new" lines="after L2776">
+
+<UpdateNote checked="2026-12-09" source="https://www.hmhco.com/programs/classcraft">
+
+Check what a platform is meant for today. For example, Classcraft is now sold as HMH Classcraft, a product for whole-class school lessons from kindergarten to grade 8 (K–8), not a tool for building AI assistants. The simplest option for a curator is your own assistant built on a language model with the course materials uploaded.
+
+</UpdateNote>
+
+</Block>
+
+<Block origin="book" lines="L2777-L2788">
+
+**Creating a knowledge base and conversation scenarios**
+
+- The AI curator should have access to the course knowledge base and ready-made conversation scenarios to interact with students effectively.
+
+<Prompt label="Example prompt">What conversation scenarios can be provided for an AI curator in a landscape design course?</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The scenarios include a greeting and introductory briefing, answers to frequently asked questions, a review of typical mistakes in projects and recommendations on completing assignments.</p>
+
+**Integrating feedback and adaptive learning**
+
+- The AI curator should be able to adapt the course content to the student's progress and needs. This is possible by analysing answers to questions, test results and completed assignments.
+
+<Prompt label="Example prompt">How can an AI curator adapt the course for a student with low grades?</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> The AI curator will offer more practical assignments and additional exercises and suggest going over the basic materials again.</p>
+
+**Testing and optimisation**
+
+- After developing the AI curator, it is important to test it, identify possible errors and shortcomings, and adapt the algorithms to students' real needs.
+
+<Prompt label="Example prompt">How do I test an AI curator before the course launches?</Prompt>
+
+<p class="ai-reply"><strong>Result:</strong> Run a test with a small group of students, collect feedback and optimise based on the data.</p>
+
+</Block>
+
+## Examples of using an AI curator, with prompts
+
+### An AI curator for an interior design course
+
+<Block origin="book" lines="L2791-L2796">
+
+<Prompt>How can an AI curator help a student studying interior design?</Prompt>
+
+**Result**
+
+- Help with choosing colour schemes.
+- Recommendations on zoning the space.
+- Answers to questions on lesson materials.
+- Assessment and feedback on completed projects.
+
+</Block>
+
+### An AI curator for a landscape design course
+
+<Block origin="book" lines="L2798-L2803">
+
+<Prompt>How can an AI curator support students in a landscape design course?</Prompt>
+
+**Result**
+
+- Advice on choosing plants and materials.
+- Tips on planning the plot.
+- Monitoring assignments and deadline reminders.
+- Providing additional materials on request.
+
+</Block>
+
+### An AI curator for a renovation and decorating course
+
+<Block origin="book" lines="L2805-L2810">
+
+<Prompt>Which AI curator functions are useful in a course on apartment renovation and décor?</Prompt>
+
+**Result**
+
+- Recommendations on choosing a style and materials.
+- Assessing cost estimates and renovation plans.
+- Tips on choosing furniture and décor.
+- Motivating messages for students who are falling behind.
+
+</Block>
+
+### An AI curator for an educational programme on sustainable design
+
+<Block origin="book" lines="L2812-L2817">
+
+<Prompt>How can an AI curator help in a course on eco-friendly design?</Prompt>
+
+**Result**
+
+- Recommendations on using environmentally friendly materials.
+- Selecting solutions for energy saving and sustainability.
+- Answers to questions on certification and standards.
+- Assessing projects from the point of view of sustainability.
+
+</Block>
+
+### An AI curator for a practical interior design course
+
+<Block origin="book" lines="L2819-L2824">
+
+<Prompt>How can an AI curator accompany students in a practical interior design course?</Prompt>
+
+**Result**
+
+- Tips on completing project assignments.
+- Reviewing typical mistakes and recommendations for improvement.
+- Monitoring the completion of project stages.
+- Pointing students to useful resources and materials.
+
+</Block>
+
+## Benefits of using an AI curator
+
+<Block origin="book" lines="L2826-L2830">
+
+- **Personalised learning:** The AI curator adjusts to each student's pace and needs, offering the best solutions and resources.
+- **Instant support:** Students can get answers to their questions in real time, which increases their engagement and helps them learn faster.
+- **Monitoring and motivation:** The AI curator follows students' progress, reminds them of deadlines and motivates them to complete assignments.
+- **Saving resources:** An AI curator reduces the load on teachers and lets them focus on more complex aspects of teaching.
+
+Creating an AI curator is an innovative approach to educational programmes, especially in interior and landscape design. Such a curator not only improves the quality of teaching but also provides constant support for students, increases their motivation and helps them achieve better results. Using AI in this role makes learning more personalised, accessible and effective, which is especially important in today's distance and online education.
+
+</Block>

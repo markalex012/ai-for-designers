@@ -2,6 +2,15 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-09 — Part 4 complete (modules 4.4–4.6)
+### Added
+- Modules 4.4 Developing course materials, 4.5 Creating an AI curator, 4.6 Creating learning cases, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-045–fig-047.
+- Update notes (checked 2026-12-09): AI systems that evaluate learning outcomes are high-risk under EU AI Act Annex III point 3(b); the teacher makes the final grading decision, students are told they talk to a bot (source: EU AI Act Service Desk, 4.5). Classcraft is now sold as HMH Classcraft, a K–8 classroom product, not a tool for building AI assistants (source: HMH product page, 4.5). A first guess that Classcraft had been discontinued was not confirmed and is not stated.
+- New blocks: an AI lecture text is a draft, add your own expertise (4.4); build cases from real projects only with client consent and anonymised, check AI budgets against your market (4.6).
+- Source notes: L2735 stray «AI» kept, EN/HE give "specialists" (4.4); «соток» areas given as m² (EN) and dunams (HE) (4.4, 4.6).
+### Tested
+- `npm run build`: locale parity (111 modules × 3 locales), publication guard (530 files), Pagefind 396 pages. Coverage script: every source line of 4.4–4.6 present in RU. Browser: S12 lists 4.1…4.6 in order; HE 4.5 at 375 px without horizontal overflow, both update notes with source links, "3(b)" kept left-to-right (checked by glyph position). Book mentioned only in the footer.
+
 ## 2026-12-08 — Part 4, batch 1 (Teaching, modules 4.1–4.3)
 ### Added
 - Section S12 "Teaching and Online Courses": intro (Book, L2291–L2299, no figure; phrases naming the book replaced by "this section", recorded in a source comment) and modules 4.1 Preparing public talks, 4.2 Developing a course structure, 4.3 Creating a product line, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-043 and fig-044 (4.2 has no figure).

@@ -4293,5 +4293,154 @@
    "en": "L2640: «помогая AI специалистам» kept as in the source (the «AI» looks stray); EN/HE give \"specialists\".",
    "he": "L2640: «помогая AI специалистам» kept as in the source (the «AI» looks stray); EN/HE give \"specialists\"."
   }
+ },
+ {
+  "id": "4.4",
+  "slug": "course-materials",
+  "section": "teaching",
+  "start": 2642,
+  "end": 2736,
+  "title": {
+   "ru": "Разработка материалов для курса",
+   "en": "Developing course materials",
+   "he": "פיתוח חומרים לקורס"
+  },
+  "description": {
+   "ru": "Форматы, тексты, визуальные материалы, задания, тесты, презентации и вспомогательные материалы, с пятью примерами.",
+   "en": "Formats, texts, visual materials, assignments, tests, presentations and supporting materials, with five examples.",
+   "he": "פורמטים, טקסטים, חומרים חזותיים, משימות, מבחנים, מצגות וחומרי עזר, עם חמש דוגמאות."
+  },
+  "hero": "fig-045",
+  "replies": [
+   2658,
+   2679,
+   2680,
+   2681,
+   2702,
+   2706,
+   2707,
+   2708,
+   2719,
+   2720,
+   2721
+  ],
+  "boldLines": [
+   2657,
+   2678,
+   2701,
+   2705,
+   2718
+  ],
+  "subheads": [
+   2699,
+   2703,
+   2709,
+   2716,
+   2722
+  ],
+  "note": {
+   "ru": "L2735: «помогает AI специалистам» kept as in the source (the «AI» looks stray); EN/HE give \"specialists\". L2706: «10 соток» is given as 1,000 m² (EN) and a dunam (HE).",
+   "en": "L2735: «помогает AI специалистам» kept as in the source (the «AI» looks stray); EN/HE give \"specialists\". L2706: «10 соток» is given as 1,000 m² (EN) and a dunam (HE).",
+   "he": "L2735: «помогает AI специалистам» kept as in the source (the «AI» looks stray); EN/HE give \"specialists\". L2706: «10 соток» is given as 1,000 m² (EN) and a dunam (HE)."
+  },
+  "inserts": [
+   {
+    "after": 2658,
+    "text": {
+     "ru": "Текст лекции от ChatGPT — это черновик. Проверьте факты, термины и нормы, добавьте свои примеры и проекты: студенты платят за ваш опыт, а не за общий текст, который любой может получить сам.",
+     "en": "A lecture text from ChatGPT is a draft. Check the facts, terms and standards, and add your own examples and projects: students pay for your experience, not for a generic text anyone can get on their own.",
+     "he": "טקסט הרצאה מ-ChatGPT הוא טיוטה. בדקו את העובדות, המונחים והתקנים, והוסיפו דוגמאות ופרויקטים משלכם: התלמידים משלמים על הניסיון שלכם, ולא על טקסט כללי שכל אחד יכול לקבל בעצמו."
+    }
+   }
+  ]
+ },
+ {
+  "id": "4.5",
+  "slug": "ai-curator",
+  "section": "teaching",
+  "start": 2737,
+  "end": 2831,
+  "title": {
+   "ru": "Создание AI-куратора",
+   "en": "Creating an AI curator",
+   "he": "יצירת מנחה AI"
+  },
+  "description": {
+   "ru": "Функции, этапы создания, платформа, база знаний, адаптивное обучение и тестирование, с пятью примерами AI-кураторов.",
+   "en": "Functions, stages of creation, platform, knowledge base, adaptive learning and testing, with five example AI curators.",
+   "he": "פונקציות, שלבי יצירה, פלטפורמה, מאגר ידע, למידה מסתגלת ובדיקה, עם חמש דוגמאות למנחי AI."
+  },
+  "hero": "fig-046",
+  "subheads": [
+   2790,
+   2797,
+   2804,
+   2811,
+   2818
+  ],
+  "inserts": [
+   {
+    "after": 2759,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3",
+    "text": {
+     "ru": "Если AI-куратор ставит оценки или проверяет работы, окончательное решение должен принимать преподаватель: модель может ошибиться и признать неверным просто непривычное решение. В ЕС AI-системы для оценки результатов обучения в учебных заведениях отнесены к высокорисковым (Регламент ЕС об AI, приложение III, пункт 3(b)), с требованиями к прозрачности и контролю человеком. Сообщайте студентам, что они общаются с ботом, и не передавайте их персональные данные в чат-бот без согласия.",
+     "en": "If the AI curator gives grades or checks work, the final decision should be made by the teacher: the model can make mistakes and mark a merely unusual solution as wrong. In the EU, AI systems that evaluate learning outcomes in educational institutions are classified as high-risk (EU AI Act, Annex III, point 3(b)), with requirements for transparency and human oversight. Tell students they are talking to a bot, and do not pass their personal data to a chatbot without consent.",
+     "he": "אם מנחה ה-AI נותן ציונים או בודק עבודות, ההחלטה הסופית צריכה להיות של המרצה: המודל עלול לטעות ולסמן כשגוי פתרון שהוא פשוט לא שגרתי. באיחוד האירופי מערכות AI להערכת תוצרי למידה במוסדות חינוך מסווגות כמערכות בסיכון גבוה (חוק ה-AI האירופי, נספח III, סעיף ⁦3(b)⁩), עם דרישות לשקיפות ולפיקוח אנושי. ספרו לתלמידים שהם מדברים עם בוט, ואל תעבירו את המידע האישי שלהם לצ'אט־בוט בלי הסכמה."
+    }
+   },
+   {
+    "after": 2776,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://www.hmhco.com/programs/classcraft",
+    "text": {
+     "ru": "Проверьте, для чего платформа предназначена сегодня. Например, Classcraft сейчас продается как HMH Classcraft — продукт для школьных уроков с подготовительного по 8-й класс (K–8), а не конструктор AI-ассистентов. Самый простой вариант куратора — собственный ассистент на базе языковой модели с загруженными материалами курса.",
+     "en": "Check what a platform is meant for today. For example, Classcraft is now sold as HMH Classcraft, a product for whole-class school lessons from kindergarten to grade 8 (K–8), not a tool for building AI assistants. The simplest option for a curator is your own assistant built on a language model with the course materials uploaded.",
+     "he": "בדקו למה הפלטפורמה מיועדת היום. למשל, Classcraft נמכר כיום בשם HMH Classcraft — מוצר לשיעורים בבית הספר מגן חובה ועד כיתה ח' (K–8), ולא כלי לבניית עוזרי AI. האפשרות הפשוטה ביותר למנחה היא עוזר משלכם שמבוסס על מודל שפה, עם חומרי הקורס שהועלו אליו."
+    }
+   }
+  ]
+ },
+ {
+  "id": "4.6",
+  "slug": "learning-cases",
+  "section": "teaching",
+  "start": 2832,
+  "end": 2931,
+  "title": {
+   "ru": "Создание учебных кейсов",
+   "en": "Creating learning cases",
+   "he": "יצירת מקרי בוחן"
+  },
+  "description": {
+   "ru": "Структура кейса, цели, контекст, задача, данные, вопросы, критерии оценки и варианты решений, с пятью готовыми кейсами.",
+   "en": "Case structure, goals, context, task, data, questions, assessment criteria and alternative solutions, with five ready-made cases.",
+   "he": "מבנה מקרה הבוחן, מטרות, הקשר, משימה, נתונים, שאלות, קריטריוני הערכה ופתרונות חלופיים, עם חמישה מקרי בוחן מוכנים."
+  },
+  "hero": "fig-047",
+  "subheads": [
+   2879,
+   2888,
+   2897,
+   2906,
+   2915
+  ],
+  "note": {
+   "ru": "L2851, L2889: «15 соток», «20 соток» are given as 1,500/2,000 m² (EN) and dunams (HE).",
+   "en": "L2851, L2889: «15 соток», «20 соток» are given as 1,500/2,000 m² (EN) and dunams (HE).",
+   "he": "L2851, L2889: «15 соток», «20 соток» are given as 1,500/2,000 m² (EN) and dunams (HE)."
+  },
+  "inserts": [
+   {
+    "after": 2877,
+    "text": {
+     "ru": "Лучшие кейсы получаются из ваших реальных проектов. Берите их только с согласия клиента и убирайте имя, адрес и фото, по которым можно узнать квартиру. Бюджеты и цены, которые придумывает ChatGPT, сверяйте с вашим рынком: одна и та же сумма в одной стране — норма, а в другой — фантастика.",
+     "en": "The best cases come from your real projects. Use them only with the client's consent, and remove the name, the address and any photos that could identify the home. Check the budgets and prices ChatGPT invents against your market: the same amount is normal in one country and fantasy in another.",
+     "he": "מקרי הבוחן הטובים ביותר נולדים מהפרויקטים האמיתיים שלכם. השתמשו בהם רק בהסכמת הלקוח, והסירו את השם, הכתובת ותמונות שאפשר לזהות לפיהן את הבית. בדקו את התקציבים והמחירים ש-ChatGPT ממציא מול השוק שלכם: אותו סכום הוא נורמלי במדינה אחת ודמיוני באחרת."
+    }
+   }
+  ]
  }
 ]

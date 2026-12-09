@@ -4579,5 +4579,144 @@
     }
    }
   ]
+ },
+ {
+  "id": "8.5",
+  "slug": "ai-video-editing",
+  "section": "video-avatars",
+  "start": 6069,
+  "end": 6122,
+  "title": {
+   "ru": "Монтаж видео с помощью AI",
+   "en": "Editing video with AI",
+   "he": "עריכת וידאו בעזרת AI"
+  },
+  "description": {
+   "ru": "Как AI режет кадры, добавляет переходы, подбирает музыку и экспортирует ролик, с пятью примерами монтажа.",
+   "en": "How AI cuts shots, adds transitions, chooses music and exports the clip, with five editing examples.",
+   "he": "איך AI חותך שוטים, מוסיף מעברים, בוחר מוזיקה ומייצא את הסרטון, עם חמש דוגמאות לעריכה."
+  }
+ },
+ {
+  "id": "8.6",
+  "slug": "reels",
+  "section": "video-avatars",
+  "start": 6123,
+  "end": 6177,
+  "title": {
+   "ru": "Создание Reels с помощью AI",
+   "en": "Creating Reels with AI",
+   "he": "יצירת Reels בעזרת AI"
+  },
+  "description": {
+   "ru": "Что такое Reels, как собрать ролик с AI от выбора кадров до публикации и пять примеров для дизайнеров.",
+   "en": "What Reels are, how to build one with AI from choosing shots to publishing, and five examples for designers.",
+   "he": "מה הם Reels, איך בונים אחד בעזרת AI מבחירת השוטים ועד הפרסום, וחמש דוגמאות למעצבים."
+  },
+  "headings": [
+   6126,
+   6128,
+   6135,
+   6156,
+   6172
+  ],
+  "inserts": [
+   {
+    "after": 6127,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://help.instagram.com/2720958398006062",
+    "text": {
+     "ru": "Сейчас в Instagram можно записывать и монтировать Reels длиной до 20 минут. Но, по справке Instagram, ролики длиннее 3 минут не рекомендуются новой аудитории, так что для охвата короткий формат по-прежнему выгоднее.",
+     "en": "Instagram now lets you record and edit Reels up to 20 minutes long. But, according to Instagram Help, Reels over 3 minutes will not be recommended to new audiences, so for reach the short format still works better.",
+     "he": "כיום Instagram מאפשר להקליט ולערוך Reels באורך של עד 20 דקות. אבל לפי מרכז העזרה של Instagram, סרטונים ארוכים מ-3 דקות לא יומלצו לקהלים חדשים, כך שבשביל חשיפה הפורמט הקצר עדיין עדיף."
+    }
+   },
+   {
+    "after": 6143,
+    "text": {
+     "ru": "Используйте только музыку, на которую у вас есть права: треки из библиотеки самой платформы, лицензированную или собственную музыку. Популярная песня, добавленная во внешнем AI-редакторе, не становится от этого разрешенной для рекламы вашей студии — проверяйте лицензию.",
+     "en": "Use only music you have the rights to: tracks from the platform's own library, licensed music or your own. A popular song added in an external AI editor does not thereby become cleared for advertising your studio, so check the licence.",
+     "he": "השתמשו רק במוזיקה שיש לכם זכויות עליה: שירים מהספרייה של הפלטפורמה עצמה, מוזיקה ברישיון או מוזיקה משלכם. שיר פופולרי שנוסף בעורך AI חיצוני לא הופך בזכות זה למותר לשימוש בפרסומת לסטודיו שלכם, לכן בדקו את הרישיון."
+    }
+   }
+  ]
+ },
+ {
+  "id": "8.7",
+  "slug": "video-tools",
+  "section": "video-avatars",
+  "start": 6178,
+  "end": 6241,
+  "title": {
+   "ru": "Инструменты для создания нейровидео",
+   "en": "Tools for creating neural video",
+   "he": "כלים ליצירת וידאו מבוסס AI"
+  },
+  "description": {
+   "ru": "Карточки пяти сервисов: Lumen5, InVideo, Animoto, Pictory и Canva Video — назначение, цены, плюсы и минусы.",
+   "en": "Cards for five services: Lumen5, InVideo, Animoto, Pictory and Canva Video, with purpose, prices, strengths and weaknesses.",
+   "he": "כרטיסים של חמישה שירותים: Lumen5,‏ InVideo,‏ Animoto,‏ Pictory ו-Canva Video — ייעוד, מחירים, יתרונות וחסרונות."
+  },
+  "hero": "fig-086",
+  "headings": [
+   6180,
+   6192,
+   6204,
+   6216,
+   6228
+  ],
+  "boldLines": [
+   6185,
+   6189,
+   6197,
+   6201,
+   6209,
+   6213,
+   6221,
+   6225,
+   6233,
+   6237
+  ],
+  "keyParas": [
+   6181,
+   6182,
+   6183,
+   6184,
+   6193,
+   6194,
+   6195,
+   6196,
+   6205,
+   6206,
+   6207,
+   6208,
+   6217,
+   6218,
+   6219,
+   6220,
+   6229,
+   6230,
+   6231,
+   6232
+  ],
+  "note": {
+   "ru": "L6178: trailing period in the chapter title dropped. Prices L6183, L6195, L6207, L6219, L6231 kept as in the source (2024); see the update note.",
+   "en": "L6178: trailing period in the chapter title dropped. Prices L6183, L6195, L6207, L6219, L6231 kept as in the source (2024); see the update note.",
+   "he": "L6178: trailing period in the chapter title dropped. Prices L6183, L6195, L6207, L6219, L6231 kept as in the source (2024); see the update note."
+  },
+  "inserts": [
+   {
+    "after": 6239,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://pictory.ai/pricing",
+    "text": {
+     "ru": "Цены в этой главе — 2024 года. На 9 декабря 2026 года все пять сервисов работают, но тарифы и цены изменились: например, Pictory Starter стоит $29 в месяц при помесячной оплате ($25 при оплате за год), а Canva Pro указан за US$18 в месяц на одного человека. Перед выбором смотрите страницу с ценами. Эти сервисы в основном собирают ролик из шаблонов, стоковых кадров и озвучки; модели, которые генерируют сами кадры, описаны в заметке к главе о Text to Video.",
+     "en": "The prices in this chapter are from 2024. As of 9 December 2026 all five services are running, but plans and prices have changed: for example, Pictory Starter costs $29 per month billed monthly ($25 billed annually), and Canva Pro is listed at US$18 per month for one person. Check the pricing page before choosing. These services mostly assemble a clip from templates, stock footage and voice-over; models that generate the footage itself are described in the note to the Text to Video chapter.",
+     "he": "המחירים בפרק הזה הם משנת 2024. נכון ל-9 בדצמבר 2026 כל חמשת השירותים פועלים, אבל התוכניות והמחירים השתנו: למשל, Pictory Starter עולה 29 דולר לחודש בתשלום חודשי (25 דולר בתשלום שנתי), ו-Canva Pro מופיע במחיר של 18 דולר לחודש לאדם אחד. לפני שאתם בוחרים, בדקו את דף המחירים. השירותים האלה בעיקר מרכיבים סרטון מתבניות, מצילומי מאגר ומקריינות; מודלים שיוצרים את השוטים עצמם מתוארים בהערה לפרק על Text to Video."
+    }
+   }
+  ]
  }
 ]

@@ -2,6 +2,15 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-09 — Part 8 complete (modules 8.5–8.7)
+### Added
+- Modules 8.5 Editing video with AI, 8.6 Creating Reels with AI, 8.7 Tools for creating neural video, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-086.
+- Update notes (checked 2026-12-09): Instagram Reels can be up to 20 minutes, but Reels over 3 minutes are not recommended to new audiences (Instagram Help) (8.6). Tool prices in 8.7 date from 2024; Lumen5, InVideo, Animoto, Pictory and Canva all load; Pictory Starter $29/month billed monthly ($25 billed annually), Canva Pro listed at US$18/month for one person (Pictory and Canva pricing pages) (8.7).
+- New block: use only music you have the rights to (8.6).
+- Source note: trailing period in the L6178 chapter title dropped; 2024 prices kept as in the source (8.7).
+### Tested
+- `npm run build`: locale parity (118 modules × 3 locales), publication guard (554 files), Pagefind 417 pages. Coverage script: every source line of 8.5–8.7 present in RU. Browser: S11 lists 8.1…8.7 in order; HE 8.7 at 375 px without horizontal overflow, five tool headings, update note with source link. Book mentioned only in the footer.
+
 ## 2026-12-09 — Part 8, batch 1 (S11 intro, modules 8.1–8.4)
 ### Added
 - S11 "Video and Digital Avatars" intro (L5842–L5850, hero fig-084) and modules 8.1 Text to Video, 8.2 Image to Video, 8.3 Video to Video, 8.4 Animating illustrations and photos, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-084 and fig-085.

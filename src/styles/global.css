@@ -343,3 +343,7 @@ ol > li > .prompt { margin-block: var(--space-3); }
 .glossary dd { margin: var(--space-2) 0 0; }
 .glossary dd p { margin: 0; }
 .glossary__alt { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-block-start: var(--space-2) !important; color: var(--stone); font-size: var(--text-sm); }
+
+/* Author credit on the module hero image: overlaid, because the hero frame clips overflow. */
+.module-band .fig { position: relative; }
+.module-band .fig figcaption { position: absolute; inset-inline-end: var(--space-3); inset-block-end: var(--space-3); margin: 0; padding: var(--space-1) var(--space-3); border-radius: 999px; background: rgb(255 255 255 / 0.85); color: var(--ink); }

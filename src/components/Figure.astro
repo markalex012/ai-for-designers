@@ -22,9 +22,12 @@ const src = files[`../assets/figures/${id}.webp`]?.default;
 const meta = figures.find((f) => f.id === id);
 if (!src || !meta) throw new Error(`Figure ${id} is missing (file or entry in figures.json)`);
 const alt = meta.alt[locale];
+// Works by a named designer (owner decision 2026-12-09) always carry an author credit.
+const author = (meta as { author?: Record<string, string> }).author?.[locale];
+const credit = author ? t(locale, 'figure.by').replace('{name}', author) : t(locale, 'figure.ai');
 ---
 
 <figure class:list={['fig', cls]}>
   <Image src={src} alt={alt} widths={widths} sizes={sizes} loading={loading} />
-  {caption && <figcaption>{alt} · {t(locale, 'figure.ai')}</figcaption>}
+  {caption ? <figcaption>{alt} · {credit}</figcaption> : author && <figcaption>{credit}</figcaption>}
 </figure>

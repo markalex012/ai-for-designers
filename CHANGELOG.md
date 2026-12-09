@@ -2,6 +2,14 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-09 — Elya Milner's works credited
+### Changed
+- Owner decision: Elya Milner gave permission to use her works, and the owner confirmed that fig-068–080, 098, 111 and 117–120 (19 figures) are her works, not AI images. `figures.json` records them as `Designer work`, rights Elya Milner, with `author` (EN/HE/RU) and `permission: 2026-12-09`.
+- `Figure.astro`: figures with an author always show "Work by …" (localized key `figure.by`) instead of the AI label; on module heroes the credit is overlaid on the image.
+- Her works added to the new modules: V1 (fig-074, fig-075), V2 (fig-079, fig-098), V3 (fig-071, fig-111), SU1 (fig-070, fig-073), SU2 (fig-118, fig-117), SU3 (fig-069, fig-068).
+### Tested
+- `npm run build` (parity 53 UI keys, guard 620 files, Pagefind 477 pages). Browser: credit visible on hero and inline figures in RU and HE (375 px), and on her figures in the original modules (e.g. 6.20).
+
 ## 2026-12-09 — New draft modules: Visualization, SketchUp and AI, Exercises
 ### Added
 - Owner request: draft new content for sections without book chapters. All blocks are `origin="new"`, `status: draft`; RU is the source text, EN/HE are translations.

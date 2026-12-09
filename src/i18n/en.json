@@ -50,5 +50,6 @@
   "library.all": "All",
   "library.shown": "Shown: {n} of {total}",
   "library.none": "No prompts match.",
-  "glossary.intro": "Terms are in alphabetical order. Under each term you will find it in the other two languages."
+  "glossary.intro": "Terms are in alphabetical order. Under each term you will find it in the other two languages.",
+  "figure.by": "Work by {name}"
 }

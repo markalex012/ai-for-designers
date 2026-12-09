@@ -2,6 +2,12 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-09 — Short site copyright on the About page
+### Changed
+- Owner request: the book's copyright notice (L29–L32, about a book for personal use) is replaced on the About page by a short site version (New, EN/HE/RU): rights reserved; materials may be read and used for personal learning; course prompts may be copied and used in one's work; copying, publishing or commercial use needs the author's written permission; Elya Milner's works are published with her permission. Replacement recorded in a source comment.
+### Tested
+- `npm run build` (guard 623 files, Pagefind 477 pages).
+
 ## 2026-12-09 — S20 About the author
 ### Added
 - `src/content/intros/{ru,en,he}/about.mdx` from the front matter: author (L4), dedication (L5), prelude (L7–L8), ChatGPT review (L9–L20, labelled as written by ChatGPT), preface (L24–L28), copyright (L29–L32). RU verbatim; EN/HE translated (draft). Cover image fig-001 as the hero (`figures.json` entry added).

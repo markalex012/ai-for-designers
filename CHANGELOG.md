@@ -2,6 +2,14 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-09 — Appendix A3 (role prompt examples)
+### Added
+- Module A3 Role prompt examples (20 roles for other professions) in S03 after A9, in EN/HE/RU (draft; EN/HE translated from RU). Off-topic per CONTENT_MAP; transferred per owner decision B4.
+- New blocks: how the role formula applies to any profession (intro); AI in a doctor or psychologist role does not replace a specialist, no unnecessary health data in the chat (after the psychologist role).
+- Source notes: trailing colons in the role headings and the appendix title dropped; the two HR roles (L7723, L7735) kept as in the source.
+### Tested
+- `npm run build`: locale parity (124 modules × 3 locales), publication guard (572 files), Pagefind 435 pages. Coverage script: every source line of A3 present in RU. Browser: HE A3 at 375 px without horizontal overflow, 20 role headings and prompt cards, previous link to A9. Book mentioned only in the footer.
+
 ## 2026-12-09 — Part 9 complete (modules 9.1–9.5)
 ### Added
 - Part 9 intro (L6243–L6245, fig-087) appended to the S11 "Video and Digital Avatars" intro under a "Digital avatars" heading; L6244 «Эта часть книги» → «Эта часть раздела», recorded in a source comment.

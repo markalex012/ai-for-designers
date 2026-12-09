@@ -4928,5 +4928,68 @@
     }
    }
   ]
+ },
+ {
+  "id": "A3",
+  "slug": "role-prompt-examples",
+  "section": "prompt-engineering",
+  "start": 7708,
+  "end": 7748,
+  "title": {
+   "ru": "Примеры ролевых промптов",
+   "en": "Role prompt examples",
+   "he": "דוגמאות לפרומפטים של תפקיד"
+  },
+  "description": {
+   "ru": "Двадцать готовых ролевых промптов для разных профессий: от учителя и шеф-повара до финансового аналитика и бизнес-стратега.",
+   "en": "Twenty ready-made role prompts for different professions, from teacher and chef to financial analyst and business strategist.",
+   "he": "עשרים פרומפטים מוכנים של תפקיד למקצועות שונים: ממורה ושף ועד אנליסט פיננסי ואסטרטג עסקי."
+  },
+  "order": 102,
+  "headings": [
+   7709,
+   7711,
+   7713,
+   7715,
+   7717,
+   7719,
+   7721,
+   7723,
+   7725,
+   7727,
+   7729,
+   7731,
+   7733,
+   7735,
+   7737,
+   7739,
+   7741,
+   7743,
+   7745,
+   7747
+  ],
+  "note": {
+   "ru": "L7708: trailing colon in the appendix title dropped. L7723 and L7735 both describe an HR role (job interview and assessment interview); both kept as in the source.",
+   "en": "L7708: trailing colon in the appendix title dropped. L7723 and L7735 both describe an HR role (job interview and assessment interview); both kept as in the source.",
+   "he": "L7708: trailing colon in the appendix title dropped. L7723 and L7735 both describe an HR role (job interview and assessment interview); both kept as in the source."
+  },
+  "inserts": [
+   {
+    "after": 7708,
+    "text": {
+     "ru": "Эти примеры показывают, как роль меняет тон и глубину ответа, даже если задача не связана с дизайном. Ролевую формулу из модуля «Ролевые промпты» можно применить к любой профессии: сначала роль, потом задача и формат ответа.",
+     "en": "These examples show how a role changes the tone and depth of an answer, even when the task has nothing to do with design. The role formula from the \"Role prompts\" module works for any profession: first the role, then the task and the format of the answer.",
+     "he": "הדוגמאות האלה מראות איך תפקיד משנה את הטון והעומק של התשובה, גם כשהמשימה לא קשורה לעיצוב. נוסחת התפקיד מהמודול \"פרומפטים של תפקיד\" מתאימה לכל מקצוע: קודם התפקיד, אחר כך המשימה ופורמט התשובה."
+    }
+   },
+   {
+    "after": 7728,
+    "text": {
+     "ru": "AI в роли врача или психолога не заменяет специалиста: он может ошибаться и не знает вашей ситуации. Используйте такие ответы как общую информацию, при тревожных симптомах обращайтесь к врачу и не вводите в чат лишние данные о здоровье.",
+     "en": "AI in the role of a doctor or psychologist does not replace a specialist: it can be wrong and does not know your situation. Treat such answers as general information, see a doctor if symptoms worry you, and do not enter unnecessary health details into the chat.",
+     "he": "AI בתפקיד של רופא או פסיכולוג לא מחליף איש מקצוע: הוא עלול לטעות ואינו מכיר את המצב שלכם. התייחסו לתשובות כאלה כמידע כללי, פנו לרופא כשיש תסמינים מדאיגים, ואל תזינו לצ'אט פרטי בריאות מיותרים."
+    }
+   }
+  ]
  }
 ]

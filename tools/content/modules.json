@@ -4718,5 +4718,215 @@
     }
    }
   ]
+ },
+ {
+  "id": "9.1",
+  "slug": "creating-avatar",
+  "section": "video-avatars",
+  "start": 6247,
+  "end": 6296,
+  "title": {
+   "ru": "Создание цифрового аватара",
+   "en": "Creating a digital avatar",
+   "he": "יצירת אווטאר דיגיטלי"
+  },
+  "description": {
+   "ru": "Зачем нужен аватар, этапы создания от концепции до интеграции и пять примеров аватаров для брендов и курсов.",
+   "en": "Why you need an avatar, the stages from concept to integration, and five example avatars for brands and courses.",
+   "he": "למה צריך אווטאר, השלבים מהקונספט ועד השילוב, וחמש דוגמאות לאווטארים למותגים ולקורסים."
+  },
+  "hero": "fig-088",
+  "listItems": [
+   6263
+  ],
+  "headings": [
+   6249,
+   6256,
+   6274,
+   6290,
+   6294
+  ],
+  "fixes": {
+   "6280": [
+    "но approachable персонажа",
+    "но располагающего к себе персонажа"
+   ]
+  },
+  "note": {
+   "ru": "L6280: the stray English word «approachable» is replaced by «располагающего к себе» in RU.",
+   "en": "L6280: the stray English word «approachable» is replaced by «располагающего к себе» in RU.",
+   "he": "L6280: the stray English word «approachable» is replaced by «располагающего к себе» in RU."
+  },
+  "inserts": [
+   {
+    "after": 6266,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://techcrunch.com/2025/12/19/netflix-acquires-gaming-avatar-maker-ready-player-me/",
+    "text": {
+     "ru": "Ready Player Me закрыл свои сервисы, включая онлайн-конструктор аватаров, 31 января 2026 года, после того как Netflix объявил о покупке компании. Veadotube работает: это набор инструментов для «виртуальной кукольной анимации» (аватар двигается и говорит вместе с вами). Аватар в нужном стиле можно также нарисовать в генераторе изображений, о них рассказывает раздел «Генерация изображений». Прежде чем выбирать сервис, проверьте, что он работает.",
+     "en": "Ready Player Me shut down its services, including its online avatar creator, on 31 January 2026, after Netflix announced it was acquiring the company. Veadotube is available: it is a set of tools for \"virtual puppetry\" (the avatar moves and talks along with you). You can also draw an avatar in the style you need in an image generator; these are covered in the \"Image generation\" section. Before choosing a service, check that it is still running.",
+     "he": "Ready Player Me סגרה את השירותים שלה, כולל הכלי המקוון ליצירת אווטארים, ב-31 בינואר 2026, אחרי ש-Netflix הודיעה על רכישת החברה. Veadotube זמין: זה אוסף כלים ל\"בובנאות וירטואלית\" (האווטאר זז ומדבר יחד איתכם). אפשר גם לצייר אווטאר בסגנון הרצוי במחולל תמונות — עליהם מסופר במדור \"יצירת תמונות\". לפני שאתם בוחרים שירות, בדקו שהוא עדיין פועל."
+    }
+   }
+  ]
+ },
+ {
+  "id": "9.2",
+  "slug": "avatar-finetuning",
+  "section": "video-avatars",
+  "start": 6297,
+  "end": 6347,
+  "title": {
+   "ru": "Finetuning цифрового аватара",
+   "en": "Fine-tuning a digital avatar",
+   "he": "finetuning לאווטאר דיגיטלי"
+  },
+  "description": {
+   "ru": "Как доработать аватар под аудиторию и бренд: мимика, стиль, сценарии общения, тестирование и пять примеров.",
+   "en": "How to refine an avatar for your audience and brand: expressions, style, conversation scenarios, testing and five examples.",
+   "he": "איך לשפר אווטאר לפי הקהל והמותג: הבעות פנים, סגנון, תרחישי שיחה, בדיקה וחמש דוגמאות."
+  },
+  "hero": "fig-089",
+  "headings": [
+   6299,
+   6304,
+   6325,
+   6341,
+   6345
+  ],
+  "inserts": [
+   {
+    "after": 6298,
+    "text": {
+     "ru": "Здесь finetuning — это доработка внешнего вида, поведения и манеры общения аватара в выбранном сервисе. Это не то же самое, что fine-tuning в машинном обучении, где модель дообучают на ваших данных.",
+     "en": "Here, fine-tuning means refining the avatar's appearance, behaviour and manner of communication in the service you use. It is not the same as fine-tuning in machine learning, where a model is further trained on your data.",
+     "he": "כאן finetuning פירושו שיפור המראה, ההתנהגות וסגנון התקשורת של האווטאר בשירות שבחרתם. זה לא אותו דבר כמו fine-tuning בלמידת מכונה, שבו ממשיכים לאמן מודל על הנתונים שלכם."
+    }
+   }
+  ]
+ },
+ {
+  "id": "9.3",
+  "slug": "avatar-voice",
+  "section": "video-avatars",
+  "start": 6348,
+  "end": 6398,
+  "title": {
+   "ru": "Создание голоса для цифрового аватара",
+   "en": "Creating a voice for a digital avatar",
+   "he": "יצירת קול לאווטאר דיגיטלי"
+  },
+  "description": {
+   "ru": "Характер голоса, выбор сервиса, тембр и интонации, эмоции, тестирование и пять примеров голосов для аватаров.",
+   "en": "The character of the voice, choosing a service, timbre and intonation, emotions, testing and five example avatar voices.",
+   "he": "אופי הקול, בחירת שירות, גוון ואינטונציה, רגשות, בדיקה וחמש דוגמאות לקולות של אווטארים."
+  },
+  "hero": "fig-090",
+  "listItems": [
+   6361
+  ],
+  "headings": [
+   6350,
+   6355,
+   6377,
+   6393
+  ],
+  "inserts": [
+   {
+    "after": 6364,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://multilingual.com/replica-studios-shutdown-2025/",
+    "text": {
+     "ru": "Replica Studios прекратил работу 30 июня 2025 года. Работает ли Play.ht, на дату проверки подтвердить не удалось; Resemble AI работает. Перед выбором сервиса проверьте, что он доступен, и сохраняйте свои аудиофайлы у себя: при закрытии сервиса созданные в нем голоса могут пропасть.",
+     "en": "Replica Studios ceased operating on 30 June 2025. We could not confirm on the check date that Play.ht is still available; Resemble AI is running. Before choosing a service, check that it is available, and keep copies of your audio files: when a service closes, the voices created in it may be lost.",
+     "he": "Replica Studios הפסיקה לפעול ב-30 ביוני 2025. לא הצלחנו לאשר בתאריך הבדיקה ש-Play.ht עדיין זמין; Resemble AI פועל. לפני שאתם בוחרים שירות, בדקו שהוא זמין, ושמרו עותקים של קובצי השמע שלכם: כששירות נסגר, הקולות שנוצרו בו עלולים ללכת לאיבוד."
+    }
+   },
+   {
+    "after": 6368,
+    "text": {
+     "ru": "Клонировать голос реального человека — свой, сотрудника или диктора — можно только с его согласия, лучше письменного. Для проектов клиента зафиксируйте это согласие в договоре.",
+     "en": "Clone a real person's voice (your own, an employee's or a voice actor's) only with their consent, preferably in writing. For client projects, record that consent in the contract.",
+     "he": "אפשר לשכפל קול של אדם אמיתי — שלכם, של עובד או של קריין — רק בהסכמתו, ועדיף בכתב. בפרויקטים של לקוחות, תעדו את ההסכמה הזאת בחוזה."
+    }
+   }
+  ]
+ },
+ {
+  "id": "9.4",
+  "slug": "avatar-content",
+  "section": "video-avatars",
+  "start": 6399,
+  "end": 6447,
+  "title": {
+   "ru": "Создание контента на основе цифрового аватара",
+   "en": "Creating content with a digital avatar",
+   "he": "יצירת תוכן עם אווטאר דיגיטלי"
+  },
+  "description": {
+   "ru": "Видео, соцсети, курсы, реклама и чат-боты с аватаром, с пятью примерами контента.",
+   "en": "Video, social media, courses, advertising and chatbots with an avatar, with five content examples.",
+   "he": "וידאו, רשתות חברתיות, קורסים, פרסום וצ'אט־בוטים עם אווטאר, עם חמש דוגמאות לתוכן."
+  },
+  "headings": [
+   6401,
+   6406,
+   6427,
+   6443
+  ],
+  "inserts": [
+   {
+    "after": 6405,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+    "text": {
+     "ru": "Сообщайте аудитории, что с ней говорит AI-аватар, а не живой человек. Регламент ЕС об AI (статья 50) требует информировать людей, что они взаимодействуют с AI-системой, если это не очевидно, и раскрывать, что дипфейк — реалистичное изображение, видео или аудио — создан или изменен искусственно. Реалистичный аватар на основе реального человека делайте только с его согласия.",
+     "en": "Tell your audience that they are talking to an AI avatar, not a real person. The EU AI Act (Article 50) requires that people are informed they are interacting with an AI system unless this is obvious, and that a deep fake (a realistic image, video or audio) is disclosed as artificially generated or manipulated. Make a realistic avatar based on a real person only with that person's consent.",
+     "he": "ספרו לקהל שמדבר איתו אווטאר AI ולא אדם אמיתי. חוק ה-AI האירופי (סעיף 50) מחייב ליידע אנשים שהם מתקשרים עם מערכת AI, אם הדבר אינו ברור מאליו, ולגלות שדיפפייק — תמונה, וידאו או שמע מציאותיים — נוצר או שונה באופן מלאכותי. צרו אווטאר מציאותי שמבוסס על אדם אמיתי רק בהסכמתו."
+    }
+   }
+  ]
+ },
+ {
+  "id": "9.5",
+  "slug": "avatar-animation",
+  "section": "video-avatars",
+  "start": 6448,
+  "end": 6497,
+  "title": {
+   "ru": "Создание анимации на основе цифрового аватара",
+   "en": "Animating a digital avatar",
+   "he": "אנימציה של אווטאר דיגיטלי"
+  },
+  "description": {
+   "ru": "Сценарий движений, инструменты, мимика, синхронизация речи, эффекты и пять примеров анимации аватара.",
+   "en": "Movement script, tools, facial expressions, lip sync, effects and five examples of avatar animation.",
+   "he": "תסריט תנועות, כלים, הבעות פנים, סנכרון דיבור, אפקטים וחמש דוגמאות לאנימציה של אווטאר."
+  },
+  "listItems": [
+   6461
+  ],
+  "headings": [
+   6450,
+   6455,
+   6477,
+   6493
+  ],
+  "inserts": [
+   {
+    "after": 6464,
+    "kind": "update",
+    "checked": "2026-12-09",
+    "source": "https://www.adobe.com/products/character-animator.html",
+    "text": {
+     "ru": "На 9 декабря 2026 года Adobe Character Animator и Vyond работают. Подтвердить, что Plotagon по-прежнему доступен, на дату проверки не удалось — проверьте перед выбором.",
+     "en": "As of 9 December 2026, Adobe Character Animator and Vyond are running. We could not confirm on the check date that Plotagon is still available, so check before choosing it.",
+     "he": "נכון ל-9 בדצמבר 2026, Adobe Character Animator ו-Vyond פועלים. לא הצלחנו לאשר בתאריך הבדיקה ש-Plotagon עדיין זמין — בדקו לפני שאתם בוחרים בו."
+    }
+   }
+  ]
  }
 ]

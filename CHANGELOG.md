@@ -2,6 +2,16 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-09 — Part 9 complete (modules 9.1–9.5)
+### Added
+- Part 9 intro (L6243–L6245, fig-087) appended to the S11 "Video and Digital Avatars" intro under a "Digital avatars" heading; L6244 «Эта часть книги» → «Эта часть раздела», recorded in a source comment.
+- Modules 9.1 Creating a digital avatar, 9.2 Fine-tuning a digital avatar, 9.3 Creating a voice, 9.4 Creating content, 9.5 Animating a digital avatar, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-087–fig-090.
+- Update notes (checked 2026-12-09): Ready Player Me shut down its services on 2026-01-31 after Netflix announced the acquisition (TechCrunch) (9.1). Replica Studios ceased operating on 2025-06-30 (MultiLingual); Play.ht could not be confirmed as available; Resemble AI is live (9.3). EU AI Act Article 50: inform people they interact with an AI system; disclose deep fakes (AI Act Service Desk) (9.4). Adobe Character Animator and Vyond are live; Plotagon could not be confirmed (9.5).
+- New blocks: "fine-tuning" here is refining the avatar, not ML fine-tuning (9.2); clone a real person's voice only with written consent (9.3).
+- Source fix: L6280 stray English «approachable» → «располагающего к себе» in RU, recorded in a source comment (9.1).
+### Tested
+- `npm run build`: locale parity (123 modules × 3 locales), publication guard (569 files), Pagefind 432 pages. Coverage script: every source line of 9.1–9.5 present in RU. Browser: S11 intro shows both parts with fig-084 and fig-087 and lists 8.1…9.5 in order; HE 9.4 at 375 px without horizontal overflow, update note with source link. Book mentioned only in the footer.
+
 ## 2026-12-09 — Part 8 complete (modules 8.5–8.7)
 ### Added
 - Modules 8.5 Editing video with AI, 8.6 Creating Reels with AI, 8.7 Tools for creating neural video, in EN/HE/RU (draft; EN/HE translated from RU). Alt text for fig-086.

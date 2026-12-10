@@ -1,0 +1,88 @@
+---
+id: "P2"
+section: gpt-agents
+title: "A ChatGPT project for a design studio"
+description: "How to set up a project for a site or a client: instructions, files, Google Drive and Slack links, saving good answers and working together."
+origin: new
+status: draft
+order: -4
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+{/* Origin: New. Draft written for the site on 2026-12-10; RU is the source text, EN/HE are translations. */}
+
+<Block origin="new">
+
+<UpdateNote checked="2026-12-10" source="https://help.openai.com/en/articles/10169521-projects-in-chatgpt">
+
+The steps and features follow OpenAI's "Projects in ChatGPT" help article. File limits and feature availability depend on your plan and workspace settings.
+
+</UpdateNote>
+
+A project is the simplest way to give ChatGPT lasting context. For a designer it is convenient to have a separate project for each site or each major client.
+
+</Block>
+
+## Step 1. Create a project
+
+<Block origin="new">
+
+On the web, hover over **Projects** in the sidebar and select **+** (New project). In the mobile app, tap **+**. Give the project a clear name, for example "Sadovaya St. apartment — Irina", and pick an icon and colour if you like.
+
+</Block>
+
+## Step 2. Write instructions
+
+<Block origin="new">
+
+Open the project, the **•••** menu in the upper-right corner → **Project settings** → the **Instructions** field. The instructions work only in this project.
+
+<Prompt label="Project instructions">You are an interior designer's assistant. Project: a 68 m² apartment, a family with a child, style: warm minimalism, limited budget for finishes and furniture. Rely on the project files: brief, measured plan, photos. Answer briefly, in lists. If data is missing, ask a clarifying question; do not invent dimensions or prices. Address the client politely, without professional jargon.</Prompt>
+
+</Block>
+
+## Step 3. Add materials
+
+<Block origin="new">
+
+Upload the brief, measured plan, photos of the space, references and estimate to the project: PDFs, spreadsheets, documents, images or plain pasted text. You can also add links to Google Drive files and folders and Slack channels: in the project's sources area, select **Add sources**.
+
+</Block>
+
+## Step 4. Work in project chats
+
+<Block origin="new">
+
+Every new chat inside the project already knows the instructions and materials. The usual tools are available in a project: Canvas for texts, image generation, voice and web search.
+
+<Prompt label="Example request in a project">Based on the brief and the plan, suggest three zoning options for the living room and kitchen. For each, list pros, cons and what to check with the client.</Prompt>
+
+</Block>
+
+## Step 5. Save good answers
+
+<Block origin="new">
+
+If ChatGPT wrote a good concept, a list of decisions or a text for the client, open that response's menu and choose **Add to project sources**. The answer becomes project material, and later chats will build on it.
+
+You can move an old chat into the project: drag it from the sidebar or choose **Move to project**. Chats created with a custom GPT cannot be moved into a project; start a new chat in the project instead.
+
+</Block>
+
+## Step 6. Work together
+
+<Block origin="new">
+
+You can share a project with colleagues or contractors (the **Share** button). There are two kinds of access:
+
+- **Chat**: see and continue chats, use the files and instructions;
+- **Edit**: also change instructions, add and remove files, and invite people.
+
+Remember: in a shared project ChatGPT draws on all its content, including other members' chats. Do not put anything there that not every invitee should see.
+
+</Block>

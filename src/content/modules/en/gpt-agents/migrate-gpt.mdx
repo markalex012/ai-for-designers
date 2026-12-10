@@ -1,0 +1,71 @@
+---
+id: "P4"
+section: gpt-agents
+title: "Moving your GPT to a plugin"
+description: "What moves from a custom GPT to a plugin, what you have to set up again and how to check the result."
+origin: new
+status: draft
+order: -2
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+{/* Origin: New. Draft written for the site on 2026-12-10; RU is the source text, EN/HE are translations. */}
+
+<Block origin="new">
+
+<UpdateNote checked="2026-12-10" source="https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq">
+
+The migration steps follow OpenAI's help article on the retirement of custom GPTs. Whether migration is available depends on your account or workspace.
+
+</UpdateNote>
+
+If you have already built a GPT (a consultant, a role-play designer, an agent with quizzes), do not start from scratch. Its instructions and files can be moved to a plugin.
+
+</Block>
+
+## How to move it
+
+<Block origin="new">
+
+In **My GPTs**, choose your GPT and the **Migrate to plugin** option. During migration:
+
+- the GPT's **instructions** become a skill in the plugin;
+- **connected apps** become the plugin's apps;
+- **knowledge files** become reference files.
+
+</Block>
+
+## What does not move
+
+<Block origin="new">
+
+- **Custom actions**: you will have to set them up again, for example as an app, if your plan or workspace allows it.
+- **Public sharing settings**: you will need to share the plugin again.
+
+</Block>
+
+## Checking after migration
+
+<Block origin="new">
+
+1. Take three to five typical conversations that worked well in the GPT.
+2. Repeat them with the plugin via @.
+3. Compare the answers: tone, order of questions, use of the files.
+4. Adjust the skill's instructions with **Edit**.
+
+Do this before the retirement date: after it the GPT's page becomes inaccessible. Conversations you already had with the GPT stay in your history, so you can open them and copy good answers.
+
+</Block>
+
+## If the GPT was for ongoing work
+
+<Block origin="new">
+
+If the GPT was really a "folder" for one client or topic, it is easier to move it into a project: paste the GPT's instructions into **Project settings** and upload its knowledge files to the project (module P2).
+
+</Block>

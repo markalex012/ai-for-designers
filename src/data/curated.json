@@ -19,8 +19,8 @@
       },
       {
         "title": { "en": "Step 3. An assistant for clients", "he": "שלב 3. עוזר ללקוחות", "ru": "Шаг 3. Ассистент для клиентов" },
-        "text": { "en": "A GPT agent that answers client questions and helps choose a style.", "he": "סוכן GPT שעונה על שאלות של לקוחות ועוזר לבחור סגנון.", "ru": "GPT-агент, который отвечает на вопросы клиентов и помогает выбрать стиль." },
-        "modules": ["6.3", "A4", "A5", "6.1"]
+        "text": { "en": "A ChatGPT plugin and a client project: the assistant interviews the client and helps choose a style.", "he": "תוסף ופרויקט ללקוח ב-ChatGPT: העוזר מראיין את הלקוח ועוזר לבחור סגנון.", "ru": "Плагин и проект клиента в ChatGPT: ассистент опрашивает клиента и помогает выбрать стиль." },
+        "modules": ["P5", "P2", "6.3", "A4", "A5"]
       },
       {
         "title": { "en": "Step 4. Marketing a studio", "he": "שלב 4. שיווק הסטודיו", "ru": "Шаг 4. Маркетинг студии" },

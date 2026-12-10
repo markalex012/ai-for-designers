@@ -1,0 +1,91 @@
+---
+id: "P3"
+section: gpt-agents
+title: "A plugin: packaging a repeatable process"
+description: "What a ChatGPT plugin is made of, how to create it with Plugin Creator, test it, fix it and run it for the studio's recurring tasks."
+origin: new
+status: draft
+order: -3
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+{/* Origin: New. Draft written for the site on 2026-12-10; RU is the source text, EN/HE are translations. */}
+
+<Block origin="new">
+
+<UpdateNote checked="2026-12-10" source="https://help.openai.com/en/articles/20001256-plugins-in-chatgpt">
+
+The steps follow OpenAI's "Plugins in ChatGPT" help article. What plugins can do depends on your plan, workspace, region and where you work: on the web, in the desktop app or on mobile.
+
+</UpdateNote>
+
+If you notice that you explain the same thing to ChatGPT every time (how to interview a client, how to format a concept description, what tone to use in posts), it is worth packaging that process into a plugin.
+
+</Block>
+
+## What a plugin is built from
+
+<Block origin="new">
+
+- **A skill**: instructions and a way of working. For many design tasks one skill without any connections is enough.
+- **Reference files** for the skill: templates, examples, a price list, the studio's glossary.
+- **Apps**: when the plugin needs to read or change data in external services. Each app connects with its own permissions, and the plugin gets no wider access than that connection has.
+
+</Block>
+
+## Step 1. Open Plugin Creator
+
+<Block origin="new">
+
+Install **Plugin Creator** from the plugin directory (the **Plugins** item in the sidebar). Then start a chat with **@plugin-creator** and describe what you want to build. Another way: **Plugins** → **Add (+)**.
+
+<Prompt label="Task for Plugin Creator">Create a plugin called "Interior concept description". Skill: from the client's brief and the designer's list of decisions, write a 1–2 page concept description: idea, palette, materials, lighting, furniture, what the client gets. Warm, clear tone, no jargon. If the brief has no budget or deadline, do not invent them; mark them "to clarify". Use the attached template so the structure is always the same.</Prompt>
+
+Attach your template or an example of a good description to the chat, so the plugin writes in your format.
+
+</Block>
+
+## Step 2. Test the plugin
+
+<Block origin="new">
+
+Call the plugin with **@** and a real (or anonymised) brief. Check:
+
+- does it follow the template's structure;
+- does it invent facts that are not in the brief;
+- does the tone suit your client.
+
+Run three to five different briefs, the same way you would test an agent (module 6.10).
+
+</Block>
+
+## Step 3. Fix it
+
+<Block origin="new">
+
+In **Plugins**, open your plugin → **•••** → **Edit**. You can change the name and description, add or remove skills, edit instructions and files, then select **Save and publish**. If you prefer to describe changes in words, use **•••** → **Edit with ChatGPT** or a new chat with @plugin-creator.
+
+</Block>
+
+## Step 4. Use it
+
+<Block origin="new">
+
+- Call the plugin with **@**, the **+** button or the **Plugins** menu in the composer, in any chat or project.
+- ChatGPT can use installed plugins on its own when they fit the request.
+- Recurring work can be given to ChatGPT on a schedule, for example a weekly summary. Some plugins can react to events, such as a document changing.
+
+</Block>
+
+## Sharing with the team
+
+<Block origin="new">
+
+In Business and Enterprise workspaces you can share a plugin with colleagues: **•••** → **Share plugin**. New workspace plugins start private, and the administrator sets the permissions for sharing and publishing.
+
+</Block>

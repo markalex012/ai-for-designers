@@ -190,6 +190,34 @@
     }
   },
   {
+    "id": "chatgpt-plugin",
+    "sourceLines": "New (2026-12-10)",
+    "term": {
+      "en": "ChatGPT plugin",
+      "he": "תוסף ChatGPT (plugin)",
+      "ru": "Плагин ChatGPT"
+    },
+    "definition": {
+      "en": "A package of skills (instructions and a way of working), reference files and, if needed, connected apps for a repeatable task. Called with @ in any chat; replaces custom GPTs.",
+      "he": "חבילה של מיומנויות (הנחיות ודרך עבודה), קובצי עזר ובמידת הצורך אפליקציות מחוברות למשימה שחוזרת על עצמה. מפעילים עם @ בכל צ'אט; מחליף את ה-GPTs המותאמים אישית.",
+      "ru": "Набор навыков (инструкций и порядка работы), справочных файлов и при необходимости подключённых приложений для повторяемой задачи. Вызывается через @ в любом чате; заменяет пользовательские GPTs."
+    }
+  },
+  {
+    "id": "chatgpt-project",
+    "sourceLines": "New (2026-12-10)",
+    "term": {
+      "en": "ChatGPT project",
+      "he": "פרויקט ב-ChatGPT",
+      "ru": "Проект ChatGPT"
+    },
+    "definition": {
+      "en": "A workspace in ChatGPT that keeps the chats, files and instructions for one piece of work together, for example one client or one site. Can be shared with chat or edit access.",
+      "he": "מרחב ב-ChatGPT ששומר יחד צ'אטים, קבצים והנחיות של עבודה אחת, למשל לקוח אחד או נכס אחד. אפשר לשתף אותו עם גישת צ'אט או עריכה.",
+      "ru": "Рабочее пространство в ChatGPT, где вместе хранятся чаты, файлы и инструкции по одной работе, например по одному клиенту или объекту. Им можно поделиться с правом чата или редактирования."
+    }
+  },
+  {
     "id": "text-to-image",
     "sourceLines": "L6553",
     "term": { "en": "Text to image", "he": "טקסט לתמונה", "ru": "Text to Image" },

@@ -1,0 +1,74 @@
+---
+id: "P5"
+section: gpt-agents
+title: "Practice: an \"Interior brief\" plugin and a client project"
+description: "A step-by-step practice: build a plugin for the first client interview and run the site in a ChatGPT project."
+origin: new
+status: draft
+order: -1
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Origin: New. Draft written for the site on 2026-12-10; RU is the source text, EN/HE are translations. */}
+
+<Block origin="new">
+
+In this practice we combine both tools: the plugin interviews the client about the brief, and the project keeps everything about the site.
+
+</Block>
+
+## Step 1. Define the task
+
+<Block origin="new">
+
+As in the chapter on the basic agent (6.1), start with the goal: the plugin runs a first interview with the client before the meeting and produces a summary for the designer.
+
+</Block>
+
+## Step 2. Create the plugin
+
+<Block origin="new">
+
+<Prompt label="Task for Plugin Creator">Create a plugin called "Interior brief". The skill runs a design studio's first interview with a client: type of space, area, who lives there, lifestyle, style and references, what to keep from the old interior, budget, deadline. Ask one question at a time, briefly and in a friendly way. Do not promise prices or deadlines on behalf of the studio. At the end, give a summary: a table of answers, what remains unclear, and three questions for the meeting with the designer.</Prompt>
+
+</Block>
+
+## Step 3. Test it on different clients
+
+<Block origin="new">
+
+Hold five test conversations as different clients: one in a hurry, one who hesitates, one with a small budget, one with very detailed wishes, one with an off-topic question. Note where the plugin answered badly and fix the instructions with **Edit**.
+
+</Block>
+
+## Step 4. Set up the site project
+
+<Block origin="new">
+
+Create a project named after the client (module P2). Put the brief summary from step 3, the measured plan and photos in it. In the project instructions, write down the style, the budget and the rules for communicating with this client.
+
+</Block>
+
+## Step 5. Work on the site
+
+<Block origin="new">
+
+In project chats, ask for layout options, material selections and texts for the client. Save good answers with **Add to project sources**.
+
+<Prompt label="Request in the project">Based on the brief summary, prepare a plan for a 40-minute first meeting with the client: what to show, what to ask, which decisions to agree on.</Prompt>
+
+</Block>
+
+## Done when
+
+<Block origin="new">
+
+- The plugin asks one question at a time and gives a summary at the end.
+- It does not invent prices, deadlines or dimensions.
+- The project holds the brief, the plan and the instructions, and a new project chat answers with these materials in mind.
+
+</Block>

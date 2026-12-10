@@ -1,0 +1,71 @@
+---
+id: "P1"
+section: gpt-agents
+title: "What changed: from GPTs to plugins and projects"
+description: "Why custom GPTs are going away, how ChatGPT plugins and projects replace them, and which to choose for your task."
+origin: new
+status: draft
+order: -5
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+{/* Origin: New. Draft written for the site on 2026-12-10; RU is the source text, EN/HE are translations. */}
+
+<Block origin="new">
+
+<UpdateNote checked="2026-12-10" source="https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq">
+
+Custom GPTs in ChatGPT are retired on 11 December 2026, or on 28 February 2027 for some enterprise workspaces with an approved deferral. After that date GPTs and their pages become inaccessible; past conversations with them stay in your history.
+
+</UpdateNote>
+
+For a long time a "GPT agent" in ChatGPT meant one thing: a custom GPT, a version of ChatGPT set up once with instructions and files for a specific task. OpenAI is closing this format and offers two tools instead: **plugins** and **projects**.
+
+The good news: everything this section teaches (the agent's goal, instructions, knowledge base, dialogue scenarios, testing) is still valid. Only the place where you build it changes.
+
+</Block>
+
+## A plugin is a repeatable process
+
+<Block origin="new">
+
+A plugin brings together the instructions and tools for a particular task. It can contain:
+
+- **Skills**: instructions and a way of working, for example how your studio runs a first client interview or the format of a weekly report.
+- **Connected apps**: links to external services such as Google Drive, Slack and others.
+- **Extensions**: interactive views, forms and file handling inside the chat (not every plugin has them).
+
+You can call a plugin in any chat with @ or pick it from a menu, and ChatGPT uses installed plugins on its own when they fit the request.
+
+</Block>
+
+## A project is a working folder
+
+<Block origin="new">
+
+A project keeps the chats, files and instructions for one piece of work together. ChatGPT takes everything you put there into account in every chat of the project. Project instructions apply only inside it and override your general settings.
+
+</Block>
+
+## Which to choose
+
+<Block origin="new">
+
+- **One client, one site, one long piece of work** → a project. Put the brief, plans, photos and correspondence there and keep all the chats about the site in one place.
+- **A process you repeat for different clients** (brief interview, concept description, a social post in your brand voice) → a plugin with a skill.
+- **Often you need both:** a project for the site, and inside it you call a plugin with your processes.
+
+</Block>
+
+## How to read the rest of the section
+
+<Block origin="new">
+
+The next modules show how to work with projects and plugins and how to move your GPT. After them come the chapters on designing, setting up, training and testing agents, including on other platforms: Coze, Telegram, agent chains. Where a chapter says "create a GPT", read "build a project or a plugin": the principles are the same.
+
+</Block>

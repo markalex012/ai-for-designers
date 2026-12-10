@@ -2,6 +2,17 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-10 — Section S14 becomes "Plugins and Projects"
+
+- Owner decision 2026-12-10: keep the book chapters, put new modules first; non-ChatGPT chapters (Coze, Telegram, chains, virtual twin, scenarios) stay in the section.
+- S14 renamed (EN "Plugins and Projects", HE "תוספים ופרויקטים", RU "Плагины и проекты"); slug `gpt-agents` kept so URLs do not change.
+- New modules P1–P5 in EN/HE/RU (origin New, draft), based on OpenAI help "Plugins in ChatGPT", "Projects in ChatGPT" and the custom GPT retirement FAQ (read 2026-12-10):
+  P1 what changed, P2 a project for a design studio, P3 building a plugin, P4 moving a GPT to a plugin, P5 practice (brief plugin + client project).
+- Section page: optional `groups` in sections.json split the module list into "ChatGPT plugins and projects" (New) and "Agents: principles, scenarios and other platforms" (book).
+- Intro: New lead block before L3608. Pointer UpdateNotes (checked 2026-12-10) in 6.1, 6.4, 6.13, 6.14, 6.18, A4.
+- Glossary: new terms ChatGPT plugin, ChatGPT project. Site description, interior-design pathway step 3 and exercise E5 point to the new modules.
+- Build: parity OK (143 modules × 3, 29 glossary terms), guard 638 files, Pagefind 492 pages.
+
 ## 2026-12-09 — Actuality audit of site content
 
 - Audited all modules and intros for time-sensitive claims; most were already covered by dated notes (2026-12-07..09).

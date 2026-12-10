@@ -29,6 +29,13 @@ const Intro = intro ? (await render(intro)).Content : null;
 // Sections built from other content instead of their own modules.
 const Aggregate = ({ updates: Updates, glossary: Glossary, 'prompt-library': PromptLibrary } as Record<string, any>)[section.slug];
 const hasCurated = section.slug in curated;
+// Optional module groups (sections.json "groups"): "new" = modules written for the site, "other" = the rest.
+type Group = { origin: string; title: Record<Locale, string> };
+const groups = ((section as { groups?: Group[] }).groups ?? []).map((g) => ({
+  title: g.title[locale],
+  items: modules.filter((m) => (g.origin === 'new') === (m.data.origin === 'new')),
+})).filter((g) => g.items.length > 0);
+const lists = groups.length > 0 ? groups : [{ title: t(locale, 'section.modules'), items: modules }];
 ---
 
 <Base locale={locale} title={section.title[locale]} description={section.blurb[locale]}>
@@ -49,19 +56,23 @@ const hasCurated = section.slug in curated;
     <div class="module">
       {Intro && <Intro />}
       {Aggregate && <Aggregate locale={locale} />}
-      {modules.length > 0 && <h2>{t(locale, 'section.modules')}</h2>}
       {modules.length > 0 ? (
-        <ul class="module-list">
-          {modules.map((m) => (
-            <li>
-              <a href={href(locale, m.id.split('/').slice(1).join('/'))}>
-                <span class="num">{m.data.id}</span>
-                <span class="ttl">{m.data.title}</span>
-                <Icon name="ArrowRight" size={18} />
-              </a>
-            </li>
-          ))}
-        </ul>
+        lists.map((g) => (
+          <>
+            <h2>{g.title}</h2>
+            <ul class="module-list">
+              {g.items.map((m) => (
+                <li>
+                  <a href={href(locale, m.id.split('/').slice(1).join('/'))}>
+                    <span class="num">{m.data.id}</span>
+                    <span class="ttl">{m.data.title}</span>
+                    <Icon name="ArrowRight" size={18} />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </>
+        ))
       ) : (
         !Aggregate && !hasCurated && !Intro && <p class="lead">{t(locale, 'section.soon')}</p>
       )}

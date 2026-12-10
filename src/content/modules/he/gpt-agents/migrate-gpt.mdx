@@ -1,0 +1,71 @@
+---
+id: "P4"
+section: gpt-agents
+title: "העברת ה-GPT שלכם לתוסף"
+description: "מה עובר מ-GPT מותאם אישית לתוסף, מה צריך להגדיר מחדש ואיך לבדוק את התוצאה."
+origin: new
+status: draft
+order: -2
+translation:
+  from: ru
+figures: []
+---
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+import UpdateNote from '../../../../components/UpdateNote.astro';
+
+{/* Origin: New. Draft written for the site on 2026-12-10; RU is the source text, EN/HE are translations. */}
+
+<Block origin="new">
+
+<UpdateNote checked="2026-12-10" source="https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq">
+
+סדר ההעברה מתואר לפי מאמר העזרה של OpenAI על הוצאת ה-GPTs משימוש. האפשרות להעביר תלויה בחשבון או בסביבת העבודה שלכם.
+
+</UpdateNote>
+
+אם כבר בניתם GPT — יועץ, מעצב במשחק תפקידים, סוכן עם מבחנים — אל תתחילו מאפס. אפשר להעביר את ההנחיות והקבצים שלו לתוסף.
+
+</Block>
+
+## איך מעבירים
+
+<Block origin="new">
+
+ב-**My GPTs** בחרו את ה-GPT שלכם ואת האפשרות **Migrate to plugin**. בהעברה:
+
+- **ההנחיות** של ה-GPT הופכות למיומנות בתוסף;
+- **האפליקציות המחוברות** הופכות לאפליקציות של התוסף;
+- **קובצי הידע** הופכים לקובצי עזר.
+
+</Block>
+
+## מה לא עובר
+
+<Block origin="new">
+
+- **פעולות מותאמות אישית (custom actions)** — תצטרכו להגדיר אותן מחדש, למשל כאפליקציה, אם התוכנית או סביבת העבודה מאפשרות זאת.
+- **הגדרות השיתוף הציבורי** — תצטרכו לשתף את התוסף מחדש.
+
+</Block>
+
+## בדיקה אחרי ההעברה
+
+<Block origin="new">
+
+1. קחו שלוש עד חמש שיחות טיפוסיות שעבדו טוב ב-GPT.
+2. חזרו עליהן עם התוסף דרך @.
+3. השוו את התשובות: טון, סדר השאלות, הסתמכות על הקבצים.
+4. תקנו את הנחיות המיומנות דרך **Edit**.
+
+עשו זאת לפני תאריך ההוצאה משימוש: אחריו דף ה-GPT יהיה לא זמין. שיחות שכבר היו עם ה-GPT נשארות בהיסטוריה — אפשר לפתוח אותן ולהעתיק תשובות טובות.
+
+</Block>
+
+## אם ה-GPT שימש לעבודה שוטפת
+
+<Block origin="new">
+
+אם ה-GPT היה בעצם "תיקייה" ללקוח או לנושא אחד, נוח יותר להעביר אותו לפרויקט: הדביקו את ההנחיות שלו ב-**Project settings** והעלו את קובצי הידע לפרויקט (מודול P2).
+
+</Block>

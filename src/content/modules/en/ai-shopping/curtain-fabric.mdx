@@ -1,0 +1,64 @@
+---
+id: "22.11"
+section: ai-shopping
+title: "Curtains: fabric lengths and hidden extras"
+description: "Fabric price alone excludes widths, repeats, sewing and track installation."
+origin: new
+status: draft
+order: 11
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original educational practice added 2026-12-11; hypothetical examples, not supplier offers. */}
+
+<Block origin="new">
+
+## Scenario
+
+Fabric price alone excludes widths, repeats, sewing and track installation.
+
+## Inputs to prepare
+
+Training case: one continuous curtain across3.2 m, fullness2, usable fabric width1.4 m, cutting length3 m including allowances, no pattern repeat.
+
+<Prompt label="Ready-to-copy prompt">
+
+Calculate full fabric widths and linear metres for this single curtain. Build an RFQ for fabric, lining, tape, sewing, track, brackets and fitting. Do not reuse the result unchanged for a symmetrical pair or patterned fabric.
+
+</Prompt>
+
+## Your task
+
+Change the requirement to two symmetrical curtains and explain why the workroom may need six widths instead of five.
+
+## Check the result
+
+Single curtain:3.2 × 2=6.4 m; round6.4 /1.4 upward to five widths; five ×3=15 linear metres. Symmetry or repeats require a new layout.
+
+### Calculation check
+
+<div dir="ltr">
+
+```text
+Required width = 3.2 × 2 = 6.4 m
+Widths = ceil(6.4 / 1.4) = 5
+Fabric length = 5 × 3 = 15 linear m
+Symmetrical pair: reassess widths/layout before ordering
+```
+
+</div>
+
+<Prompt label="Stretch task">
+
+What must be known about pattern direction and shrinkage before the fabric order is final?
+
+</Prompt>
+
+---
+
+Training scenario: quoted prices and quantities are illustrative inputs. Confirm actual specifications, availability and terms with their original source.
+
+</Block>

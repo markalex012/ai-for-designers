@@ -1,0 +1,51 @@
+---
+id: "22.19"
+section: ai-shopping
+title: "A backwards procurement schedule"
+description: "Some products precede concealed work; others should arrive only after messy finishes are complete."
+origin: new
+status: draft
+order: 19
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original educational practice added 2026-12-11; hypothetical examples, not supplier offers. */}
+
+<Block origin="new">
+
+## Scenario
+
+Some products precede concealed work; others should arrive only after messy finishes are complete.
+
+## Inputs to prepare
+
+Provide the construction programme, actual supplier lead times, confirmed dimensions, storage options and client decision dates.
+
+<Prompt label="Ready-to-copy prompt">
+
+Work backwards from installation through inspection, delivery, production, measurement and approval, with explicit dependencies and contingency. Do not invent lead times. Distinguish ordering early from delivering early. Flag missing confirmations.
+
+</Prompt>
+
+## Your task
+
+Extend a custom item’s lead time by two weeks. Identify affected tasks and three rescheduling options that require confirmation.
+
+## Check the result
+
+Dates trace back to sources and dependencies; fitting is not booked before confirmed delivery and inspection.
+
+<Prompt label="Stretch task">
+
+Which decisions must the client approve this week to protect the next stages?
+
+</Prompt>
+
+---
+
+Training scenario: quoted prices and quantities are illustrative inputs. Confirm actual specifications, availability and terms with their original source.
+
+</Block>

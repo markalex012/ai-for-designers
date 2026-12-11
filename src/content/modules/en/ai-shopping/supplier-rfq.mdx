@@ -1,0 +1,51 @@
+---
+id: "22.18"
+section: ai-shopping
+title: "One supplier RFQ instead of ten conversations"
+description: "Request twenty items from four suppliers without losing comparability."
+origin: new
+status: draft
+order: 18
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original educational practice added 2026-12-11; hypothetical examples, not supplier offers. */}
+
+<Block origin="new">
+
+## Scenario
+
+Request twenty items from four suppliers without losing comparability.
+
+## Inputs to prepare
+
+Use an item-coded schedule with quantities, requirements, response deadline and delivery area.
+
+<Prompt label="Ready-to-copy prompt">
+
+Draft a concise RFQ and common reply table. Preserve item code, exact product or clearly marked alternative, unit, quantity, stock, price, delivery, validity and exclusions. Do not send messages, invent contacts or silently change models to fill empty rows.
+
+</Prompt>
+
+## Your task
+
+Normalise two differently formatted replies against the original item codes and highlight missing items.
+
+## Check the result
+
+Consistent structure with visible omissions and substitutions. An unanswered price is not a free item.
+
+<Prompt label="Stretch task">
+
+Draft one courteous follow-up containing only the supplier’s unanswered lines.
+
+</Prompt>
+
+---
+
+Training scenario: quoted prices and quantities are illustrative inputs. Confirm actual specifications, availability and terms with their original source.
+
+</Block>

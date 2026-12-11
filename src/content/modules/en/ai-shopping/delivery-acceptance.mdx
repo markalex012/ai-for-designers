@@ -1,0 +1,51 @@
+---
+id: "22.24"
+section: ai-shopping
+title: "Receive, inspect and report an order"
+description: "Count boxes, but also check codes, completeness, batch and visible damage."
+origin: new
+status: draft
+order: 24
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original educational practice added 2026-12-11; hypothetical examples, not supplier offers. */}
+
+<Block origin="new">
+
+## Scenario
+
+Count boxes, but also check codes, completeness, batch and visible damage.
+
+## Inputs to prepare
+
+Provide the order, redacted delivery note and actual label/packaging/defect photos. Confirm complaint procedures and deadlines with the seller.
+
+<Prompt label="Ready-to-copy prompt">
+
+Create an item-by-item receiving checklist: quantity, code, colour, size, completeness, batch and visible condition. Compare actual documents and photos without inventing missing details. Draft a neutral supplier message stating ordered versus received, evidence and requested resolution; do not invent dates, defects or legal deadlines.
+
+</Prompt>
+
+## Your task
+
+Simulate a missing accessory and a wrong model, then prepare separate clear messages.
+
+## Check the result
+
+Evidence-backed inspection log; originals retained, uncertain observations marked and unnecessary personal data withheld.
+
+<Prompt label="Stretch task">
+
+Update the schedule to received, clarify, replacement pending and hold from installation.
+
+</Prompt>
+
+---
+
+Training scenario: quoted prices and quantities are illustrative inputs. Confirm actual specifications, availability and terms with their original source.
+
+</Block>

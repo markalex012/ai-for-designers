@@ -1,0 +1,63 @@
+---
+id: "22.3"
+section: ai-shopping
+title: "Flooring: unit price versus installed cost"
+description: "The cheaper advertised material can produce the more expensive completed floor."
+origin: new
+status: draft
+order: 3
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original educational practice added 2026-12-11; hypothetical examples, not supplier offers. */}
+
+<Block origin="new">
+
+## Scenario
+
+The cheaper advertised material can produce the more expensive completed floor.
+
+## Inputs to prepare
+
+Training quotes for 80 m²: A material120, installation35 per m², delivery600; B material115, installation40 per m², delivery800. Same currency; taxes assumed included.
+
+<Prompt label="Ready-to-copy prompt">
+
+Compare material, installation and delivery separately, then totals. Ask about subfloor preparation, underlay, skirting, thresholds and waste removal. Do not silently price unspecified work at zero. Explain why the lower material price does not establish the cheaper installed option.
+
+</Prompt>
+
+## Your task
+
+Add subfloor preparation at10 per m² to A only. Recalculate and explain the changed comparison.
+
+## Check the result
+
+A initially13000; B13200. With the added preparation A becomes13800. Equalise scope before choosing.
+
+### Calculation check
+
+<div dir="ltr">
+
+```text
+A = 80 × (120 + 35) + 600 = 13000
+B = 80 × (115 + 40) + 800 = 13200
+A with extra preparation = 13000 + 80 × 10 = 13800
+```
+
+</div>
+
+<Prompt label="Stretch task">
+
+Write both contractors the same itemised scope so their revised quotes can be compared fairly.
+
+</Prompt>
+
+---
+
+Training scenario: quoted prices and quantities are illustrative inputs. Confirm actual specifications, availability and terms with their original source.
+
+</Block>

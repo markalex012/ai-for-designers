@@ -1,0 +1,51 @@
+---
+id: "22.1"
+section: ai-shopping
+title: "Moodboard to a real shopping list"
+description: "A client has a living-room visual but no product codes. Turn the look into verifiable purchases, not imaginary matching products."
+origin: new
+status: draft
+order: 1
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original educational practice added 2026-12-11; hypothetical examples, not supplier offers. */}
+
+<Block origin="new">
+
+## Scenario
+
+A client has a living-room visual but no product codes. Turn the look into verifiable purchases, not imaginary matching products.
+
+## Inputs to prepare
+
+Supply the image, measured plan, location, budget, deadlines and 3–5 shop links.
+
+<Prompt label="Ready-to-copy prompt">
+
+Break this moodboard into 8–12 purchasable items: furniture, lighting, textiles, finishes and accessories. Record visual features, required dimensions, search phrases and acceptable substitutions. Separate products actually found in my links from image-based guesses. Return item, requirement, source, code, price and questions. Do not invent products or URLs.
+
+</Prompt>
+
+## Your task
+
+Find three price tiers for one item and explain which design features each retains or loses.
+
+## Check the result
+
+An 8–12-row schedule; each found product has a real source and code. Perspective in an image is not a measured dimension.
+
+<Prompt label="Stretch task">
+
+Reduce the budget by 20% while protecting the three defining visual features. What would you substitute?
+
+</Prompt>
+
+---
+
+Training scenario: quoted prices and quantities are illustrative inputs. Confirm actual specifications, availability and terms with their original source.
+
+</Block>

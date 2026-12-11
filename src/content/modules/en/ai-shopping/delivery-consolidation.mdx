@@ -1,0 +1,65 @@
+---
+id: "22.20"
+section: ai-shopping
+title: "Delivery consolidation and storage"
+description: "Fewer truck journeys may add storage, repeat handling and damage risk."
+origin: new
+status: draft
+order: 20
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original educational practice added 2026-12-11; hypothetical examples, not supplier offers. */}
+
+<Block origin="new">
+
+## Scenario
+
+Fewer truck journeys may add storage, repeat handling and damage risk.
+
+## Inputs to prepare
+
+Training data: three deliveries at250 each; consolidation450 plus storage40 per day for five days. Lifting and insurance assumed equal, subject to real confirmation.
+
+<Prompt label="Ready-to-copy prompt">
+
+Compare totals, arrival dates, receiving responsibility and the storage break-even point. Do not assume zero damage or extra-service costs. Do not combine incompatible storage requirements without mover confirmation.
+
+</Prompt>
+
+## Your task
+
+Find the maximum whole storage days for which consolidation is strictly cheaper.
+
+## Check the result
+
+Separate750; consolidated five-day650. Seven days730, eight days770: strictly cheaper through seven days.
+
+### Calculation check
+
+<div dir="ltr">
+
+```text
+Separate = 3 × 250 = 750
+Consolidated = 450 + 5 × 40 = 650
+7 days = 450 + 7 × 40 = 730
+8 days = 450 + 8 × 40 = 770
+Strictly cheaper: at most 7 whole storage days
+```
+
+</div>
+
+<Prompt label="Stretch task">
+
+Ask about unloading, lift access, parking, packaging and who signs for receipt.
+
+</Prompt>
+
+---
+
+Training scenario: quoted prices and quantities are illustrative inputs. Confirm actual specifications, availability and terms with their original source.
+
+</Block>

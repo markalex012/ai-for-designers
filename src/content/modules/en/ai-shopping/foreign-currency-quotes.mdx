@@ -1,0 +1,65 @@
+---
+id: "22.17"
+section: ai-shopping
+title: "Quotations in different currencies"
+description: "Nominal numbers cannot be compared across currencies and delivery terms."
+origin: new
+status: draft
+order: 17
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original educational practice added 2026-12-11; hypothetical examples, not supplier offers. */}
+
+<Block origin="new">
+
+## Scenario
+
+Nominal numbers cannot be compared across currencies and delivery terms.
+
+## Inputs to prepare
+
+Training quote A:1000 EUR plus100 EUR delivery at a given fictional rate4 comparison units perEUR. B:4500 comparison units delivered. Fees and required charges are unknown.
+
+<Prompt label="Ready-to-copy prompt">
+
+Convert using only the supplied training rate. Separate fees, charges and delivery terms requiring current authoritative confirmation; do not invent rates. Show the effect of a5% rate increase and decrease without calling the provisional sum final.
+
+</Prompt>
+
+## Your task
+
+Find the exchange-rate break-even point while explicitly excluding unknown additional expenses.
+
+## Check the result
+
+A=4400, B=4500; equality4500 /1100≈4.0909. At4.2, A=4620. These are fictional inputs, not live currency or tax advice.
+
+### Calculation check
+
+<div dir="ltr">
+
+```text
+A = (1000 + 100) × 4 = 4400
+B = 4500
+Break-even rate = 4500 / 1100 ≈ 4.0909
+At +5%: 1100 × 4.2 = 4620
+At -5%: 1100 × 3.8 = 4180
+```
+
+</div>
+
+<Prompt label="Stretch task">
+
+Ask the supplier for every included and excluded expense to the final destination.
+
+</Prompt>
+
+---
+
+Training scenario: quoted prices and quantities are illustrative inputs. Confirm actual specifications, availability and terms with their original source.
+
+</Block>

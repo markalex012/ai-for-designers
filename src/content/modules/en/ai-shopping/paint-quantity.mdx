@@ -1,0 +1,65 @@
+---
+id: "22.4"
+section: ai-shopping
+title: "Paint: walls, coats and can sizes"
+description: "The floor area is not the area of walls to paint."
+origin: new
+status: draft
+order: 4
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original educational practice added 2026-12-11; hypothetical examples, not supplier offers. */}
+
+<Block origin="new">
+
+## Scenario
+
+The floor area is not the area of walls to paint.
+
+## Inputs to prepare
+
+Training room4 × 5 m, height2.7 m; openings4 m²; two coats; assumed10 m²/litre per coat; allowance10%; 5-litre cans. Exclude the ceiling.
+
+<Prompt label="Ready-to-copy prompt">
+
+Calculate net wall area, litres for two coats, allowance and whole cans. Show units. Identify real data needed from the product sheet: coverage, substrate preparation and recoating conditions.
+
+</Prompt>
+
+## Your task
+
+Repeat at8 m²/litre and explain how the substrate could change the actual order.
+
+## Check the result
+
+Original case:44.6 m² walls,8.92 litres before allowance,9.812 after allowance, two cans=10 litres. At8 m²/litre:12.265 litres, three cans.
+
+### Calculation check
+
+<div dir="ltr">
+
+```text
+Wall area = 2 × (4 + 5) × 2.7 - 4 = 44.6 m²
+Litres = 44.6 × 2 / 10 = 8.92 L
+With allowance = 8.92 × 1.10 = 9.812 L
+Cans = ceil(9.812 / 5) = 2
+At 8 m²/L: 44.6 × 2 / 8 × 1.10 = 12.265 L → 3 cans
+```
+
+</div>
+
+<Prompt label="Stretch task">
+
+Prepare supplier questions about tinting, a single batch and matching a later top-up.
+
+</Prompt>
+
+---
+
+Training scenario: quoted prices and quantities are illustrative inputs. Confirm actual specifications, availability and terms with their original source.
+
+</Block>

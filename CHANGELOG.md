@@ -368,3 +368,16 @@ All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 - Owner requested and approved publication: replace the home-page About card with AI sourcing/shopping; keep the author page and link it from the shared footer.
 - Added S22 ai-shopping introductions in EN/HE/RU: materials, equivalent products, full-cost comparison, shops, service quotations and purchasing prompts. S20/about URL and source content preserved.
 - Locale/publication guards and full static build passed; generated HTML verified for all three locales. Production deployment authorized in chat; publication verification recorded separately.
+
+
+## 2026-12-11 — White footer author link
+
+- Owner requested white instead of the inherited clay/red link colour. Footer links now use #fff in normal and visited states.
+- Locale/publication guards and static build PASS. Publication requested via existing manual Pages workflow; no dependencies changed.
+
+
+## 2026-12-11 — S22 procurement workshop expansion
+
+- Owner requested at least12distinct examples/tasks; added24original practical lessons in EN/HE/RU (72MDXfiles),48copyableprompts perlocale, inputbriefs, independenttasks, checkcriteria and6workedcalculation examples.
+- Covers product sourcing, quantities, whole packs, totalcost, customwork, lighting/bathroomcompatibility, samples, plants/irrigation, lifecycle/useditems, multicurrencyquotes, RFQs, schedules/logistics, supplierselection, estimateaudit, negotiation and receiving.
+- All prices/rates are hypothetical labelled inputs; no invented liveoffers/suppliers/specifications. No AI API or purchasing automation added. Existingintro preserved; added four learningroutes. Footerwhite and authorroute retained.

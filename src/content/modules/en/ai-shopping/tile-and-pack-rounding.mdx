@@ -1,0 +1,65 @@
+---
+id: "22.2"
+section: ai-shopping
+title: "Tiles and whole-pack rounding"
+description: "A square-metre price is not the payable quantity when tiles come in whole boxes."
+origin: new
+status: draft
+order: 2
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original educational practice added 2026-12-11; hypothetical examples, not supplier offers. */}
+
+<Block origin="new">
+
+## Scenario
+
+A square-metre price is not the payable quantity when tiles come in whole boxes.
+
+## Inputs to prepare
+
+Training floor: 4.2 × 3.6 m; each box covers 1.44 m²; assumed allowance 10%. A real order needs layout and supplier packaging data.
+
+<Prompt label="Ready-to-copy prompt">
+
+Calculate floor area, add the specified 10%, then round the box count upward. Show purchased coverage and surplus. List missing layout information. Treat the allowance as an exercise assumption, not a universal installation rule.
+
+</Prompt>
+
+## Your task
+
+Repeat with 5% and 15% allowances; compare actual boxes, not percentages alone.
+
+## Check the result
+
+Check: 15.12 m²; with allowance 16.632 m²; 12 boxes give 17.28 m², or 2.16 m² above net floor area.
+
+### Calculation check
+
+<div dir="ltr">
+
+```text
+Area = 4.2 × 3.6 = 15.12 m²
+Allowance = 15.12 × 1.10 = 16.632 m²
+Boxes = ceil(16.632 / 1.44) = 12
+Purchased = 12 × 1.44 = 17.28 m²
+Surplus = 17.28 - 15.12 = 2.16 m²
+```
+
+</div>
+
+<Prompt label="Stretch task">
+
+The shop will not accept opened boxes. How should batch inspection and purchasing be scheduled before installation?
+
+</Prompt>
+
+---
+
+Training scenario: quoted prices and quantities are illustrative inputs. Confirm actual specifications, availability and terms with their original source.
+
+</Block>

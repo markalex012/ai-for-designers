@@ -1,0 +1,51 @@
+---
+id: "22.13"
+section: ai-shopping
+title: "Nursery shopping for the actual site"
+description: "A beautiful plant catalogue is not a site-specific planting schedule."
+origin: new
+status: draft
+order: 13
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original educational practice added 2026-12-11; hypothetical examples, not supplier offers. */}
+
+<Block origin="new">
+
+## Scenario
+
+A beautiful plant catalogue is not a site-specific planting schedule.
+
+## Inputs to prepare
+
+Provide location, sun, wind, soil, irrigation and site dimensions, plus the specialist’s plant list. Nursery offers must identify container size.
+
+<Prompt label="Ready-to-copy prompt">
+
+Compare exact botanical names, cultivars, sizes, condition, quantity and delivery. Do not silently substitute a similar name or invent climate suitability, toxicity or watering needs. Flag uncertain suitability for specialist review. Separate purchasing from ongoing maintenance.
+
+</Prompt>
+
+## Your task
+
+Compare smaller plants and waiting time with larger specimens, heavier delivery and planting costs.
+
+## Check the result
+
+Same cultivars and sizes compared; actual site conditions are recorded rather than guessed.
+
+<Prompt label="Stretch task">
+
+The nursery proposes replacing half the list. What must the project designer approve before acceptance?
+
+</Prompt>
+
+---
+
+Training scenario: quoted prices and quantities are illustrative inputs. Confirm actual specifications, availability and terms with their original source.
+
+</Block>

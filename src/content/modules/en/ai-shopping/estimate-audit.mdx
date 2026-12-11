@@ -1,0 +1,51 @@
+---
+id: "22.22"
+section: ai-shopping
+title: "Audit an estimate for omissions and double counting"
+description: "Equal grand totals can conceal missing disposal in one quote and duplicated delivery in another."
+origin: new
+status: draft
+order: 22
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original educational practice added 2026-12-11; hypothetical examples, not supplier offers. */}
+
+<Block origin="new">
+
+## Scenario
+
+Equal grand totals can conceal missing disposal in one quote and duplicated delivery in another.
+
+## Inputs to prepare
+
+Use anonymised estimates, agreed scope, units, quantities and contractor explanations.
+
+<Prompt label="Ready-to-copy prompt">
+
+Normalise labour, materials, quantities, units, delivery, disposal and exclusions. Recalculate arithmetic and identify duplicates or omissions with row references. Separate confirmed errors from questions. Do not imply dishonesty or invent missing prices.
+
+</Prompt>
+
+## Your task
+
+Plant three intentional errors in a training copy, ask AI to find them, then verify manually.
+
+## Check the result
+
+A discrepancy register with row numbers and questions; blank entries are not assumed free.
+
+<Prompt label="Stretch task">
+
+Draft a calm request for a corrected estimate listing only verified discrepancies.
+
+</Prompt>
+
+---
+
+Training scenario: quoted prices and quantities are illustrative inputs. Confirm actual specifications, availability and terms with their original source.
+
+</Block>

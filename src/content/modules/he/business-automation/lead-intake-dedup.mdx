@@ -1,0 +1,67 @@
+---
+id: "BA1"
+section: business-automation
+title: "קליטת פניות בלי כפילויות"
+description: "שורות תרגול:L1/contactC1/מטבח;L2/contactC1/מטבח;L3/contactC2/גינה. אין אנשי קשר אמיתיים."
+origin: new
+status: draft
+order: -12
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original practice authored2026-12-11; fictional briefs, not completed clientwork or implemented automation. */}
+
+<Block origin="new">
+
+## מקרה ונתוני קלט
+
+שורות תרגול:L1/contactC1/מטבח;L2/contactC1/מטבח;L3/contactC2/גינה. אין אנשי קשר אמיתיים.
+
+<Prompt label="בקשה להעתקה">
+
+הגדירו שדות חובה, כפילות מאומתת, אחראי והמשך. אל תאחדו לפי שם בלבד. בתרגיל אותו contactKey ובקשה הם כלל כפילות; אל תשלחו דבר.
+
+</Prompt>
+
+## משימה עצמאית
+
+בנו לפני ואחרי ודוגמה של שמות זהים לאנשים שונים.
+
+## מה מגישים
+
+שתי פניות ייחודיות. 
+
+<div dir="ltr">
+
+```text
+L1 | contactKey:C1 | request:Kitchen
+L2 | contactKey:C1 | request:Kitchen | DUPLICATE_OF:L1
+L3 | contactKey:C2 | request:Garden
+Expected:2unique requests; preserve3source rows
+```
+
+</div>
+
+### בדיקת תוצאה
+
+| קריטריון | ניקוד 0–2 |
+|---|---|
+| כפילות מוסברת | — |
+| מקור נשמר | — |
+| שדות לא מומצאים | — |
+| אין שליחה | — |
+
+0 חסר;1 חלקי;2 הודגם. הערכה עצמית עד 8 אינה אישור מקצועי.
+
+<Prompt label="אתגר נוסף">
+
+מה אם אותו איש קשר מגיש פרויקט חדש?
+
+</Prompt>
+
+ללא כלי הגישו תסריט, טבלאות ותוכנית בדיקה ולא תוצאות בדויות. השתמשו בחומרים שלכם או מורשים ללא פרטים אישיים.
+
+</Block>

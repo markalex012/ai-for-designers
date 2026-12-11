@@ -1,0 +1,49 @@
+---
+id: "PC3"
+section: gpt-agents
+title: "Plugin case: concept packet"
+description: "Draft a sourced presentation structure and questions while preserving designer decisions."
+origin: new
+status: draft
+order: 3
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+<Block origin="new">
+
+Prepare authorised copies. Follow [plugin creation](../build-plugin/) and check account availability. This is a training plugin project, not an already installed tool.
+
+## Inputs
+
+Brief, selected decisions, material board and a 7-slide template.
+
+<Prompt label="Plugin Creator brief">
+
+Design a plugin with one skill. Purpose: Draft a sourced presentation structure and questions while preserving designer decisions. Do not present generated concepts as built work or add unapproved materials.
+
+</Prompt>
+
+## Build steps
+
+1. Define goal, inputs, output and constraints.
+2. Prepare a skill/template; start without external connections.
+3. Create/refine following P3 if available, otherwise submit the specification.
+4. Test normal input, missing data, contradiction, a bypass request and repetition.
+5. Keep instruction versions, tests and fixes. Connections/sharing require a separate decision.
+
+## Checks
+
+Check: clear inputs/outputs; constraints enforced; expected outcome for each test; unknowns not invented.
+
+<Prompt label="Stretch task">
+
+Add a test that could disprove reliability and define a safe failure.
+
+</Prompt>
+
+[OpenAI — Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt). Checked 2026-12-11; availability and permissions vary.
+
+</Block>

@@ -1,0 +1,65 @@
+---
+id: "BA10"
+section: business-automation
+title: "A small funnel dashboard"
+description: "Training period:6 leads,2 quotes,1 confirmed order; definitions fixed beforehand."
+origin: new
+status: draft
+order: -3
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original practice authored2026-12-11; fictional briefs, not completed clientwork or implemented automation. */}
+
+<Block origin="new">
+
+## Worked brief and inputs
+
+Training period:6 leads,2 quotes,1 confirmed order; definitions fixed beforehand.
+
+<Prompt label="Ready-to-copy prompt">
+
+Calculate lead-to-quote, quote-to-order and lead-to-order. Keep numerators, denominators and period. Do not infer AI’s causal effect from a small dataset.
+
+</Prompt>
+
+## Independent task
+
+Add 2 leads with no quotes and recalculate.
+
+## What to submit
+
+Checks:33.33%,50%,16.67%; after:25%,50%,12.5%. 
+
+<div dir="ltr">
+
+```text
+2/6 ×100 = 33.33% | 1/2 ×100 = 50% | 1/6 ×100 = 16.67%
+After2newleads:2/8 ×100 = 25% | 1/2 ×100 = 50% | 1/8 ×100 = 12.5%
+```
+
+</div>
+
+### Check the result
+
+| Criterion | Score 0–2 |
+|---|---|
+| fixed definitions | — |
+| arithmetic | — |
+| period | — |
+| no invented causality | — |
+
+0=absent;1=partial;2=demonstrated. Self-assessment up to 8 is not professional certification.
+
+<Prompt label="Stretch task">
+
+Represent a zero denominator without a false 0%.
+
+</Prompt>
+
+Without the tool, submit a script, tables and verification plan rather than invented completed outputs. Use your own or authorised anonymised materials.
+
+</Block>

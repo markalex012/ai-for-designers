@@ -1,0 +1,56 @@
+---
+id: "BA3"
+section: business-automation
+title: "Normalise differently formatted quotations"
+description: "One quote has unit prices, another only totals, another omits currency."
+origin: new
+status: draft
+order: -10
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original practice authored2026-12-11; fictional briefs, not completed clientwork or implemented automation. */}
+
+<Block origin="new">
+
+## Worked brief and inputs
+
+One quote has unit prices, another only totals, another omits currency.
+
+<Prompt label="Ready-to-copy prompt">
+
+Map code, description, unit, quantity, price, total, currency, source and warning. Never guess missing data or equate incompatible units.
+
+</Prompt>
+
+## Independent task
+
+Normalise 3 training rows while preserving originals alongside.
+
+## What to submit
+
+Table/warnings. 
+
+### Check the result
+
+| Criterion | Score 0–2 |
+|---|---|
+| traceable values | — |
+| units | — |
+| no invented currency | — |
+| calculations separate from source | — |
+
+0=absent;1=partial;2=demonstrated. Self-assessment up to 8 is not professional certification.
+
+<Prompt label="Stretch task">
+
+When should processing stop instead of producing a polished report?
+
+</Prompt>
+
+Without the tool, submit a script, tables and verification plan rather than invented completed outputs. Use your own or authorised anonymised materials.
+
+</Block>

@@ -2,6 +2,15 @@
 
 All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 
+## 2026-12-11 — Practice workshops, visual tools catalogue and plugin cases
+
+- Added 12 new worked practice cases each to Video & Avatars, Teaching and Business Automation in RU/EN/HE (108 pages). Section totals are 24, 18 and 20. Each case includes inputs, two prompts, an independent task, deliverables and a four-criterion self-check.
+- Added five step-by-step plugin case studies in three languages (15 pages) and replaced the curated agent case group with PC1-PC5. Historical agent lessons remain available.
+- Added a responsive 17-record tools catalogue with search, category/status filters, course anchors and official links. Two historical entries are explicitly labelled; the home badge counts tools rather than overview articles.
+- Preserved 78 original module hashes and all original Book blocks in nine updated intros. Existing shopping, exercises and SketchUp expansions remain intact.
+- Validation: full build and existing locale/publication guards PASS; all 123 new pages and 51 catalogue anchor destinations verified; eight filter assertions and numeric fixtures PASS. Real-browser search, combined filters, empty state and reset PASS; Hebrew RTL at 390px has no horizontal overflow.
+- Examples are educational fixtures, not completed client work or deployed integrations. No new dependencies or external API connections.
+
 ## 2026-12-10 — Section S14 becomes "Plugins and Projects"
 
 - Owner decision 2026-12-10: keep the book chapters, put new modules first; non-ChatGPT chapters (Coze, Telegram, chains, virtual twin, scenarios) stay in the section.

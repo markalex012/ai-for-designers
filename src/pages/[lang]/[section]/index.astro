@@ -8,6 +8,7 @@ import Updates from '../../../components/sections/Updates.astro';
 import Glossary from '../../../components/sections/Glossary.astro';
 import PromptLibrary from '../../../components/sections/PromptLibrary.astro';
 import Curated from '../../../components/sections/Curated.astro';
+import ToolsCatalogue from '../../../components/sections/ToolsCatalogue.astro';
 import curated from '../../../data/curated.json';
 import sections from '../../../data/sections.json';
 import { LOCALES, href, t, type Locale } from '../../../i18n/locales';
@@ -53,6 +54,7 @@ const lists = groups.length > 0 ? groups : [{ title: t(locale, 'section.modules'
     </div>
   </div>
   <div class:list={['container', `tone-${section.tone}`]}>
+    {section.slug === 'tools' && <ToolsCatalogue locale={locale} />}
     <div class="module">
       {Intro && <Intro />}
       {Aggregate && <Aggregate locale={locale} />}

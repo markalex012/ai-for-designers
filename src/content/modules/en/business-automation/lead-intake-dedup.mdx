@@ -1,0 +1,67 @@
+---
+id: "BA1"
+section: business-automation
+title: "Lead intake without duplicates"
+description: "Training rows:L1/contactC1/kitchen; L2/contactC1/kitchen; L3/contactC2/garden. No real contacts."
+origin: new
+status: draft
+order: -12
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original practice authored2026-12-11; fictional briefs, not completed clientwork or implemented automation. */}
+
+<Block origin="new">
+
+## Worked brief and inputs
+
+Training rows:L1/contactC1/kitchen; L2/contactC1/kitchen; L3/contactC2/garden. No real contacts.
+
+<Prompt label="Ready-to-copy prompt">
+
+Define required fields, confirmed duplicates, owner and next step. Never merge people by name alone. Here identical contactKey+request is the confirmed duplicate rule; send nothing.
+
+</Prompt>
+
+## Independent task
+
+Create before/after rows and a same-name-but-different-person counterexample.
+
+## What to submit
+
+2 unique training leads. 
+
+<div dir="ltr">
+
+```text
+L1 | contactKey:C1 | request:Kitchen
+L2 | contactKey:C1 | request:Kitchen | DUPLICATE_OF:L1
+L3 | contactKey:C2 | request:Garden
+Expected:2unique requests; preserve3source rows
+```
+
+</div>
+
+### Check the result
+
+| Criterion | Score 0–2 |
+|---|---|
+| explained duplicate | — |
+| source retained | — |
+| no invented fields | — |
+| no sending | — |
+
+0=absent;1=partial;2=demonstrated. Self-assessment up to 8 is not professional certification.
+
+<Prompt label="Stretch task">
+
+What if the same contact submits a genuinely new project?
+
+</Prompt>
+
+Without the tool, submit a script, tables and verification plan rather than invented completed outputs. Use your own or authorised anonymised materials.
+
+</Block>

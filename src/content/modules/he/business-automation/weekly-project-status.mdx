@@ -1,0 +1,67 @@
+---
+id: "BA4"
+section: business-automation
+title: "סטטוס שבועי לפי כללים"
+description: "יום לימודיD0:A מועדD−1/פתוחה;B מועדD+2/פתוחה;C מועדD−3/הושלמה;D מועד לא ידוע."
+origin: new
+status: draft
+order: -9
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+{/* Original practice authored2026-12-11; fictional briefs, not completed clientwork or implemented automation. */}
+
+<Block origin="new">
+
+## מקרה ונתוני קלט
+
+יום לימודיD0:A מועדD−1/פתוחה;B מועדD+2/פתוחה;C מועדD−3/הושלמה;D מועד לא ידוע.
+
+<Prompt label="בקשה להעתקה">
+
+הגדירו איחור לפתוחה בעבר, בקרוב לפתוחה ביומיים הקרובים, הושלמה לסגורה וחסר מידע ללא מועד. השתמשו בתווית טקסט לצד צבע.
+
+</Prompt>
+
+## משימה עצמאית
+
+בדקו 4 שורות ואז השלימו אתA וחישבו מחדש.
+
+## מה מגישים
+
+צפוי:Aבאיחור,Bבקרוב,Cהושלמה,Dחסר מידע. 
+
+<div dir="ltr">
+
+```text
+A | due:D-1 | open | OVERDUE
+B | due:D+2 | open | SOON
+C | due:D-3 | done | DONE
+D | due:unknown | open | NEEDS_DATA
+```
+
+</div>
+
+### בדיקת תוצאה
+
+| קריטריון | ניקוד 0–2 |
+|---|---|
+| קדימות השלמה | — |
+| גבול זמן | — |
+| חסר אינו ירוק | — |
+| מקור | — |
+
+0 חסר;1 חלקי;2 הודגם. הערכה עצמית עד 8 אינה אישור מקצועי.
+
+<Prompt label="אתגר נוסף">
+
+מנעו התראת איחור בגלל אזור זמן שגוי.
+
+</Prompt>
+
+ללא כלי הגישו תסריט, טבלאות ותוכנית בדיקה ולא תוצאות בדויות. השתמשו בחומרים שלכם או מורשים ללא פרטים אישיים.
+
+</Block>

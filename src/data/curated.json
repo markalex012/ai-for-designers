@@ -8,29 +8,102 @@
     },
     "groups": [
       {
-        "title": { "en": "Step 1. Write prompts that work", "he": "שלב 1. לכתוב פרומפטים שעובדים", "ru": "Шаг 1. Промпты, которые работают" },
-        "text": { "en": "The prompt formula, roles and constraints: room size, budget, style, deadlines.", "he": "נוסחת הפרומפט, תפקידים ומגבלות: גודל החדר, תקציב, סגנון, לוחות זמנים.", "ru": "Формула промпта, роли и ограничения: площадь, бюджет, стиль, сроки." },
-        "modules": ["2.1", "A9", "2.2", "2.9", "2.3"]
+        "title": {
+          "en": "Step 1. Write prompts that work",
+          "he": "שלב 1. לכתוב פרומפטים שעובדים",
+          "ru": "Шаг 1. Промпты, которые работают"
+        },
+        "text": {
+          "en": "The prompt formula, roles and constraints: room size, budget, style, deadlines.",
+          "he": "נוסחת הפרומפט, תפקידים ומגבלות: גודל החדר, תקציב, סגנון, לוחות זמנים.",
+          "ru": "Формула промпта, роли и ограничения: площадь, бюджет, стиль, сроки."
+        },
+        "modules": [
+          "2.1",
+          "A9",
+          "2.2",
+          "2.9",
+          "2.3"
+        ]
       },
       {
-        "title": { "en": "Step 2. Interior images", "he": "שלב 2. הדמיות פנים", "ru": "Шаг 2. Изображения интерьеров" },
-        "text": { "en": "Generate and refine interior images: style, light, composition, colour and camera.", "he": "ליצור ולשפר תמונות של חללי פנים: סגנון, אור, קומפוזיציה, צבע ומצלמה.", "ru": "Генерация и доработка изображений интерьера: стиль, свет, композиция, цвет и камера." },
-        "modules": ["1.3", "10.2", "10.3", "10.11", "10.12", "10.13", "10.14", "10.10"]
+        "title": {
+          "en": "Step 2. Interior images",
+          "he": "שלב 2. הדמיות פנים",
+          "ru": "Шаг 2. Изображения интерьеров"
+        },
+        "text": {
+          "en": "Generate and refine interior images: style, light, composition, colour and camera.",
+          "he": "ליצור ולשפר תמונות של חללי פנים: סגנון, אור, קומפוזיציה, צבע ומצלמה.",
+          "ru": "Генерация и доработка изображений интерьера: стиль, свет, композиция, цвет и камера."
+        },
+        "modules": [
+          "1.3",
+          "10.2",
+          "10.3",
+          "10.11",
+          "10.12",
+          "10.13",
+          "10.14",
+          "10.10"
+        ]
       },
       {
-        "title": { "en": "Step 3. An assistant for clients", "he": "שלב 3. עוזר ללקוחות", "ru": "Шаг 3. Ассистент для клиентов" },
-        "text": { "en": "A ChatGPT plugin and a client project: the assistant interviews the client and helps choose a style.", "he": "תוסף ופרויקט ללקוח ב-ChatGPT: העוזר מראיין את הלקוח ועוזר לבחור סגנון.", "ru": "Плагин и проект клиента в ChatGPT: ассистент опрашивает клиента и помогает выбрать стиль." },
-        "modules": ["P5", "P2", "6.3", "A4", "A5"]
+        "title": {
+          "en": "Step 3. An assistant for clients",
+          "he": "שלב 3. עוזר ללקוחות",
+          "ru": "Шаг 3. Ассистент для клиентов"
+        },
+        "text": {
+          "en": "A ChatGPT plugin and a client project: the assistant interviews the client and helps choose a style.",
+          "he": "תוסף ופרויקט ללקוח ב-ChatGPT: העוזר מראיין את הלקוח ועוזר לבחור סגנון.",
+          "ru": "Плагин и проект клиента в ChatGPT: ассистент опрашивает клиента и помогает выбрать стиль."
+        },
+        "modules": [
+          "P5",
+          "P2",
+          "6.3",
+          "A4",
+          "A5"
+        ]
       },
       {
-        "title": { "en": "Step 4. Marketing a studio", "he": "שלב 4. שיווק הסטודיו", "ru": "Шаг 4. Маркетинг студии" },
-        "text": { "en": "Strategy, audience, offer and website copy for an interior studio.", "he": "אסטרטגיה, קהל, הצעה ותוכן לאתר של סטודיו לעיצוב פנים.", "ru": "Стратегия, аудитория, предложение и тексты сайта для студии интерьера." },
-        "modules": ["3.1", "3.6", "3.3", "3.10", "7.18", "10.17"]
+        "title": {
+          "en": "Step 4. Marketing a studio",
+          "he": "שלב 4. שיווק הסטודיו",
+          "ru": "Шаг 4. Маркетинг студии"
+        },
+        "text": {
+          "en": "Strategy, audience, offer and website copy for an interior studio.",
+          "he": "אסטרטגיה, קהל, הצעה ותוכן לאתר של סטודיו לעיצוב פנים.",
+          "ru": "Стратегия, аудитория, предложение и тексты сайта для студии интерьера."
+        },
+        "modules": [
+          "3.1",
+          "3.6",
+          "3.3",
+          "3.10",
+          "7.18",
+          "10.17"
+        ]
       },
       {
-        "title": { "en": "Step 5. Presentation and video", "he": "שלב 5. מצגת ווידאו", "ru": "Шаг 5. Презентация и видео" },
-        "text": { "en": "Show a project: a presentation, an animated image, a short video.", "he": "להציג פרויקט: מצגת, תמונה מונפשת, סרטון קצר.", "ru": "Показать проект: презентация, оживлённое изображение, короткое видео." },
-        "modules": ["7.6", "8.2", "8.4", "8.6"]
+        "title": {
+          "en": "Step 5. Presentation and video",
+          "he": "שלב 5. מצגת ווידאו",
+          "ru": "Шаг 5. Презентация и видео"
+        },
+        "text": {
+          "en": "Show a project: a presentation, an animated image, a short video.",
+          "he": "להציג פרויקט: מצגת, תמונה מונפשת, סרטון קצר.",
+          "ru": "Показать проект: презентация, оживлённое изображение, короткое видео."
+        },
+        "modules": [
+          "7.6",
+          "8.2",
+          "8.4",
+          "8.6"
+        ]
       }
     ]
   },
@@ -42,29 +115,95 @@
     },
     "groups": [
       {
-        "title": { "en": "Step 1. From brief to plan", "he": "שלב 1. מהבריף לתוכנית", "ru": "Шаг 1. От брифа к плану" },
-        "text": { "en": "Break a garden project into steps and state the site's limits: soil, sun, budget.", "he": "לפרק פרויקט גינה לשלבים ולנסח את מגבלות המגרש: קרקע, שמש, תקציב.", "ru": "Разбить проект сада на шаги и сформулировать ограничения участка: почва, солнце, бюджет." },
-        "modules": ["2.1", "2.8", "2.9", "2.7", "2.3"]
+        "title": {
+          "en": "Step 1. From brief to plan",
+          "he": "שלב 1. מהבריף לתוכנית",
+          "ru": "Шаг 1. От брифа к плану"
+        },
+        "text": {
+          "en": "Break a garden project into steps and state the site's limits: soil, sun, budget.",
+          "he": "לפרק פרויקט גינה לשלבים ולנסח את מגבלות המגרש: קרקע, שמש, תקציב.",
+          "ru": "Разбить проект сада на шаги и сформулировать ограничения участка: почва, солнце, бюджет."
+        },
+        "modules": [
+          "2.1",
+          "2.8",
+          "2.9",
+          "2.7",
+          "2.3"
+        ]
       },
       {
-        "title": { "en": "Step 2. Photos and images of the site", "he": "שלב 2. תמונות והדמיות של המגרש", "ru": "Шаг 2. Фото и изображения участка" },
-        "text": { "en": "Upload photos of the site, get ideas from them and turn them into images.", "he": "להעלות תמונות של המגרש, לקבל מהן רעיונות ולהפוך אותן להדמיות.", "ru": "Загрузить фото участка, получить по ним идеи и превратить их в изображения." },
-        "modules": ["1.4", "1.3", "10.10", "10.2", "10.11", "10.13"]
+        "title": {
+          "en": "Step 2. Photos and images of the site",
+          "he": "שלב 2. תמונות והדמיות של המגרש",
+          "ru": "Шаг 2. Фото и изображения участка"
+        },
+        "text": {
+          "en": "Upload photos of the site, get ideas from them and turn them into images.",
+          "he": "להעלות תמונות של המגרש, לקבל מהן רעיונות ולהפוך אותן להדמיות.",
+          "ru": "Загрузить фото участка, получить по ним идеи и превратить их в изображения."
+        },
+        "modules": [
+          "1.4",
+          "1.3",
+          "10.10",
+          "10.2",
+          "10.11",
+          "10.13"
+        ]
       },
       {
-        "title": { "en": "Step 3. Understand the client", "he": "שלב 3. להבין את הלקוח", "ru": "Шаг 3. Понять клиента" },
-        "text": { "en": "Interviews, audience segments and the client's path to an order.", "he": "ראיונות, פלחי קהל והדרך של הלקוח עד להזמנה.", "ru": "Интервью, сегменты аудитории и путь клиента до заказа." },
-        "modules": ["3.2", "3.5", "3.7"]
+        "title": {
+          "en": "Step 3. Understand the client",
+          "he": "שלב 3. להבין את הלקוח",
+          "ru": "Шаг 3. Понять клиента"
+        },
+        "text": {
+          "en": "Interviews, audience segments and the client's path to an order.",
+          "he": "ראיונות, פלחי קהל והדרך של הלקוח עד להזמנה.",
+          "ru": "Интервью, сегменты аудитории и путь клиента до заказа."
+        },
+        "modules": [
+          "3.2",
+          "3.5",
+          "3.7"
+        ]
       },
       {
-        "title": { "en": "Step 4. Promotion", "he": "שלב 4. קידום", "ru": "Шаг 4. Продвижение" },
-        "text": { "en": "Ads, search queries and a content plan for a landscape studio.", "he": "פרסום, שאילתות חיפוש ותוכנית תוכן לסטודיו לאדריכלות נוף.", "ru": "Реклама, поисковые запросы и контент-план для ландшафтной студии." },
-        "modules": ["3.8", "3.10", "7.2", "7.17"]
+        "title": {
+          "en": "Step 4. Promotion",
+          "he": "שלב 4. קידום",
+          "ru": "Шаг 4. Продвижение"
+        },
+        "text": {
+          "en": "Ads, search queries and a content plan for a landscape studio.",
+          "he": "פרסום, שאילתות חיפוש ותוכנית תוכן לסטודיו לאדריכלות נוף.",
+          "ru": "Реклама, поисковые запросы и контент-план для ландшафтной студии."
+        },
+        "modules": [
+          "3.8",
+          "3.10",
+          "7.2",
+          "7.17"
+        ]
       },
       {
-        "title": { "en": "Step 5. Show the garden in motion", "he": "שלב 5. להראות את הגינה בתנועה", "ru": "Шаг 5. Показать сад в движении" },
-        "text": { "en": "Turn images of the site into short videos.", "he": "להפוך הדמיות של המגרש לסרטונים קצרים.", "ru": "Превратить изображения участка в короткие видео." },
-        "modules": ["8.2", "8.4", "8.6"]
+        "title": {
+          "en": "Step 5. Show the garden in motion",
+          "he": "שלב 5. להראות את הגינה בתנועה",
+          "ru": "Шаг 5. Показать сад в движении"
+        },
+        "text": {
+          "en": "Turn images of the site into short videos.",
+          "he": "להפוך הדמיות של המגרש לסרטונים קצרים.",
+          "ru": "Превратить изображения участка в короткие видео."
+        },
+        "modules": [
+          "8.2",
+          "8.4",
+          "8.6"
+        ]
       }
     ]
   },
@@ -76,19 +215,58 @@
     },
     "groups": [
       {
-        "title": { "en": "Agents built step by step", "he": "סוכנים שנבנים שלב אחר שלב", "ru": "Агенты, собранные по шагам" },
-        "text": { "en": "From the agent's goal to testing and launch.", "he": "ממטרת הסוכן ועד בדיקה והשקה.", "ru": "От цели агента до тестирования и запуска." },
-        "modules": ["6.4", "6.11", "6.16", "A4", "A5"]
+        "title": {
+          "ru": "Плагины, собранные по шагам",
+          "en": "Plugins built step by step",
+          "he": "תוספים שנבנים שלב אחר שלב"
+        },
+        "text": {
+          "ru": "Пять кейсов: назначение, материалы, навык, ограничения, тесты и доработка плагина.",
+          "en": "Five cases: purpose, inputs, skill, constraints, tests and plugin revision.",
+          "he": "חמישה מקרים: מטרה, חומרים, מיומנות, מגבלות, בדיקות ושיפור התוסף."
+        },
+        "modules": [
+          "PC1",
+          "PC2",
+          "PC3",
+          "PC4",
+          "PC5"
+        ]
       },
       {
-        "title": { "en": "Marketing and brand", "he": "שיווק ומותג", "ru": "Маркетинг и бренд" },
-        "text": { "en": "A strategy, a logo, a mascot and ad creatives, with worked examples.", "he": "אסטרטגיה, לוגו, קמע וקריאייטיב לפרסום, עם דוגמאות מפורטות.", "ru": "Стратегия, логотип, маскот и рекламные креативы на разобранных примерах." },
-        "modules": ["3.1", "10.18", "10.19", "10.20"]
+        "title": {
+          "en": "Marketing and brand",
+          "he": "שיווק ומותג",
+          "ru": "Маркетинг и бренд"
+        },
+        "text": {
+          "en": "A strategy, a logo, a mascot and ad creatives, with worked examples.",
+          "he": "אסטרטגיה, לוגו, קמע וקריאייטיב לפרסום, עם דוגמאות מפורטות.",
+          "ru": "Стратегия, логотип, маскот и рекламные креативы на разобранных примерах."
+        },
+        "modules": [
+          "3.1",
+          "10.18",
+          "10.19",
+          "10.20"
+        ]
       },
       {
-        "title": { "en": "Teaching and content", "he": "הוראה ותוכן", "ru": "Обучение и контент" },
-        "text": { "en": "Learning cases for a course, a business plan and a whole book written with AI.", "he": "מקרי לימוד לקורס, תוכנית עסקית וספר שלם שנכתב בעזרת AI.", "ru": "Учебные кейсы для курса, бизнес-план и целая книга, написанная с AI." },
-        "modules": ["4.6", "5.6", "7.9"]
+        "title": {
+          "en": "Teaching and content",
+          "he": "הוראה ותוכן",
+          "ru": "Обучение и контент"
+        },
+        "text": {
+          "en": "Learning cases for a course, a business plan and a whole book written with AI.",
+          "he": "מקרי לימוד לקורס, תוכנית עסקית וספר שלם שנכתב בעזרת AI.",
+          "ru": "Учебные кейсы для курса, бизнес-план и целая книга, написанная с AI."
+        },
+        "modules": [
+          "4.6",
+          "5.6",
+          "7.9"
+        ]
       }
     ]
   },
@@ -100,9 +278,26 @@
     },
     "groups": [
       {
-        "title": { "en": "Tools in the course modules", "he": "כלים במודולי הקורס", "ru": "Инструменты в модулях курса" },
-        "text": { "en": "Image generators, video and avatar services, prompt generators and agent platforms.", "he": "מחוללי תמונות, שירותי וידאו ואווטארים, מחוללי פרומפטים ופלטפורמות לסוכנים.", "ru": "Генераторы изображений, сервисы видео и аватаров, генераторы промптов и платформы для агентов." },
-        "modules": ["10.1", "SU2", "8.7", "9.3", "1.10", "1.9", "6.17", "6.18"]
+        "title": {
+          "en": "Tools in the course modules",
+          "he": "כלים במודולי הקורס",
+          "ru": "Инструменты в модулях курса"
+        },
+        "text": {
+          "en": "Image generators, video and avatar services, prompt generators and agent platforms.",
+          "he": "מחוללי תמונות, שירותי וידאו ואווטארים, מחוללי פרומפטים ופלטפורמות לסוכנים.",
+          "ru": "Генераторы изображений, сервисы видео и аватаров, генераторы промптов и платформы для агентов."
+        },
+        "modules": [
+          "10.1",
+          "SU2",
+          "8.7",
+          "9.3",
+          "1.10",
+          "1.9",
+          "6.17",
+          "6.18"
+        ]
       }
     ]
   }

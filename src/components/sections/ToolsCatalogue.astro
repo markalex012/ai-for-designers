@@ -1,0 +1,110 @@
+---
+import catalogue from '../../data/tools-catalogue.json';
+import Icon from '../Icon.astro';
+import { href, type Locale } from '../../i18n/locales';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const words = {
+  ru: { eyebrow: 'Навигатор дизайн-студии', title: 'Найдите инструмент под задачу', intro: 'Отдельные карточки из обзора курса, включая исторические. Сравнивайте назначение, а тарифы и доступность уточняйте у поставщика.', search: 'Поиск по названию или задаче', placeholder: 'Например: видео, перевод, Claude…', category: 'Категория', all: 'Все задачи', status: 'Тип карточки', any: 'Все карточки', main: 'Основная подборка', archive: 'Историческая карточка', count: 'Показано {n} из {total}', clear: 'Сбросить фильтры', none: 'Ничего не найдено. Измените запрос или сбросьте фильтры.', site: 'Официальная страница', detail: 'Подробнее в курсе', source: 'Краткие описания помогают навигации, а не подтверждают актуальные цены, лицензии или функции. Исходный обзор и датированные обновления сохранены.', total: 'карточек', categories: 'категорий', history: 'исторические', hint: 'Назначение → проверка условий → пробная задача' },
+  en: { eyebrow: 'Design studio navigator', title: 'Find a tool for the task', intro: 'Distinct course-overview entries, including historical records. Compare purpose; confirm current terms and availability with the provider.', search: 'Search by name or task', placeholder: 'Try video, translation, Claude…', category: 'Category', all: 'All tasks', status: 'Entry type', any: 'All entries', main: 'Main selection', archive: 'Historical entry', count: 'Showing {n} of {total}', clear: 'Reset filters', none: 'No matches. Change your search or reset filters.', site: 'Official page', detail: 'Read in the course', source: 'Short descriptions aid navigation, not verification of current prices, licences or features. The original overview and dated updates remain available.', total: 'entries', categories: 'categories', history: 'historical', hint: 'Purpose → terms check → trial task' },
+  he: { eyebrow: 'מפת כלים לסטודיו', title: 'מצאו כלי למשימה', intro: 'כרטיסים נפרדים מהסקירה, כולל כרטיסים היסטוריים. השוו מטרות ובדקו תנאים וזמינות נוכחיים אצל הספק.', search: 'חיפוש לפי שם או משימה', placeholder: 'למשל: וידאו, תרגום, Claude…', category: 'קטגוריה', all: 'כל המשימות', status: 'סוג כרטיס', any: 'כל הכרטיסים', main: 'מבחר מרכזי', archive: 'כרטיס היסטורי', count: 'מוצגים {n} מתוך {total}', clear: 'איפוס מסננים', none: 'אין תוצאות. שנו חיפוש או אפסו מסננים.', site: 'עמוד רשמי', detail: 'לקריאה בקורס', source: 'התיאורים מסייעים בניווט ולא מאמתים מחירים, רישיונות או תכונות עדכניים. הסקירה המקורית והעדכונים המתוארכים נשמרו.', total: 'כרטיסים', categories: 'קטגוריות', history: 'היסטוריים', hint: 'מטרה ← בדיקת תנאים ← משימת ניסיון' },
+}[locale];
+const total = catalogue.tools.length;
+const archived = catalogue.tools.filter(t => t.status === 'archive').length;
+---
+
+<section class="catalogue" data-tool-catalogue data-count-template={words.count}>
+  <div class="catalogue-intro">
+    <div><span class="catalogue-eyebrow"><Icon name="Compass" size={17} />{words.eyebrow}</span><h2>{words.title}</h2><p>{words.intro}</p><span class="catalogue-hint">{words.hint}</span></div>
+    <dl class="catalogue-stats"><div><dt>{words.total}</dt><dd>{total}</dd></div><div><dt>{words.categories}</dt><dd>{catalogue.categories.length}</dd></div><div><dt>{words.history}</dt><dd>{archived}</dd></div></dl>
+  </div>
+  <form class="catalogue-controls" role="search" data-tool-controls>
+    <label class="catalogue-search">{words.search}<span><Icon name="Search" size={19} /><input type="search" placeholder={words.placeholder} data-tool-search autocomplete="off" /></span></label>
+    <label>{words.category}<select data-tool-category><option value="">{words.all}</option>{catalogue.categories.map(c => <option value={c.id}>{c.label[locale]}</option>)}</select></label>
+    <label>{words.status}<select data-tool-status><option value="">{words.any}</option><option value="main">{words.main}</option><option value="archive">{words.archive}</option></select></label>
+    <button class="catalogue-reset" type="reset">{words.clear}</button>
+  </form>
+  <div class="catalogue-result" aria-live="polite" aria-atomic="true" data-tool-count>{words.count.replace('{n}', String(total)).replace('{total}', String(total))}</div>
+  <p class="catalogue-empty" data-tool-empty hidden>{words.none}</p>
+  <div class="catalogue-grid" data-tool-grid>
+    {catalogue.tools.map((tool, index) => (
+      <article class:list={['tool-card', `tone-${tool.tone}`, { 'tool-card--archive': tool.status === 'archive' }]} data-tool-card data-tool-categories={tool.categories.join(' ')} data-tool-status-value={tool.status} data-tool-search-value={[tool.name, tool.description[locale], ...tool.categories.map(id => catalogue.categories.find(c => c.id === id)!.label[locale])].join(' ').toLocaleLowerCase(locale)}>
+        <div class="tool-card__top"><span class="tool-card__mark" aria-hidden="true">{tool.mark}</span><span class="tool-card__index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span><Icon name={tool.icon} size={23} /></div>
+        <div class="tool-card__body"><span class:list={['tool-card__status', { 'is-archive': tool.status === 'archive' }]}>{tool.status === 'archive' ? words.archive : words.main}</span><h3><bdi>{tool.name}</bdi></h3><p>{tool.description[locale]}</p><ul class="tool-card__tags" aria-label={words.category}>{tool.categories.map(id => <li>{catalogue.categories.find(c => c.id === id)!.label[locale]}</li>)}</ul></div>
+        <div class="tool-card__links"><a href={href(locale, tool.sourceModule) + '#' + tool.anchors[locale]}>{words.detail}<Icon name="ArrowRight" size={16} /></a><a href={tool.url} target="_blank" rel="noopener noreferrer">{words.site}<Icon name="ExternalLink" size={15} /></a></div>
+      </article>
+    ))}
+  </div>
+  <p class="catalogue-source">{words.source}</p>
+</section>
+
+<script>
+  import { matchesTool } from '../../lib/tool-filter';
+  for (const root of document.querySelectorAll<HTMLElement>('[data-tool-catalogue]')) {
+    const form = root.querySelector<HTMLFormElement>('[data-tool-controls]')!;
+    const search = root.querySelector<HTMLInputElement>('[data-tool-search]')!;
+    const category = root.querySelector<HTMLSelectElement>('[data-tool-category]')!;
+    const status = root.querySelector<HTMLSelectElement>('[data-tool-status]')!;
+    const cards = [...root.querySelectorAll<HTMLElement>('[data-tool-card]')];
+    const count = root.querySelector<HTMLElement>('[data-tool-count]')!;
+    const empty = root.querySelector<HTMLElement>('[data-tool-empty]')!;
+    const apply = () => {
+      let n = 0;
+      for (const card of cards) {
+        const show = matchesTool(card.dataset.toolSearchValue ?? '', card.dataset.toolCategories ?? '', card.dataset.toolStatusValue ?? '', search.value, category.value, status.value);
+        card.hidden = !show;
+        if (show) n++;
+      }
+      count.textContent = (root.dataset.countTemplate ?? '').replace('{n}', String(n)).replace('{total}', String(cards.length));
+      empty.hidden = n !== 0;
+    };
+    form.addEventListener('submit', e => e.preventDefault());
+    search.addEventListener('input', apply);
+    category.addEventListener('change', apply);
+    status.addEventListener('change', apply);
+    form.addEventListener('reset', () => { search.value = ''; category.value = ''; status.value = ''; apply(); });
+  }
+</script>
+
+<style>
+  .catalogue { margin-block: var(--space-6) var(--space-7); }
+  .catalogue-intro { display: grid; grid-template-columns: 1.5fr 1fr; gap: 32px; align-items: center; padding: 32px; background: var(--paper-2); border: 1px solid var(--rule); border-radius: 20px; }
+  .catalogue-eyebrow { display: inline-flex; gap: 8px; align-items: center; color: var(--olive-t); font-weight: 650; font-size: .85rem; }
+  .catalogue-intro h2 { margin-block: 12px; font-size: clamp(1.7rem, 3vw, 2.5rem); }
+  .catalogue-intro p { color: var(--stone); max-inline-size: 60ch; }
+  .catalogue-hint { font-size: .8rem; font-weight: 600; color: var(--olive-t); }
+  .catalogue-stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin: 0; }
+  .catalogue-stats div { display: flex; flex-direction: column-reverse; gap: 6px; align-items: center; padding: 18px 8px; border-inline-start: 1px solid var(--rule); }
+  .catalogue-stats dt { font-size: .8rem; color: var(--stone); }
+  .catalogue-stats dd { font: 600 2.7rem var(--font-serif); margin: 0; }
+  .catalogue-controls { display: grid; grid-template-columns: 2fr 1fr 1fr auto; gap: 16px; align-items: end; margin-block: 28px 14px; }
+  .catalogue-controls label { display: flex; flex-direction: column; gap: 7px; font-size: .85rem; font-weight: 600; min-inline-size: 0; }
+  .catalogue-search span { position: relative; }
+  .catalogue-search span :global(svg) { position: absolute; inset-inline-start: 12px; inset-block-start: 14px; color: var(--stone); }
+  .catalogue-controls input, .catalogue-controls select { inline-size: 100%; min-inline-size: 0; min-block-size: 48px; padding: 10px 12px; border: 1px solid var(--rule); border-radius: 9px; background: var(--surface); color: var(--ink); font: inherit; }
+  .catalogue-controls input { padding-inline-start: 40px; }
+  .catalogue-reset { min-block-size: 48px; border: 1px solid var(--olive-t); border-radius: 9px; padding: 10px 15px; background: var(--olive-tint); color: var(--olive-t); font: 600 .85rem var(--font-sans); cursor: pointer; }
+  .catalogue-controls :focus-visible, .tool-card a:focus-visible { outline: 3px solid var(--olive-t); outline-offset: 3px; }
+  .catalogue-result { margin-block-end: 16px; font-size: .9rem; color: var(--stone); }
+  .catalogue-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; }
+  .tool-card { display: flex; flex-direction: column; border: 1px solid var(--rule); border-radius: 18px; overflow: hidden; background: var(--surface); transition: box-shadow var(--duration), transform var(--duration); }
+  .tool-card:hover { box-shadow: var(--shadow-lift); transform: translateY(-3px); }
+  .tool-card[hidden], .catalogue-empty[hidden] { display: none; }
+  .tool-card__top { display: flex; align-items: center; gap: 12px; padding: 20px 22px; background: var(--t-bg); color: var(--t); }
+  .tool-card__mark { inline-size: 54px; block-size: 54px; display: grid; place-items: center; border-radius: 15px; background: var(--surface); font: 700 1.1rem var(--font-mono); }
+  .tool-card__index { margin-inline-start: auto; opacity: .6; font: .75rem var(--font-mono); }
+  .tool-card__body { padding: 20px 22px; flex: 1; }
+  .tool-card__status { font-size: .72rem; font-weight: 600; color: var(--stone); }
+  .tool-card__status.is-archive { color: var(--alert); background: var(--alert-bg); padding: 3px 7px; border-radius: 5px; }
+  .tool-card h3 { margin-block: 10px; font-size: 1.55rem; }
+  .tool-card p { color: var(--stone); font-size: .95rem; line-height: 1.6; margin-block: 8px 16px; }
+  .tool-card__tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0; }
+  .tool-card__tags li { padding: 3px 8px; border-radius: 6px; background: var(--t-bg); color: var(--t); font-size: .75rem; }
+  .tool-card__links { display: flex; flex-wrap: wrap; gap: 12px 18px; padding: 16px 22px; border-block-start: 1px solid var(--rule); }
+  .tool-card__links a { display: inline-flex; align-items: center; gap: 6px; color: var(--t); font-size: .8rem; font-weight: 600; text-underline-offset: 4px; }
+  .catalogue-empty { padding: 28px; border: 1px dashed var(--rule); border-radius: 14px; }
+  .catalogue-source { margin-block-start: 24px; max-inline-size: 85ch; color: var(--stone); font-size: .85rem; }
+  @media (max-width: 1000px) { .catalogue-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .catalogue-controls { grid-template-columns: 2fr 1fr; } }
+  @media (max-width: 620px) { .catalogue-intro { grid-template-columns: 1fr; padding: 22px; gap: 20px; } .catalogue-stats dd { font-size: 2rem; } .catalogue-grid { grid-template-columns: 1fr; } .catalogue-controls { grid-template-columns: 1fr; } }
+  @media (prefers-reduced-motion: reduce) { .tool-card { transition: none; } .tool-card:hover { transform: none; } }
+</style>

@@ -1,12 +1,33 @@
 ---
 section: business-automation
 sourceLines: L2932-L2942
-origin: book
+origin: mixed
 status: draft
 ---
 import Block from '../../../components/Block.astro';
 
 {/* Phrases naming the book were changed per the owner decision of 2026-12-07 (the site mentions the book only in the footer): L2933 «В пятой части нашей книги» → «В этом разделе»; L2940 «в этой части мы» → «в этом разделе мы»; L2941 «Все главы этой части книги» → «Все главы этого раздела». */}
+
+
+{/* TRIPLE-LABS-GUIDE-START */}
+<Block origin="new">
+
+## Workshop:12 new cases
+
+The section now has 20 lessons. Original material is retained, with the new workshops grouped before it.
+
+Each case provides training inputs, a main prompt, independent task, deliverable, fourchecks and a stretch prompt. Example numbers and situations are fictional, not client facts.
+
+| Route | Tasks |
+|---|---|
+| Prepare | [Lead intake without duplicates](./lead-intake-dedup/) · [Meeting notes to actions](./meeting-action-register/) · [Normalise differently formatted quotations](./quote-document-normalizer/) · [Weekly status from explicit rules](./weekly-project-status/) |
+| Develop | [Scope changes through approval](./change-approval-workflow/) · [File routing as a safe dry run](./file-routing-dry-run/) · [Reminders without repeat sending](./reminder-state-machine/) · [A studio resource calendar](./resource-calendar/) |
+| Check and deliver | [A freelancer task packet](./freelancer-task-packet/) · [A small funnel dashboard](./studio-funnel-dashboard/) · [Route service requests](./service-request-triage/) · [Acceptance tests before connecting automation](./automation-acceptance-tests/) |
+
+Without a service, submit scripts and verification evidence without paid generation. Self-scoring is not expert approval. Automation examples use fictional data; no accounts are connected or messages sent.
+
+</Block>
+{/* TRIPLE-LABS-GUIDE-END */}
 
 <Block origin="book" lines="L2933-L2942">
 

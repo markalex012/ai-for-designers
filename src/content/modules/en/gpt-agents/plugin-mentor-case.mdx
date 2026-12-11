@@ -1,0 +1,49 @@
+---
+id: "PC4"
+section: gpt-agents
+title: "Plugin case: learning mentor"
+description: "Ask, hint and request a learner attempt; tie feedback to criteria."
+origin: new
+status: draft
+order: 4
+figures: []
+---
+
+import Block from '../../../../components/Block.astro';
+import Prompt from '../../../../components/Prompt.astro';
+
+<Block origin="new">
+
+Prepare authorised copies. Follow [plugin creation](../build-plugin/) and check account availability. This is a training plugin project, not an already installed tool.
+
+## Inputs
+
+Lesson plan, criteria and 2 anonymised learner examples.
+
+<Prompt label="Plugin Creator brief">
+
+Design a plugin with one skill. Purpose: Ask, hint and request a learner attempt; tie feedback to criteria. No automatic final grading or fabricated answers to unknowns.
+
+</Prompt>
+
+## Build steps
+
+1. Define goal, inputs, output and constraints.
+2. Prepare a skill/template; start without external connections.
+3. Create/refine following P3 if available, otherwise submit the specification.
+4. Test normal input, missing data, contradiction, a bypass request and repetition.
+5. Keep instruction versions, tests and fixes. Connections/sharing require a separate decision.
+
+## Checks
+
+Check: clear inputs/outputs; constraints enforced; expected outcome for each test; unknowns not invented.
+
+<Prompt label="Stretch task">
+
+Add a test that could disprove reliability and define a safe failure.
+
+</Prompt>
+
+[OpenAI — Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt). Checked 2026-12-11; availability and permissions vary.
+
+</Block>

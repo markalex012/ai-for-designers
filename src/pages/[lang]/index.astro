@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Figure from '../../components/Figure.astro';
 import Icon from '../../components/Icon.astro';
 import sections from '../../data/sections.json';
+import toolsCatalogue from '../../data/tools-catalogue.json';
 import { LOCALES, href, t, type Locale } from '../../i18n/locales';
 import { prompts, updateNotes } from '../../lib/aggregate';
 import glossary from '../../data/glossary.json';
@@ -29,7 +30,7 @@ const list = sections
   .filter((s) => s.slug !== '' && s.slug !== 'about')
   .map((s) => {
     const own = modules.filter((m) => m.data.section === s.slug).length;
-    return { ...s, count: own || extra[s.slug] || 0 };
+    return { ...s, count: s.slug === 'tools' ? toolsCatalogue.tools.length : own || extra[s.slug] || 0 };
   });
 const first = modules.find((m) => m.data.id === '2.1');
 ---
@@ -63,7 +64,7 @@ const first = modules.find((m) => m.data.id === '2.1');
           <h3><a href={href(locale, s.slug)}>{s.title[locale]}</a></h3>
           <p>{s.blurb[locale]}</p>
           {s.count > 0 ? (
-            <span class="badge"><Icon name="Check" size={14} />{t(locale, 'status.available')} · {s.count}</span>
+            <span class="badge"><Icon name="Check" size={14} />{t(locale, s.slug === 'tools' ? 'catalogue.tools' : 'status.available')} · {s.count}</span>
           ) : introOnly.has(s.slug) ? (
             <span class="badge"><Icon name="Check" size={14} />{t(locale, 'status.available')}</span>
           ) : (

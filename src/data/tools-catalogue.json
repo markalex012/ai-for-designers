@@ -1,0 +1,508 @@
+{
+  "schema": 1,
+  "basis": "17distinct named tools in existing A1 overview; historicalsource remains unchanged. Count denotes catalogue records, not live-service availability.",
+  "categories": [
+    {
+      "id": "assistants",
+      "icon": "MessageSquareText",
+      "label": {
+        "ru": "Ассистенты",
+        "en": "Assistants",
+        "he": "עוזרים"
+      }
+    },
+    {
+      "id": "images",
+      "icon": "Image",
+      "label": {
+        "ru": "Изображения",
+        "en": "Images",
+        "he": "תמונות"
+      }
+    },
+    {
+      "id": "video",
+      "icon": "Clapperboard",
+      "label": {
+        "ru": "Видео и аватары",
+        "en": "Video & avatars",
+        "he": "וידאו ואווטארים"
+      }
+    },
+    {
+      "id": "writing",
+      "icon": "PenLine",
+      "label": {
+        "ru": "Тексты",
+        "en": "Writing",
+        "he": "טקסט"
+      }
+    },
+    {
+      "id": "translation",
+      "icon": "Languages",
+      "label": {
+        "ru": "Перевод",
+        "en": "Translation",
+        "he": "תרגום"
+      }
+    },
+    {
+      "id": "design",
+      "icon": "LayoutTemplate",
+      "label": {
+        "ru": "Дизайн",
+        "en": "Design",
+        "he": "עיצוב"
+      }
+    }
+  ],
+  "tools": [
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "mark": "CG",
+      "icon": "MessageSquareText",
+      "tone": "sea",
+      "categories": [
+        "assistants",
+        "writing"
+      ],
+      "url": "https://chatgpt.com/",
+      "status": "main",
+      "description": {
+        "ru": "Брифы, идеи, тексты и разбор предоставленных материалов.",
+        "en": "Briefs, ideas, writing and review of supplied material.",
+        "he": "בריפים, רעיונות, טקסטים ובדיקת חומרים שסופקו."
+      },
+      "anchors": {
+        "ru": "chatgpt",
+        "en": "chatgpt",
+        "he": "chatgpt"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": "2026-12-09"
+    },
+    {
+      "id": "midjourney",
+      "name": "Midjourney",
+      "mark": "MJ",
+      "icon": "Image",
+      "tone": "plum",
+      "categories": [
+        "images"
+      ],
+      "url": "https://www.midjourney.com/",
+      "status": "main",
+      "description": {
+        "ru": "Визуальные концепции, настроение и варианты образов.",
+        "en": "Visual concepts, mood and image directions.",
+        "he": "תפיסות חזותיות, אווירה וחלופות לתמונות."
+      },
+      "anchors": {
+        "ru": "midjourney",
+        "en": "midjourney",
+        "he": "midjourney"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": "2026-12-09"
+    },
+    {
+      "id": "dall-e-3",
+      "name": "DALL-E 3",
+      "mark": "D3",
+      "icon": "Image",
+      "tone": "ochre",
+      "categories": [
+        "images"
+      ],
+      "url": "https://openai.com/index/gpt-4o-image-generation-system-card-addendum/",
+      "status": "archive",
+      "description": {
+        "ru": "Историческая карточка модели; не путать с текущей генерацией в ChatGPT.",
+        "en": "Historical model entry, distinct from current ChatGPT image generation.",
+        "he": "כרטיס היסטורי של מודל, בנפרד מיצירת תמונות נוכחית ב־ChatGPT."
+      },
+      "anchors": {
+        "ru": "dall-e-3",
+        "en": "dall-e-3",
+        "he": "dall-e-3"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": "2026-12-09"
+    },
+    {
+      "id": "openart",
+      "name": "OpenArt",
+      "mark": "OA",
+      "icon": "Palette",
+      "tone": "sage",
+      "categories": [
+        "images"
+      ],
+      "url": "https://openart.ai/",
+      "status": "main",
+      "description": {
+        "ru": "Варианты изображений и визуальная разработка идеи.",
+        "en": "Image variations and visual idea development.",
+        "he": "חלופות לתמונות ופיתוח רעיון חזותי."
+      },
+      "anchors": {
+        "ru": "openart",
+        "en": "openart",
+        "he": "openart"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": null
+    },
+    {
+      "id": "maxai",
+      "name": "MaxAI.me",
+      "mark": "MA",
+      "icon": "Layers",
+      "tone": "sea",
+      "categories": [
+        "assistants",
+        "writing"
+      ],
+      "url": "https://www.maxai.me/",
+      "status": "main",
+      "description": {
+        "ru": "Помощь в работе с текстом и материалами в браузере.",
+        "en": "Assistance with text and browser-based material.",
+        "he": "סיוע בטקסטים ובחומרים בדפדפן."
+      },
+      "anchors": {
+        "ru": "maxaime",
+        "en": "maxaime",
+        "he": "maxaime"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": null
+    },
+    {
+      "id": "sora",
+      "name": "Sora (OpenAI)",
+      "mark": "SO",
+      "icon": "Clapperboard",
+      "tone": "ochre",
+      "categories": [
+        "video"
+      ],
+      "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+      "status": "archive",
+      "description": {
+        "ru": "Историческая карточка: приложение и API прекращены; смотрите официальный источник.",
+        "en": "Historical entry: app and API discontinued; see the official source.",
+        "he": "כרטיס היסטורי: האפליקציה וה־API הופסקו; ראו מקור רשמי."
+      },
+      "anchors": {
+        "ru": "sora-openai",
+        "en": "sora-openai",
+        "he": "sora-openai"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": "2026-12-09"
+    },
+    {
+      "id": "imagine",
+      "name": "Imagine.art",
+      "mark": "IA",
+      "icon": "Sparkles",
+      "tone": "plum",
+      "categories": [
+        "images"
+      ],
+      "url": "https://www.imagine.art/",
+      "status": "main",
+      "description": {
+        "ru": "Идеи для изображений и художественных направлений.",
+        "en": "Image ideas and artistic directions.",
+        "he": "רעיונות לתמונות ולכיוונים אמנותיים."
+      },
+      "anchors": {
+        "ru": "imagineart",
+        "en": "imagineart",
+        "he": "imagineart"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": null
+    },
+    {
+      "id": "copyai",
+      "name": "Copy.ai",
+      "mark": "CO",
+      "icon": "PenLine",
+      "tone": "clay",
+      "categories": [
+        "writing"
+      ],
+      "url": "https://www.copy.ai/",
+      "status": "main",
+      "description": {
+        "ru": "Материалы для коммуникаций и рабочих процессов с текстом.",
+        "en": "Communication material and text-related workflows.",
+        "he": "תוכן לתקשורת ולתהליכי עבודה עם טקסט."
+      },
+      "anchors": {
+        "ru": "copyai",
+        "en": "copyai",
+        "he": "copyai"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": "2026-12-09"
+    },
+    {
+      "id": "writingmate",
+      "name": "WritingMate.ai",
+      "mark": "WM",
+      "icon": "PenLine",
+      "tone": "clay",
+      "categories": [
+        "assistants",
+        "writing"
+      ],
+      "url": "https://writingmate.ai/",
+      "status": "main",
+      "description": {
+        "ru": "Подготовка и переработка текстовых материалов.",
+        "en": "Drafting and revising written material.",
+        "he": "ניסוח ועיבוד מחדש של טקסטים."
+      },
+      "anchors": {
+        "ru": "writingmateai",
+        "en": "writingmateai",
+        "he": "writingmateai"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": null
+    },
+    {
+      "id": "leonardo",
+      "name": "Leonardo.ai",
+      "mark": "LE",
+      "icon": "Image",
+      "tone": "plum",
+      "categories": [
+        "images"
+      ],
+      "url": "https://leonardo.ai/",
+      "status": "main",
+      "description": {
+        "ru": "Визуальные идеи, изображения и работа с вариациями.",
+        "en": "Visual ideas, images and variations.",
+        "he": "רעיונות חזותיים, תמונות וחלופות."
+      },
+      "anchors": {
+        "ru": "leonardoai",
+        "en": "leonardoai",
+        "he": "leonardoai"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": null
+    },
+    {
+      "id": "runway",
+      "name": "Runway ML",
+      "mark": "RW",
+      "icon": "Clapperboard",
+      "tone": "sea",
+      "categories": [
+        "video"
+      ],
+      "url": "https://runwayml.com/",
+      "status": "main",
+      "description": {
+        "ru": "Видеоконцепции и работа с движущимся изображением.",
+        "en": "Video concepts and moving-image workflows.",
+        "he": "תפיסות וידאו ועבודה עם תמונה בתנועה."
+      },
+      "anchors": {
+        "ru": "runway-ml",
+        "en": "runway-ml",
+        "he": "runway-ml"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": "2026-12-09"
+    },
+    {
+      "id": "heygen",
+      "name": "HeyGen",
+      "mark": "HG",
+      "icon": "UserRound",
+      "tone": "sage",
+      "categories": [
+        "video"
+      ],
+      "url": "https://www.heygen.com/",
+      "status": "main",
+      "description": {
+        "ru": "Ролики с цифровыми ведущими; проверяйте права на образ и голос.",
+        "en": "Digital-presenter videos; verify likeness and voice permissions.",
+        "he": "סרטונים עם מנחים דיגיטליים; בדקו זכויות לדמות ולקול."
+      },
+      "anchors": {
+        "ru": "heygen",
+        "en": "heygen",
+        "he": "heygen"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": null
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "mark": "CL",
+      "icon": "MessageSquareText",
+      "tone": "ochre",
+      "categories": [
+        "assistants",
+        "writing"
+      ],
+      "url": "https://claude.ai/",
+      "status": "main",
+      "description": {
+        "ru": "Разбор текста, формулировок и предоставленных документов.",
+        "en": "Review of writing, wording and supplied documents.",
+        "he": "בדיקת טקסט, ניסוח ומסמכים שסופקו."
+      },
+      "anchors": {
+        "ru": "claude",
+        "en": "claude",
+        "he": "claude"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": "2026-12-09"
+    },
+    {
+      "id": "gemini",
+      "name": "Google Gemini",
+      "mark": "GE",
+      "icon": "Sparkles",
+      "tone": "sea",
+      "categories": [
+        "assistants"
+      ],
+      "url": "https://gemini.google.com/",
+      "status": "main",
+      "description": {
+        "ru": "Идеи, вопросы и работа с предоставленным контекстом.",
+        "en": "Ideas, questions and supplied context.",
+        "he": "רעיונות, שאלות ועבודה עם הקשר שסופק."
+      },
+      "anchors": {
+        "ru": "google-gemini",
+        "en": "google-gemini",
+        "he": "google-gemini"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": "2026-12-09"
+    },
+    {
+      "id": "deepl",
+      "name": "DeepL",
+      "mark": "DL",
+      "icon": "Languages",
+      "tone": "olive",
+      "categories": [
+        "translation"
+      ],
+      "url": "https://www.deepl.com/",
+      "status": "main",
+      "description": {
+        "ru": "Переводы и языковая доработка; термины проверяются человеком.",
+        "en": "Translation and language refinement, with human terminology checks.",
+        "he": "תרגום ושיפור שפה עם בדיקת מונחים אנושית."
+      },
+      "anchors": {
+        "ru": "deepl",
+        "en": "deepl",
+        "he": "deepl"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": "2026-12-09"
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "mark": "CA",
+      "icon": "LayoutTemplate",
+      "tone": "sage",
+      "categories": [
+        "design"
+      ],
+      "url": "https://www.canva.com/",
+      "status": "main",
+      "description": {
+        "ru": "Презентации, учебные материалы и оформление публикаций.",
+        "en": "Presentations, learning material and publication layouts.",
+        "he": "מצגות, חומרי לימוד ועיצוב פרסומים."
+      },
+      "anchors": {
+        "ru": "canva",
+        "en": "canva",
+        "he": "canva"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": "2026-12-09"
+    },
+    {
+      "id": "grammarly",
+      "name": "Grammarly",
+      "mark": "GR",
+      "icon": "SpellCheck",
+      "tone": "olive",
+      "categories": [
+        "writing"
+      ],
+      "url": "https://www.grammarly.com/",
+      "status": "main",
+      "description": {
+        "ru": "Редактура текста; проверяйте поддержку нужного языка.",
+        "en": "Writing review; check support for your required language.",
+        "he": "עריכת טקסט; בדקו תמיכה בשפה הנדרשת."
+      },
+      "anchors": {
+        "ru": "grammarly",
+        "en": "grammarly",
+        "he": "grammarly"
+      },
+      "sourceModule": "tools/ai-tools-overview",
+      "evidence": "Courseoverview with dated updates; category/navigation descriptions do not verify current plan limits or pricing.",
+      "sourceYear": 2024,
+      "updateNoteDate": "2026-12-09"
+    }
+  ]
+}

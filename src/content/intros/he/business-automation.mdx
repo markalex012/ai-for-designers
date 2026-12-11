@@ -1,12 +1,33 @@
 ---
 section: business-automation
 sourceLines: L2932-L2942
-origin: book
+origin: mixed
 status: draft
 ---
 import Block from '../../../components/Block.astro';
 
 {/* Phrases naming the book were changed per the owner decision of 2026-12-07 (the site mentions the book only in the footer): L2933 «В пятой части нашей книги» → «В этом разделе»; L2940 «в этой части мы» → «в этом разделе мы»; L2941 «Все главы этой части книги» → «Все главы этого раздела». */}
+
+
+{/* TRIPLE-LABS-GUIDE-START */}
+<Block origin="new">
+
+## סדנה:12 מקרים חדשים
+
+במדור כעת 20 שיעורים. המקור נשמר והסדנאות החדשות מוצגות בקבוצה נפרדת לפניו.
+
+בכל מקרה נתוני תרגול, בקשה, משימה עצמאית, תוצר, ארבע בדיקות ואתגר. מספרים ומצבים הם לימודיים ולא עובדות של לקוחות.
+
+| מסלול | משימות |
+|---|---|
+| הכנה | [קליטת פניות בלי כפילויות](./lead-intake-dedup/) · [מסיכום פגישה למשימות](./meeting-action-register/) · [הצעות בפורמטים שונים לסכמה אחת](./quote-document-normalizer/) · [סטטוס שבועי לפי כללים](./weekly-project-status/) |
+| פיתוח | [שינוי היקף עובר אישור](./change-approval-workflow/) · [מיון מסמכים בהרצה יבשה](./file-routing-dry-run/) · [תזכורות בלי שליחה כפולה](./reminder-state-machine/) · [לוח משאבים לסטודיו](./resource-calendar/) |
+| בדיקה ומסירה | [חבילת משימה לעצמאי](./freelancer-task-packet/) · [לוח מדדים קטן למשפך](./studio-funnel-dashboard/) · [ניתוב פניות שירות](./service-request-triage/) · [בדיקות קבלה לפני חיבור אוטומציה](./automation-acceptance-tests/) |
+
+ללא שירות הגישו תסריט וראיות לבדיקה בלי יצירה בתשלום. הערכה עצמית אינה אישור מומחה. דוגמאות אוטומציה משתמשות בנתונים לימודיים; אין חיבור חשבונות או שליחת הודעות.
+
+</Block>
+{/* TRIPLE-LABS-GUIDE-END */}
 
 <Block origin="book" lines="L2933-L2942">
 

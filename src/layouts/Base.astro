@@ -62,6 +62,7 @@ const pathname = Astro.url.pathname;
       <div class="container">
         <p>{t(locale, 'footer.copyright').replace('{year}', String(year))}</p>
         <p>{t(locale, 'footer.source')}</p>
+        <p><a href={href(locale, 'about')}>{t(locale, 'footer.about')}</a></p>
       </div>
     </footer>
   </body>

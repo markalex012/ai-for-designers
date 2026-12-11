@@ -361,3 +361,10 @@ All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 - Book fully readable; 128/128 images extracted, no duplicates, none unreferenced.
 ### Decisions pending (owner)
 - New repo `ai-for-designers`; Astro + Pagefind; blockers B1–B11 in `PROJECT_STATUS.md`.
+
+
+## 2026-12-11 — AI sourcing chapter and footer author link
+
+- Owner requested and approved publication: replace the home-page About card with AI sourcing/shopping; keep the author page and link it from the shared footer.
+- Added S22 ai-shopping introductions in EN/HE/RU: materials, equivalent products, full-cost comparison, shops, service quotations and purchasing prompts. S20/about URL and source content preserved.
+- Locale/publication guards and full static build passed; generated HTML verified for all three locales. Production deployment authorized in chat; publication verification recorded separately.

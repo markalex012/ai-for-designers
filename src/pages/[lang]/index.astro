@@ -23,10 +23,10 @@ for (const [slug, c] of Object.entries(curated as Record<string, any>)) {
   if (slug.startsWith('_')) continue;
   extra[slug] = (extra[slug] ?? 0) + c.groups.reduce((n: number, g: any) => n + g.modules.length, 0);
 }
-// A section with only an introduction (S20 About) is open but has nothing to count.
+// Sections with an introduction are available even without separate modules.
 const introOnly = new Set((await getCollection('intros')).filter((i) => i.id.startsWith(`${locale}/`)).map((i) => i.data.section));
 const list = sections
-  .filter((s) => s.slug !== '')
+  .filter((s) => s.slug !== '' && s.slug !== 'about')
   .map((s) => {
     const own = modules.filter((m) => m.data.section === s.slug).length;
     return { ...s, count: own || extra[s.slug] || 0 };

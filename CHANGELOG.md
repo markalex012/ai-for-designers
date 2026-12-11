@@ -381,3 +381,10 @@ All notable changes, decisions and test results. Dates are ISO (YYYY-MM-DD).
 - Owner requested at least12distinct examples/tasks; added24original practical lessons in EN/HE/RU (72MDXfiles),48copyableprompts perlocale, inputbriefs, independenttasks, checkcriteria and6workedcalculation examples.
 - Covers product sourcing, quantities, whole packs, totalcost, customwork, lighting/bathroomcompatibility, samples, plants/irrigation, lifecycle/useditems, multicurrencyquotes, RFQs, schedules/logistics, supplierselection, estimateaudit, negotiation and receiving.
 - All prices/rates are hypothetical labelled inputs; no invented liveoffers/suppliers/specifications. No AI API or purchasing automation added. Existingintro preserved; added four learningroutes. Footerwhite and authorroute retained.
+
+
+## 2026-12-11 — Expanded exercises and SketchUp labs
+
+- Owner requested at least12distinct examples/tasks in both sections. Preserved all original6exercise and3SketchUp lessons byte-for-byte perlocale. Added18practical project cases and12SketchUp labs in EN/HE/RU (90newMDXfiles). Totals24exercise lessons and15SketchUp lessons perlocale.
+- New lessons include scenario, inputbrief, mainprompt, independenttask, deliverable, fourcriteria with0–2self-scoring, stretchprompt;3SketchUp labs add directEnglishimageprompts. Added6localized sectionguides and updated cardcounts via actualmodulecollections.
+- No generatedoutput or completedproject invented; no subscription purchase, installation, AI API or paidgeneration executed. SketchUp source links checked against officialhelp2026-12-11; DesktopAddScene camera restrictions and geometrylimits explicit.
